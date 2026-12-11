@@ -1,0 +1,387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jfjdjdieifne.github.io/g/schemas/production-job.schema.json",
+  "title": "Universal Video Engine Production Job",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "job_id",
+    "brief",
+    "delivery",
+    "story",
+    "shots",
+    "assets",
+    "capability_requirements"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "job_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{2,63}$"
+    },
+    "brief": {
+      "type": "object",
+      "required": [
+        "subject",
+        "purpose",
+        "language"
+      ],
+      "properties": {
+        "subject": {
+          "type": "string",
+          "minLength": 3
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "audience": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "style_intent": {
+          "type": "string"
+        },
+        "factual_standard": {
+          "enum": [
+            "documentary",
+            "historical_reconstruction",
+            "fiction",
+            "educational",
+            "commercial",
+            "mixed"
+          ]
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "delivery": {
+      "type": "object",
+      "required": [
+        "aspect_ratio",
+        "fps",
+        "resolution"
+      ],
+      "properties": {
+        "duration_target_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "aspect_ratio": {
+          "enum": [
+            "16:9",
+            "9:16",
+            "1:1",
+            "4:3",
+            "21:9",
+            "custom"
+          ]
+        },
+        "fps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "resolution": {
+          "type": "string"
+        },
+        "container": {
+          "const": "mp4"
+        },
+        "audio_sample_rate": {
+          "type": "integer",
+          "minimum": 22050
+        }
+      },
+      "additionalProperties": true
+    },
+    "story": {
+      "type": "object",
+      "required": [
+        "logline",
+        "beats"
+      ],
+      "properties": {
+        "logline": {
+          "type": "string"
+        },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "purpose": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "beats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "narrative",
+              "viewer_takeaway"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "narrative": {
+                "type": "string"
+              },
+              "viewer_takeaway": {
+                "type": "string"
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "estimated_seconds": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "beat_id",
+          "visual_intent",
+          "medium",
+          "camera",
+          "action",
+          "transition_out"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "beat_id": {
+            "type": "string"
+          },
+          "visual_intent": {
+            "type": "string"
+          },
+          "medium": {
+            "enum": [
+              "live_action",
+              "archive",
+              "photograph_depth",
+              "map",
+              "motion_graphics",
+              "three_d",
+              "character_3d",
+              "hybrid"
+            ]
+          },
+          "environment": {
+            "type": "string"
+          },
+          "subjects": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "camera": {
+            "type": "object",
+            "required": [
+              "start",
+              "end"
+            ],
+            "properties": {
+              "start": {
+                "type": "object"
+              },
+              "end": {
+                "type": "object"
+              },
+              "lens_mm": {
+                "type": "number"
+              },
+              "focus_target": {
+                "type": "string"
+              },
+              "movement_motivation": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          },
+          "action": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "entity",
+                "verb"
+              ],
+              "properties": {
+                "entity": {
+                  "type": "string"
+                },
+                "verb": {
+                  "type": "string"
+                },
+                "mechanism": {
+                  "type": "string"
+                },
+                "duration_seconds": {
+                  "type": "number"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "continuity_in": {
+            "type": "string"
+          },
+          "continuity_out": {
+            "type": "string"
+          },
+          "transition_out": {
+            "type": "object",
+            "required": [
+              "type",
+              "motivation",
+              "next_shot_id"
+            ],
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "motivation": {
+                "type": "string"
+              },
+              "next_shot_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "spatial_handoff": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          },
+          "asset_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "audio_cues": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "uri": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "needs_review",
+              "illustrative",
+              "unavailable"
+            ]
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "rights": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "capability_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "capability",
+          "required_for"
+        ],
+        "properties": {
+          "capability": {
+            "type": "string"
+          },
+          "required_for": {
+            "type": "string"
+          },
+          "fallback": {
+            "type": "string"
+          },
+          "minimum_status": {
+            "enum": [
+              "implemented",
+              "verified"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
