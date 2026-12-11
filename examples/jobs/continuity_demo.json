@@ -1,0 +1,68 @@
+{
+  "job_id": "continuity-demo",
+  "title": "From evidence to mechanism",
+  "language": "en",
+  "aspect_ratio": "16:9",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "metadata": {
+    "purpose": "Schema and editorial continuity demonstration only; not a rendered film.",
+    "style": "cinematic investigative explainer"
+  },
+  "evidence": [
+    {
+      "id": "ev-demo",
+      "claim": "Demonstration source record; replace with a verified source before factual production.",
+      "source_url": "https://example.org/source",
+      "publisher": "Example",
+      "rights": "unknown",
+      "confidence": "unverified"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "beat_id": "b01",
+      "purpose": "Establish the physical object as evidence.",
+      "medium": "three_d",
+      "scene_id": "bank_exterior",
+      "camera_start": {"position": [0, -12, 4], "target": [0, 0, 1], "focal_length_mm": 35, "movement": "dolly_in"},
+      "camera_end": {"position": [0, -5, 2], "target": [0, 0, 1], "focal_length_mm": 50, "movement": "continuous_dolly"},
+      "actions": [{"subject": "camera", "verb": "approach", "mechanism": "tracked_camera_path", "duration_seconds": 4}],
+      "evidence_ids": ["ev-demo"],
+      "continuity_out": "camera travels forward; central doorway remains on axis",
+      "transition_out": {"kind": "continuous_camera", "motivation": "the doorway becomes the portal into the building", "next_shot_id": "s02", "continuity_contract": "camera travels forward; central doorway remains on axis"},
+      "estimated_seconds": 4
+    },
+    {
+      "id": "s02",
+      "beat_id": "b02",
+      "purpose": "Reveal the interior without losing spatial orientation.",
+      "medium": "three_d",
+      "scene_id": "bank_lobby",
+      "camera_start": {"position": [0, -5, 2], "target": [0, 0, 1], "focal_length_mm": 50, "movement": "continuous_dolly"},
+      "camera_end": {"position": [1, 1, 1.8], "target": [0, 3, 1], "focal_length_mm": 65, "movement": "tracking"},
+      "actions": [{"subject": "camera", "verb": "pass_through", "mechanism": "occlusion_handoff", "duration_seconds": 5}],
+      "evidence_ids": [],
+      "continuity_in": "camera travels forward; central doorway remains on axis",
+      "continuity_out": "camera tracks toward the security corridor; focus transfers to the vault door",
+      "transition_out": {"kind": "focus_handoff", "motivation": "the corridor line leads the eye to the vault", "next_shot_id": "s03", "continuity_contract": "camera tracks toward the security corridor; focus transfers to the vault door"},
+      "estimated_seconds": 5
+    },
+    {
+      "id": "s03",
+      "beat_id": "b03",
+      "purpose": "Hold on the mechanism to prepare a later physical-action test.",
+      "medium": "three_d",
+      "scene_id": "vault_room",
+      "camera_start": {"position": [1, 1, 1.8], "target": [0, 3, 1], "focal_length_mm": 65, "movement": "tracking"},
+      "camera_end": {"position": [0, 4, 1.5], "target": [0, 5, 1], "focal_length_mm": 85, "movement": "slow_push"},
+      "actions": [{"subject": "camera", "verb": "push_in", "mechanism": "dolly", "duration_seconds": 3}],
+      "evidence_ids": [],
+      "continuity_in": "camera tracks toward the security corridor; focus transfers to the vault door",
+      "transition_out": {"kind": "end", "motivation": "sequence end", "next_shot_id": null, "continuity_contract": ""},
+      "estimated_seconds": 3
+    }
+  ]
+}
