@@ -1,0 +1,26 @@
+name: Video Engine Tests
+on:
+  push:
+    paths:
+      - 'video_engine/**'
+      - 'tests/**'
+      - 'pyproject.toml'
+      - '.github/workflows/video-engine-tests.yml'
+  pull_request:
+    paths:
+      - 'video_engine/**'
+      - 'tests/**'
+      - 'pyproject.toml'
+  workflow_dispatch:
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run dependency-free unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate example production job
+        run: python -m video_engine.cli validate examples/jobs/continuity_demo.json
