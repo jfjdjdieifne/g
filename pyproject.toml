@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arena-universal-video-engine"
+version = "0.1.0"
+description = "Adapter-driven cinematic video production pipeline"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+video-engine = "video_engine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["video_engine*"]
