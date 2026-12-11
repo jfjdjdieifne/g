@@ -2,10 +2,10 @@
   "schema": 1,
   "release": "studio-2026-10-16-v1",
   "updated": "2026-10-16",
-  "active_task": "Project organization and cold-agent onboarding BEFORE any further video edits",
+  "active_task": "Authorized shared Video Engine development and GitHub capability integration; no film production requested",
   "production_paused": true,
-  "next_video_context": "titan_warning_v2",
-  "next_action": "Read START_HERE, verify this release, summarize understanding. Do not render, rewrite or change a voice merely because a film exists. Await the specific requested video edits.",
+  "next_video_context": "universal_video_engine_build",
+  "next_action": "Implement and verify the shared production-job contracts, capability registry, orchestration and adapter hardening in the existing engine; keep actual film production paused until a concrete film brief is supplied.",
   "titan_v2": {
     "film_status": "Existing uploaded movie freshly located on Drive; not locally played or artistically re-reviewed in organization audit.",
     "film_drive_id": "1RDoxZ7wIg_qboUKjvUnc2IYYe6mlmLj7",
@@ -32,5 +32,18 @@
     "Latest Titan V2 editable final-source/review package has not been located/verified. The named Full Film and Recovery Drive folder contained only the MP4 at this audit.",
     "Old build paths are not durable assets and are not automatically restored.",
     "Exact voice registration is session-specific; the approved reference is recoverable but the synthesis backend binding may not be."
-  ]
+  ],
+  "engine_development": {
+    "authorized": true,
+    "scope": "Build a reusable Arena-operated professional video production engine in this repository, integrating suitable existing open-source tools through tested adapters; one shared engine with project profiles.",
+    "production_still_paused": true,
+    "benchmark_sequence": [
+      "mechanical_vault",
+      "world_war_i_five_minute_documentary"
+    ],
+    "policy_note": "This authorization supersedes the prior organization-only task for engine development only. It does not authorize generating or publishing a film, changing approved voice identity, or altering historical finished films.",
+    "spec_path": "studio/UNIVERSAL_VIDEO_ENGINE_SPEC.md",
+    "job_schema_path": "studio/schemas/production-job.schema.json",
+    "updated": "2026-12-11"
+  }
 }
