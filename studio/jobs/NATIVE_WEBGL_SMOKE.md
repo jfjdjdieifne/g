@@ -34,3 +34,6 @@
 
 ## Final report
 Return exact branch HEAD and commits; dependency versions and actual backend; artifact path and persistent download link; ffprobe metadata and full-decode result; contact-sheet path and chronological visual findings; audio findings (no listening claim unless actually listened); and remaining blockers. Do not claim production-ready or user-approved.
+
+
+Catalog maintenance: this smoke-render task was added after reviewing the engine source and is the trigger for the one-time source catalog refresh. The refresh is restricted to FILE_CATALOG.json and INTEGRITY.json; no source or policy files are rewritten by that step.
