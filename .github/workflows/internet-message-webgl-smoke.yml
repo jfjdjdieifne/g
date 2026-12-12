@@ -1,0 +1,82 @@
+name: Native WebGL Internet Explainer Smoke
+
+on:
+  push:
+    branches:
+      - arena/b2ef2032-g
+    paths:
+      - 'youtube_documentary/engine/projects/internet_message/**'
+      - 'youtube_documentary/engine/package.json'
+      - 'youtube_documentary/engine/runtime/webgl_stage.mjs'
+      - 'youtube_documentary/engine/runtime/webgl_dependencies.json'
+      - 'youtube_documentary/tools/render_webgl_profile.mjs'
+      - 'youtube_documentary/tools/mix_webgl_profile.py'
+      - 'youtube_documentary/tools/style_contract.py'
+      - 'youtube_documentary/tools/production_policy.py'
+      - '.github/workflows/internet-message-webgl-smoke.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-native-webgl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DOCENGINE_NODE_MODULES: \${{ runner.temp }}/docengine-node/node_modules
+      DOCENGINE_PYTHON: python
+      DOCENGINE_BUILD: \${{ runner.temp }}/internet-message-build
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arena/b2ef2032-g
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install pinned shared WebGL runtime
+        run: |
+          python -m pip install numpy==2.4.6 Pillow==12.3.0 imageio-ffmpeg==0.6.0
+          npm install --prefix "$RUNNER_TEMP/docengine-node" --no-audit --no-fund \
+            three@0.180.0 puppeteer-core@24.20.0 @sparticuz/chromium@141.0.0 \
+            topojson-client@3.1.0 world-atlas@2.0.2
+
+      - name: Validate explanatory profile and authored materials
+        run: |
+          python youtube_documentary/tools/style_contract.py check --project youtube_documentary/engine/projects/internet_message
+          python youtube_documentary/tools/production_policy.py youtube_documentary/engine/projects/internet_message/display_manifest.json
+
+      - name: Render with the original Three.js WebGL engine
+        run: |
+          node youtube_documentary/tools/render_webgl_profile.mjs youtube_documentary/engine/projects/internet_message
+          python youtube_documentary/tools/mix_webgl_profile.py youtube_documentary/engine/projects/internet_message
+
+      - name: Decode and inspect the actual encoded MP4
+        run: |
+          VIDEO="$DOCENGINE_BUILD/How_The_Internet_Moves_A_Message_3D_Smoke.mp4"
+          test -s "$VIDEO"
+          ffprobe -v error -show_entries format=duration -show_entries stream=codec_name,width,height,r_frame_rate -of json "$VIDEO" | tee "$DOCENGINE_BUILD/ffprobe.json"
+          ffmpeg -hide_banner -v error -xerror -i "$VIDEO" -f null -
+          mkdir -p "$DOCENGINE_BUILD/review"
+          ffmpeg -hide_banner -v error -i "$VIDEO" -vf "fps=2,scale=480:-1,tile=4x5" -frames:v 1 -y "$DOCENGINE_BUILD/review/contact-sheet.jpg"
+
+      - name: Upload rendered video and technical review evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: internet-message-native-webgl-smoke
+          path: |
+            \${{ runner.temp }}/internet-message-build/How_The_Internet_Moves_A_Message_3D_Smoke.mp4
+            \${{ runner.temp }}/internet-message-build/ffprobe.json
+            \${{ runner.temp }}/internet-message-build/review/contact-sheet.jpg
+            \${{ runner.temp }}/internet-message-build/final_mux.log
+            \${{ runner.temp }}/internet-message-build/dialogue.wav
+            \${{ runner.temp }}/internet-message-build/music.wav
+            \${{ runner.temp }}/internet-message-build/editorial_fx.wav
+          if-no-files-found: warn
+          retention-days: 14
