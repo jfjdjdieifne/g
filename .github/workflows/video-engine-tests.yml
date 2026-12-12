@@ -6,11 +6,19 @@ on:
       - 'tests/**'
       - 'pyproject.toml'
       - '.github/workflows/video-engine-tests.yml'
+      - 'youtube_documentary/engine/projects/internet_message/**'
+      - 'youtube_documentary/tools/style_contract.py'
+      - 'youtube_documentary/tools/production_policy.py'
+      - 'youtube_documentary/tools/documentary_materials.py'
   pull_request:
     paths:
       - 'video_engine/**'
       - 'tests/**'
       - 'pyproject.toml'
+      - 'youtube_documentary/engine/projects/internet_message/**'
+      - 'youtube_documentary/tools/style_contract.py'
+      - 'youtube_documentary/tools/production_policy.py'
+      - 'youtube_documentary/tools/documentary_materials.py'
   workflow_dispatch:
 jobs:
   unit-tests:
@@ -20,6 +28,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check native scene JavaScript syntax
+        run: node --check youtube_documentary/engine/projects/internet_message/scene.mjs
       - name: Run dependency-free unit tests
         run: python -m unittest discover -s tests -v
       - name: Validate example production job
