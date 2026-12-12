@@ -125,8 +125,7 @@ export async function createFilm(S, cfg) {
     }), group);
     return { group, core, halo };
   }
-  const outgoing = makePacket(cyan);
-  const branches = [makePacket(cyan), makePacket(amber), makePacket(cyan)];
+  const packetFleet = [makePacket(cyan), makePacket(amber), makePacket(cyan)];
   const response = makePacket(amber);
   const arrivalGlow = mesh(new T.SphereGeometry(1.0, 24, 16), material("#6ce8d0", {
     transparent: true, opacity: 0.0, emissive: "#26c9a9", emissiveIntensity: 1.4,
@@ -155,16 +154,20 @@ export async function createFilm(S, cfg) {
     laptop.position.set(-11.0, 0, 0);
     router.position.set(0, 0, 0);
 
-    outgoing.group.visible = time >= C.leave && time < C.split;
-    if (outgoing.group.visible) {
-      const u = ease((time - C.leave) / (C.router - C.leave));
-      placePacket(outgoing, sourcePoint(u));
-    }
-
-    const splitProgress = ease((time - C.split) / (C.arrive - C.split));
-    branches.forEach((packet, i) => {
-      packet.group.visible = time >= C.split && time <= C.arrive + 0.4;
-      if (packet.group.visible) placePacket(packet, curves[i].getPoint(splitProgress), 1.0 + 0.08 * Math.sin(time * 8 + i));
+    const sourceEnd = C.router + 0.8;
+    packetFleet.forEach((packet, i) => {
+      const sourceStart = C.leave + i * 0.34;
+      if (time >= sourceStart && time < C.split) {
+        packet.group.visible = true;
+        const u = ease((time - sourceStart) / (sourceEnd - sourceStart));
+        placePacket(packet, sourcePoint(u));
+      } else if (time >= C.split && time <= C.arrive + 0.4) {
+        packet.group.visible = true;
+        const routeProgress = ease((time - C.split) / (C.arrive - C.split));
+        placePacket(packet, curves[i].getPoint(routeProgress), 1.0 + 0.08 * Math.sin(time * 8 + i));
+      } else {
+        packet.group.visible = false;
+      }
     });
 
     arrivalGlow.material.opacity = time >= C.arrive ? 0.28 * (1 - ease((time - C.arrive) / 1.0)) : 0.0;
@@ -196,8 +199,8 @@ export async function createFilm(S, cfg) {
       heading = "PACKETS CAN TAKE DIFFERENT PATHS";
       detail = "This branching route is an illustration, not a live trace.";
     } else {
-      heading = "THE DESTINATION REASSEMBLES THE DATA";
-      detail = "A response begins its journey back.";
+      heading = "THE DESTINATION RECEIVES THE DATA";
+      detail = "A response can travel back toward the sender.";
     }
     text({ heading, detail, x: 74, y: 66, size: 48, opacity: 1 });
     const fade = 1 - ease((time - 9.45) / 0.55);
