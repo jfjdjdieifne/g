@@ -58,6 +58,7 @@ class WebGLProfileAdapterTests(unittest.TestCase):
             profile = self._profile(root, "demo")
             (profile / "render.json").write_text(json.dumps({"movie_output": "final.mp4"}))
             tools = root / "youtube_documentary" / "tools"
+            tools.mkdir(parents=True, exist_ok=True)
             (tools / "render_webgl_profile.mjs").write_text("")
             (tools / "mix_webgl_profile.py").write_text("")
             workspace = root / "job"
