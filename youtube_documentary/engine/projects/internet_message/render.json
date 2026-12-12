@@ -1,0 +1,27 @@
+{
+  "build": "/tmp/internet_message_smoke",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "duration": 10,
+  "background": "#07131f",
+  "exposure": 1.1,
+  "environmentIntensity": 0.5,
+  "silent_output": "picture.mp4",
+  "movie_output": "How_The_Internet_Moves_A_Message_3D_Smoke.mp4",
+  "cues": {
+    "leave": 1.4,
+    "router": 3.25,
+    "split": 4.65,
+    "arrive": 7.25,
+    "return": 8.35,
+    "finish": 9.55
+  },
+  "audio_parts": [],
+  "score_sections": [
+    {"start": 0, "end": 3.25, "bpm": 108, "mode": "sparse", "root": 82.407, "density": 0.42},
+    {"start": 3.25, "end": 7.25, "bpm": 116, "mode": "pulse", "root": 73.416, "density": 0.48},
+    {"start": 7.25, "end": 10, "bpm": 104, "mode": "sparse", "root": 87.307, "density": 0.38}
+  ],
+  "effects": [1.4, 3.25, 4.65, 7.25, 8.35]
+}
