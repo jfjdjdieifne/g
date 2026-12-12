@@ -47,16 +47,19 @@ class WebGLProfileAdapter:
             "import path from 'node:path';"
             "import {pathToFileURL} from 'node:url';"
             "const d=process.env.DOCENGINE_NODE_MODULES;"
-            "for (const p of ['puppeteer-core/lib/esm/puppeteer/puppeteer-core.js',"
-            "'@sparticuz/chromium/build/esm/index.js',"
-            "'@sparticuz/chromium/build/esm/lambdafs.js','three/build/three.module.js']) "
-            "await import(pathToFileURL(path.join(d,p)));"
-            "console.log('webgl modules import successfully');"
+            "const {default:puppeteer}=await import(pathToFileURL(path.join(d,'puppeteer-core/lib/esm/puppeteer/puppeteer-core.js')));"
+            "const {default:chromium}=await import(pathToFileURL(path.join(d,'@sparticuz/chromium/build/esm/index.js')));"
+            "const {inflate}=await import(pathToFileURL(path.join(d,'@sparticuz/chromium/build/esm/lambdafs.js')));"
+            "const libs=await inflate(path.join(d,'@sparticuz/chromium/bin/al2023.tar.br'));"
+            "const browser=await puppeteer.launch({executablePath:await chromium.executablePath(),headless:true,"
+            "env:{...process.env,LD_LIBRARY_PATH:libs+'/lib:'+libs+':'+(process.env.LD_LIBRARY_PATH||'')},"
+            "args:[...chromium.args.filter(a=>a!=='--disable-gpu'),'--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});"
+            "await browser.close();console.log('packaged Chromium launched successfully');"
         )
         try:
             n = subprocess.run(
                 [node, "--input-type=module", "-e", node_check],
-                capture_output=True, text=True, timeout=30, env=env, check=False,
+                capture_output=True, text=True, timeout=60, env=env, check=False,
             )
             p = subprocess.run(
                 [python, "-c", "import numpy, PIL, imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())"],
