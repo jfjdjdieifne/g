@@ -106,6 +106,18 @@ class WebGLProfileAdapter:
         env = self._environment()
         env["DOCENGINE_BUILD"] = str(work)
         timeout = int(task.get("timeout_seconds", 14400))
+        material_gate = (
+            "import json,sys; "
+            "from documentary_materials import material_errors; "
+            "plan=json.load(open(sys.argv[1], encoding='utf-8')); "
+            "errors=material_errors(plan); "
+            "print('\\n'.join(errors) if errors else 'PASS: documentary materials'); "
+            "sys.exit(1 if errors else 0)"
+        )
+        run_tool(
+            [env["DOCENGINE_PYTHON"], "-c", material_gate, str(profile / "MATERIALS.json")],
+            timeout=60, env=env, cwd=str(self.tools),
+        )
         run_tool(
             [shutil.which("node") or "node", str(self.tools / "render_webgl_profile.mjs"), str(profile)],
             timeout=timeout, env=env, cwd=str(self.repo),
