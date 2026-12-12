@@ -27,6 +27,34 @@ class WebGLProfileAdapterTests(unittest.TestCase):
             errors = adapter.validate({"profile": "../../outside", "workspace": str(root / "job")})
             self.assertTrue(any("inside" in error for error in errors))
 
+    def test_execute_returns_workspace_relative_final_mp4_receipt(self):
+        import json
+        import os
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            profile = self._profile(root, "demo")
+            (profile / "render.json").write_text(json.dumps({"movie_output": "final.mp4"}))
+            tools = root / "youtube_documentary" / "tools"
+            (tools / "render_webgl_profile.mjs").write_text("")
+            (tools / "mix_webgl_profile.py").write_text("")
+            workspace = root / "job"
+
+            def fake_run(argv, **kwargs):
+                if argv[1].endswith("mix_webgl_profile.py"):
+                    output = Path(kwargs["env"]["DOCENGINE_BUILD"]) / "final.mp4"
+                    output.write_bytes(b"encoded")
+                return {"returncode": 0}
+
+            with patch("video_engine.adapters.webgl_profile.shutil.which", return_value="/usr/bin/node"), \
+                 patch("video_engine.adapters.webgl_profile.run_tool", side_effect=fake_run), \
+                 patch.dict(os.environ, {"DOCENGINE_NODE_MODULES": "/tmp/node_modules", "DOCENGINE_PYTHON": "python"}):
+                result = WebGLProfileAdapter(root).execute({"profile": "demo"}, str(workspace))
+
+            self.assertEqual(result["artifacts"], [{"path": "webgl/final.mp4"}])
+            self.assertEqual(result["bytes"], len(b"encoded"))
+
     def test_requires_material_and_style_gates(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
