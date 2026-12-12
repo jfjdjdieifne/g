@@ -11,15 +11,15 @@
     "START_HERE.md": "74900ef1636e2db09fd8a6712a6837c6acbadc356f7bd6d1977dfaad8e174dbd",
     "studio/ASSET_REGISTRY.json": "fe7f11b72e47dfef38efe699e0a20448ddd6f4527ce1f36a88786d92e30adc73",
     "studio/AUDIT_2026-10-16.md": "7d4981a299206518d31857685e827d91ccf1ffd8c0807ff35cbab700e2c71f8c",
-    "studio/CURRENT_STATE.json": "537ac8151ee69e6e4bf02c360cfbb2d749a978b012937dc229b96e7bc571ad0d",
+    "studio/CURRENT_STATE.json": "94310f0e111d5c74649cc81f3bb40299c11ff45e8879123dce54682551177bd4",
     "studio/EXTERNAL_DEPENDENCIES.json": "be7283854edc101cab5460e48a76ae590353bb536ad75ccef3fb316f3e8da80c",
-    "studio/FILE_CATALOG.json": "a3f1bf30d7778eb539328be0d9277d3fd169f80f388b6f5487daf8f249a3d439",
+    "studio/FILE_CATALOG.json": "5802ac8e3f663e4504361d2144ed4f19f5e891f81dd56ae0ce3d215ed72485bd",
     "studio/NEW_AGENT_PROMPT_AR.md": "9e49d33aa9fe9bc8a2d9a062de302a98a76ffe434829f551b2de1f9ecb7db101",
     "studio/OPERATIONS.md": "5385e6b4c4af66308aa795a2770230a6153c775f9622b75a2ac271ce1e9e9027",
     "studio/PROJECT.json": "cb4dfa324cf283e00ce24373147f1899da52710e9881dab7d16963901b92fecc",
     "studio/REFERENCE_INDEX.json": "dae61adbaaa93db37a096b5da31090fb2f06f4c241e48c124d67f6ee99d96981",
     "studio/STYLE_PLAYBOOK.md": "ef4342bb315a7dfd17ef703b060fd34ecf17bd0d31cde069d234752f22d5a0ab",
-    "studio/USER_RULES.md": "0eabe355024e0867e7bbf3b4de5397c8f60c3970ccf8f450f3398eeea743d5b1",
+    "studio/USER_RULES.md": "aa612055d6f4c197d8930ffcaac65fe58554a2196803f453b9851bd2c0ff38f0",
     "studio/tests/test_onboarding.py": "e95059deda7c04dd46e99227440698b0ce7697ec321a9e969dfcc4c7304b78ec",
     "studio/tools/projectctl.py": "126fa3d44172dd3575b8e1d0b3fb80cbd8e63461b1d2314afcdb903ea761207a",
     "studio/tools/refresh_catalog.py": "1db289bb830f4b099b1dd827a4cd07766f2cd18421f1514873be9808886dc1c5",
@@ -34,6 +34,7 @@
     "youtube_documentary/engine/voices/approved_voice03/VOICE_PROFILE.json": "f61612ca9b5314c62a1da66f68f53434e8968990dc4bce0134f5d007937d1eb4",
     "youtube_documentary/engine/voices/approved_voice03/approved_reference.mp3": "267bfaef4db50c6144ca4ed69cb9d320148d8574e7ca57d05c364d4fcfff9f0e",
     "youtube_documentary/engine/voices/approved_voice03/approved_reference.wav": "3b1d19016ec5387f0b7c85147237a74c1e15fc3e2fbbf10a3c6974921a5c60e1",
-    "youtube_documentary/engine/voices/approved_voice03/delivery.json": "1a8217994e3aa22cb6a21b11be6c6044937d542a7ff10e261a233d689cf7b7ec"
+    "youtube_documentary/engine/voices/approved_voice03/delivery.json": "1a8217994e3aa22cb6a21b11be6c6044937d542a7ff10e261a233d689cf7b7ec",
+    "studio/ENGINE_AUDIT_2026-12-12.md": "cf4bb28c1da825cb8b9430df4edb84614d41a703e88e80e8f50564e662a02885"
   }
 }
