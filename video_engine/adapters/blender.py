@@ -70,7 +70,15 @@ class BlenderAdapter:
             "--frame-start", str(int(task.get("frame_start", 1))),
             "--frame-end", str(int(task.get("frame_end", 1))), "--render-anim",
         ]
-        return run_tool(argv, timeout=int(task.get("timeout_seconds", 7200)), cwd=str(Path(workspace).resolve()))
+        run_tool(argv, timeout=int(task.get("timeout_seconds", 7200)), cwd=str(Path(workspace).resolve()))
+        matches = sorted(p for p in output.parent.glob(output.name + "*") if p.is_file())
+        if output.is_file() and output not in matches:
+            matches.insert(0, output)
+        if not matches:
+            raise RuntimeError(f"Blender completed but no output frames/files were found for: {output}")
+        root = Path(workspace).resolve()
+        artifacts = [{"path": path.relative_to(root).as_posix()} for path in matches]
+        return {"artifact": str(matches[0]), "artifacts": artifacts, "frame_count": len(matches)}
 
     def inspect(self, artifact):
         path = Path(artifact)
