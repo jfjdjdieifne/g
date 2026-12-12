@@ -41,6 +41,7 @@ class ChromiumSceneAdapterTests(unittest.TestCase):
             self.assertEqual(kwargs["env"]["VIDEO_ENGINE_WORKSPACE"], str(workspace.resolve()))
             self.assertEqual(result["artifact"], str(workspace / "renders" / "shot_test.mp4"))
             self.assertEqual(result["artifact_bytes"], len(b"fake-encoded-mp4"))
+            self.assertEqual(result["artifacts"], [{"path": "renders/shot_test.mp4"}])
 
     def test_rejects_config_path_escape(self):
         with tempfile.TemporaryDirectory() as directory:
