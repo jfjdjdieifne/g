@@ -77,6 +77,30 @@ class WebGLProfileAdapterTests(unittest.TestCase):
             self.assertEqual(result["artifacts"], [{"path": "webgl/final.mp4"}])
             self.assertEqual(result["bytes"], len(b"encoded"))
 
+
+    def test_repository_internet_profile_passes_style_material_and_display_gates(self):
+        import json
+        import sys
+
+        repo = Path(__file__).resolve().parents[1]
+        project = repo / "youtube_documentary" / "engine" / "projects" / "internet_message"
+        tools = repo / "youtube_documentary" / "tools"
+        sys.path.insert(0, str(tools))
+        from style_contract import style_errors
+        from documentary_materials import material_errors
+        from production_policy import display_errors
+
+        materials = json.loads((project / "MATERIALS.json").read_text(encoding="utf-8"))
+        style = json.loads((project / "style_contract.json").read_text(encoding="utf-8"))
+        display = json.loads((project / "display_manifest.json").read_text(encoding="utf-8"))
+        render = json.loads((project / "render.json").read_text(encoding="utf-8"))
+
+        self.assertEqual(style_errors(style, materials), [])
+        self.assertEqual(material_errors(materials), [])
+        self.assertEqual(display_errors(display), [])
+        self.assertEqual(render["duration"], 10)
+        self.assertEqual(render["fps"], 24)
+
     def test_requires_material_and_style_gates(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
