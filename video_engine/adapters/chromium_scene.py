@@ -125,6 +125,7 @@ class ChromiumSceneAdapter:
             raise RuntimeError(f"renderer exited successfully but output is missing: {output_path}")
         result["artifact"] = str(output_path)
         result["artifact_bytes"] = output_path.stat().st_size
+        result["artifacts"] = [{"path": output_path.relative_to(job_root).as_posix()}]
         return result
 
     def inspect(self, artifact):
