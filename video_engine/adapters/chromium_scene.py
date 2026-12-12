@@ -6,6 +6,7 @@ The probe launches Chromium; file presence alone is not runtime availability.
 """
 from pathlib import Path
 import math
+import os
 import shutil
 import subprocess
 
@@ -89,15 +90,42 @@ class ChromiumSceneAdapter:
         errors = self.validate(task)
         if errors:
             raise ValueError("; ".join(errors))
+        if not workspace:
+            raise ValueError("workspace is required for isolated scene rendering")
+
+        job_root = Path(workspace).resolve()
+        job_root.mkdir(parents=True, exist_ok=True)
+        render_root = job_root / "renders"
+        render_root.mkdir(parents=True, exist_ok=True)
         config = (self.project / task["scene_config"]).resolve()
-        argv = ["python3", str(self.project / "tools" / "build_scene.py"), str(config)]
-        if task.get("output_name") is not None:
-            argv.append(str(task["output_name"]))
+        output_name = task.get("output_name") or f"{config.stem}.mp4"
+        output_path = (render_root / output_name).resolve()
+        try:
+            output_path.relative_to(render_root)
+        except ValueError as exc:
+            raise ValueError("output_name must stay inside the job render directory") from exc
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+
+        argv = [
+            "python3", str(self.project / "tools" / "build_scene.py"),
+            str(config), output_name,
+        ]
         if task.get("poster_time") is not None:
-            if task.get("output_name") is None:
-                argv.append("")
             argv.append(str(task["poster_time"]))
-        return run_tool(argv, timeout=int(task.get("timeout_seconds", 7200)))
+        env = os.environ.copy()
+        env["VIDEO_ENGINE_WORKSPACE"] = str(job_root)
+        env["VIDEO_ENGINE_OUTPUT_DIR"] = str(render_root)
+        result = run_tool(
+            argv,
+            timeout=int(task.get("timeout_seconds", 7200)),
+            env=env,
+            cwd=str(self.project),
+        )
+        if not output_path.is_file():
+            raise RuntimeError(f"renderer exited successfully but output is missing: {output_path}")
+        result["artifact"] = str(output_path)
+        result["artifact_bytes"] = output_path.stat().st_size
+        return result
 
     def inspect(self, artifact):
         path = Path(artifact)
