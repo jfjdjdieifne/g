@@ -10,7 +10,7 @@ import shutil
 import subprocess
 
 from .command import run_tool
-from .adapters.ffmpeg import FFmpegAdapter
+from .ffmpeg import FFmpegAdapter
 
 
 class ChromiumSceneAdapter:
