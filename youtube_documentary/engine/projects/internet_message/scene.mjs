@@ -101,7 +101,8 @@ export async function createFilm(S, cfg) {
   }
 
   // Cables have actual depth and connect the devices through the same space.
-  const sourceCable = tube([[-8.6, 0.05, 0], [-6.5, 0.15, 0], [-4.2, 0.12, 0], [-2.0, 0.1, 0]], cableMat, 0.11);
+  const sourceCurve = new T.CatmullRomCurve3([V(-8.6, 0.55, 0), V(-6.5, 0.72, 0), V(-4.2, 0.62, 0), V(-2.0, 0.55, 0)]);
+  const sourceCable = mesh(new T.TubeGeometry(sourceCurve, 72, 0.11, 8, false), cableMat);
   const branchPaths = [
     [V(1.85, 0.12, 0.0), V(4.2, 0.55, -1.2), V(7.4, 0.8, -4.8), V(12.0, 0.7, -5.0)],
     [V(1.85, 0.12, 0.0), V(4.7, 0.65, 0.0), V(8.5, 0.7, 0.0), V(12.0, 0.7, 0.0)],
@@ -133,7 +134,7 @@ export async function createFilm(S, cfg) {
   }), servers[1]);
   arrivalGlow.position.set(0, 2.8, 1.9);
 
-  const sourcePoint = t => V(0, 0.65, 0).lerp(V(1.8, 0.55, 0), ease(t));
+  const sourcePoint = t => sourceCurve.getPoint(ease(t));
   function placePacket(packet, point, scale = 1) {
     packet.group.position.copy(point);
     packet.group.scale.setScalar(scale);
@@ -157,7 +158,7 @@ export async function createFilm(S, cfg) {
     outgoing.group.visible = time >= C.leave && time < C.split;
     if (outgoing.group.visible) {
       const u = ease((time - C.leave) / (C.router - C.leave));
-      placePacket(outgoing, sourcePoint(u).add(V(-10.0, 0.75, 0)));
+      placePacket(outgoing, sourcePoint(u));
     }
 
     const splitProgress = ease((time - C.split) / (C.arrive - C.split));
