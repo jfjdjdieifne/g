@@ -1,0 +1,8 @@
+{
+  "schema": "film-style-contract/1",
+  "style_id": "pure_explainer",
+  "selection_evidence": "User explicitly requested a new video produced through the original engine after its repair; this is a short technical smoke scene to verify the native Three.js/WebGL path, not a finished film approval.",
+  "approval_status": "Engine smoke test only; not a user-approved film.",
+  "spoken_and_display_language": "English",
+  "captions": "off"
+}
