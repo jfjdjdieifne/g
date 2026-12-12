@@ -44,3 +44,15 @@
 
 ## Handoff rule
 A new session should start by reading this file plus the three current authority files in `studio/`, checking the active branch head and the latest Actions run, then continue from the next-work list. This report is a dated checkpoint, not a replacement for the live repository state.
+
+
+## 2026-12-12 — targeted runtime audit and repairs
+
+See [ENGINE_AUDIT_2026-12-12.md](ENGINE_AUDIT_2026-12-12.md) for exact findings, commit IDs and verification limits.
+
+- Hardened TaskRunner receipt IDs, missing-dependency diagnostics, workspace confinement and declared-artifact hash checks.
+- Isolated the existing Chromium scene renderer's frame/audio/output paths per job to prevent cross-job collisions.
+- Wired the existing Chromium adapter to the job workspace and made it return an explicit artifact record.
+- Added regression tests for the new behavior.
+- **Not yet verified:** the new test suite has not been executed; the GitHub connector showed no Actions run/status for the test commit. No real MP4 smoke render was performed during this audit.
+- Remaining next step: run the full test suite on this exact branch, then render and inspect one real scene through the original Chromium/Three.js renderer. Do not use Pillow/NumPy fallback or claim cinematic quality from metadata/tests.
