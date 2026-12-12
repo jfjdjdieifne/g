@@ -13,8 +13,8 @@
     {
       "path": ".github/workflows/studio-checks.yml",
       "category": "entrypoint_or_current_pointer",
-      "bytes": 659,
-      "sha256": "7c96589c7145fc0950ecaaaeb9c57ba1851d0f13a461c0c6da1c5e80d64ba2a6"
+      "bytes": 1596,
+      "sha256": "44dc0434be5e0f788c7c3403de79d4a9a7ee51511a7497d467fe90229ea399d6"
     },
     {
       "path": ".gitignore",
@@ -41,6 +41,18 @@
       "sha256": "74900ef1636e2db09fd8a6712a6837c6acbadc356f7bd6d1977dfaad8e174dbd"
     },
     {
+      "path": "studio/ARENA_TASK_ADAM_10S.md",
+      "category": "current_authority_or_audit",
+      "bytes": 6669,
+      "sha256": "055f2c52e08bac4a6a2becf90e70a21facdb5af3e498e69bca2e94eeb95f90cd"
+    },
+    {
+      "path": "studio/ARENA_TASK_INCREMENT_3_10S_EXPLAINER.md",
+      "category": "current_authority_or_audit",
+      "bytes": 4572,
+      "sha256": "b944aca65ef158f75b9c67f395468d075875c3a317fb3a24773fe3ba9aeab137"
+    },
+    {
       "path": "studio/ASSET_REGISTRY.json",
       "category": "current_authority_or_audit",
       "bytes": 12246,
@@ -59,10 +71,70 @@
       "sha256": "94310f0e111d5c74649cc81f3bb40299c11ff45e8879123dce54682551177bd4"
     },
     {
+      "path": "studio/ENGINE_AUDIT_2026-12-12.md",
+      "category": "current_authority_or_audit",
+      "bytes": 4884,
+      "sha256": "cf4bb28c1da825cb8b9430df4edb84614d41a703e88e80e8f50564e662a02885"
+    },
+    {
+      "path": "studio/ENGINE_CANDIDATE_REGISTRY.md",
+      "category": "current_authority_or_audit",
+      "bytes": 4925,
+      "sha256": "869e86267fe95cf5b5f81465f2af490c96b954aadef66c0336d8c171050fbce9"
+    },
+    {
+      "path": "studio/ENGINE_PROGRESS_2026-12-11.md",
+      "category": "current_authority_or_audit",
+      "bytes": 6520,
+      "sha256": "219ab8b0bca9a76ef7a0e3309f1a5f6a4c88b61874fa669aa5f1c1641214f98a"
+    },
+    {
       "path": "studio/EXTERNAL_DEPENDENCIES.json",
       "category": "current_authority_or_audit",
       "bytes": 6141,
       "sha256": "be7283854edc101cab5460e48a76ae590353bb536ad75ccef3fb316f3e8da80c"
+    },
+    {
+      "path": "studio/NEW_AGENT_PROMPT_AR.md",
+      "category": "current_authority_or_audit",
+      "bytes": 3322,
+      "sha256": "9e49d33aa9fe9bc8a2d9a062de302a98a76ffe434829f551b2de1f9ecb7db101"
+    },
+    {
+      "path": "studio/OPERATIONS.md",
+      "category": "current_authority_or_audit",
+      "bytes": 9690,
+      "sha256": "5385e6b4c4af66308aa795a2770230a6153c775f9622b75a2ac271ce1e9e9027"
+    },
+    {
+      "path": "studio/PROJECT.json",
+      "category": "current_authority_or_audit",
+      "bytes": 2661,
+      "sha256": "cb4dfa324cf283e00ce24373147f1899da52710e9881dab7d16963901b92fecc"
+    },
+    {
+      "path": "studio/REFERENCE_INDEX.json",
+      "category": "current_authority_or_audit",
+      "bytes": 3095,
+      "sha256": "dae61adbaaa93db37a096b5da31090fb2f06f4c241e48c124d67f6ee99d96981"
+    },
+    {
+      "path": "studio/STYLE_PLAYBOOK.md",
+      "category": "current_authority_or_audit",
+      "bytes": 3254,
+      "sha256": "ef4342bb315a7dfd17ef703b060fd34ecf17bd0d31cde069d234752f22d5a0ab"
+    },
+    {
+      "path": "studio/UNIVERSAL_VIDEO_ENGINE_SPEC.md",
+      "category": "current_authority_or_audit",
+      "bytes": 8925,
+      "sha256": "99cbcb4339b7c1403681280fc1ee0173bfe9151d72ce815a442cfdf0039d4879"
+    },
+    {
+      "path": "studio/USER_RULES.md",
+      "category": "current_authority_or_audit",
+      "bytes": 10597,
+      "sha256": "aa612055d6f4c197d8930ffcaac65fe58554a2196803f453b9851bd2c0ff38f0"
     },
     {
       "path": "studio/history/pre_organization/AGENTS.md",
@@ -137,28 +209,16 @@
       "sha256": "14de739c5537a3191fec99e3fb17ad78e7182503b9c77e8bc3e800df9417d5f0"
     },
     {
-      "path": "studio/history/pre_organization/youtube_documentary/engine/AGENT_BRIEF.md",
+      "path": "studio/history/pre_organization/youtube_documentary/HANDOFF.md",
       "category": "historical_snapshot_not_current_instructions",
-      "bytes": 19503,
-      "sha256": "e6322642510e2bc7adfaab7868a1c239fe7faf5cd98b17679b25c9b524aa0390"
-    },
-    {
-      "path": "studio/history/pre_organization/youtube_documentary/engine/HANDOFF_STATE.json",
-      "category": "historical_snapshot_not_current_instructions",
-      "bytes": 44567,
-      "sha256": "98337bc95470e4a517f736b35c59aefa862291d85c23e427dbcb4804a34a8b9c"
+      "bytes": 26556,
+      "sha256": "79b1becd38f512753deb0014420d1a8260a64cb89838f2f4089b3081ef817617"
     },
     {
       "path": "studio/history/pre_organization/youtube_documentary/HANDOFF_WORKFLOW_AND_STYLE.md",
       "category": "historical_snapshot_not_current_instructions",
       "bytes": 11787,
       "sha256": "2300f71e03000abcd02675e7fe029f7188507924a5b54ef46a3bb03edb1cb945"
-    },
-    {
-      "path": "studio/history/pre_organization/youtube_documentary/HANDOFF.md",
-      "category": "historical_snapshot_not_current_instructions",
-      "bytes": 26556,
-      "sha256": "79b1becd38f512753deb0014420d1a8260a64cb89838f2f4089b3081ef817617"
     },
     {
       "path": "studio/history/pre_organization/youtube_documentary/README.md",
@@ -179,34 +239,22 @@
       "sha256": "582b282426b05fe9c8b5c5ac9779662511eb88afcb7e407168fc834d408967ba"
     },
     {
-      "path": "studio/NEW_AGENT_PROMPT_AR.md",
-      "category": "current_authority_or_audit",
-      "bytes": 3322,
-      "sha256": "9e49d33aa9fe9bc8a2d9a062de302a98a76ffe434829f551b2de1f9ecb7db101"
+      "path": "studio/history/pre_organization/youtube_documentary/engine/AGENT_BRIEF.md",
+      "category": "historical_snapshot_not_current_instructions",
+      "bytes": 19503,
+      "sha256": "e6322642510e2bc7adfaab7868a1c239fe7faf5cd98b17679b25c9b524aa0390"
     },
     {
-      "path": "studio/OPERATIONS.md",
-      "category": "current_authority_or_audit",
-      "bytes": 9690,
-      "sha256": "5385e6b4c4af66308aa795a2770230a6153c775f9622b75a2ac271ce1e9e9027"
+      "path": "studio/history/pre_organization/youtube_documentary/engine/HANDOFF_STATE.json",
+      "category": "historical_snapshot_not_current_instructions",
+      "bytes": 44567,
+      "sha256": "98337bc95470e4a517f736b35c59aefa862291d85c23e427dbcb4804a34a8b9c"
     },
     {
-      "path": "studio/PROJECT.json",
+      "path": "studio/schemas/production-job.schema.json",
       "category": "current_authority_or_audit",
-      "bytes": 2661,
-      "sha256": "cb4dfa324cf283e00ce24373147f1899da52710e9881dab7d16963901b92fecc"
-    },
-    {
-      "path": "studio/REFERENCE_INDEX.json",
-      "category": "current_authority_or_audit",
-      "bytes": 3095,
-      "sha256": "dae61adbaaa93db37a096b5da31090fb2f06f4c241e48c124d67f6ee99d96981"
-    },
-    {
-      "path": "studio/STYLE_PLAYBOOK.md",
-      "category": "current_authority_or_audit",
-      "bytes": 3254,
-      "sha256": "ef4342bb315a7dfd17ef703b060fd34ecf17bd0d31cde069d234752f22d5a0ab"
+      "bytes": 6293,
+      "sha256": "31ff5e9800ac253d69ef1351d12c655b922509396b7820cc3428714d0a884287"
     },
     {
       "path": "studio/tests/test_onboarding.py",
@@ -225,12 +273,6 @@
       "category": "onboarding_tool_or_test",
       "bytes": 4303,
       "sha256": "1db289bb830f4b099b1dd827a4cd07766f2cd18421f1514873be9808886dc1c5"
-    },
-    {
-      "path": "studio/USER_RULES.md",
-      "category": "current_authority_or_audit",
-      "bytes": 10597,
-      "sha256": "aa612055d6f4c197d8930ffcaac65fe58554a2196803f453b9851bd2c0ff38f0"
     },
     {
       "path": "youtube_documentary/.gitignore",
@@ -317,112 +359,22 @@
       "sha256": "a45c8f1bbc9368d9bbf08aa71d943b035e36a4d8a64cca89fbf33f547142a4e1"
     },
     {
-      "path": "youtube_documentary/assets_global/bank/bank_facade_day.jpg",
-      "category": "shared_asset",
-      "bytes": 312167,
-      "sha256": "da5dc76b9cf1af039c6542d0d267076678af0ae0590a2055dcadf29f54894d04"
-    },
-    {
-      "path": "youtube_documentary/assets_global/bank/bank_hall_dark.jpg",
-      "category": "shared_asset",
-      "bytes": 160622,
-      "sha256": "1cb2ef5f88dffe86d111608fe780cd67aed8ec14ebad9eb6e95a09bf9c5d65e2"
-    },
-    {
-      "path": "youtube_documentary/assets_global/bank/walk_front.png",
-      "category": "shared_asset",
-      "bytes": 22302,
-      "sha256": "b2a50096c02af0731753a854792a3c0f4d3e5bc7078603c418d135ab0ce91470"
-    },
-    {
-      "path": "youtube_documentary/assets_global/bank/walk_side.png",
-      "category": "shared_asset",
-      "bytes": 24630,
-      "sha256": "9754217d637aa95e17f611a06cc63956328db41136d06b6d2a00e5071c4f2686"
-    },
-    {
-      "path": "youtube_documentary/assets_global/bank/walker_back.png",
-      "category": "shared_asset",
-      "bytes": 561137,
-      "sha256": "0ea0408d6243c882c009b5e45a55be520a3a4a0436fc8e0a4c1d62bc5de56560"
-    },
-    {
-      "path": "youtube_documentary/assets_global/bank/walker_side.png",
-      "category": "shared_asset",
-      "bytes": 601387,
-      "sha256": "3788bf34fdb0b4132a60bfffa67025db36d9b6c572698abad04a5ed5ee130739"
-    },
-    {
-      "path": "youtube_documentary/assets_global/earth/earth_2048.jpg",
-      "category": "shared_asset",
-      "bytes": 238676,
-      "sha256": "5b54cc586c6cbf2b28762ef4d4011f6cf4227a8b93a637b818a0c54090ce6c2c"
-    },
-    {
-      "path": "youtube_documentary/assets_global/earth/earth_4096.jpg",
-      "category": "shared_asset",
-      "bytes": 1271128,
-      "sha256": "ad12dc2c0cd80a9f81872d62fd140f1937f3662a0ff405750bd30db81c88059e"
-    },
-    {
-      "path": "youtube_documentary/assets_global/fonts/DejaVu_LICENSE.txt",
-      "category": "shared_asset",
-      "bytes": 3859,
-      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
-    },
-    {
-      "path": "youtube_documentary/assets_global/fonts/DejaVuSans-Bold.ttf",
-      "category": "shared_asset",
-      "bytes": 708920,
-      "sha256": "0d977336a6d5fba34eab8e3199eb218327161b5143749f802982c2bc34df0c96"
-    },
-    {
-      "path": "youtube_documentary/assets_global/fonts/DejaVuSans.ttf",
-      "category": "shared_asset",
-      "bytes": 759720,
-      "sha256": "abdc775b21b1bc470d50c97e790d276f2054b7504e56e5bd3e64f48d68582322"
-    },
-    {
-      "path": "youtube_documentary/assets_global/fonts/NotoNaskhArabic-Bold.ttf",
-      "category": "shared_asset",
-      "bytes": 184164,
-      "sha256": "7432f2350487d9f784b47a24526d9fc48f2712bb6c2ff602898b104b0c26ee80"
-    },
-    {
-      "path": "youtube_documentary/assets_global/fonts/NotoNaskhArabic-Regular.ttf",
-      "category": "shared_asset",
-      "bytes": 178388,
-      "sha256": "2f4b88e6ee50fa82c617e2d1d4ba18281cb1c6cd71c3af3ec64970c23995db4b"
-    },
-    {
-      "path": "youtube_documentary/assets_global/geo/latam_10m.json",
-      "category": "shared_asset",
-      "bytes": 2983427,
-      "sha256": "c13a386fc5e4b6f644460f7890c2a1f19a457c105c11fbb9df57abdfd7be2ffd"
-    },
-    {
-      "path": "youtube_documentary/assets_global/geo/supply_route_supplement_110m.json",
-      "category": "shared_asset",
-      "bytes": 2224,
-      "sha256": "c1d6c77210f996f9ca1b7d0178b80109a88f377244d62cb42a4d3f1b086daff7"
-    },
-    {
-      "path": "youtube_documentary/config/bank_scene01.json",
+      "path": "youtube_documentary/DEMO1_ESCOBAR/README_demo1_v0.1.md",
       "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 3913,
-      "sha256": "b0b3fb37bc19f8ddb6e6d95dda2415a6dc820676e682ec33520282699ba8abe9"
+      "bytes": 3774,
+      "sha256": "b863e121d8db65e48666c1cd2954aef4700f88f6e802fbcf840914d0a0151145"
     },
     {
-      "path": "youtube_documentary/config/escobar_scene01.json",
+      "path": "youtube_documentary/DEMO1_ESCOBAR/README_demo1_v0.2.md",
       "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 3329,
-      "sha256": "f3ab88d29e57b9a9e708dd7d009aae513abb9b6eac43f80298f0ba21ba646a6e"
+      "bytes": 4818,
+      "sha256": "c48035787cc7616c5b2f06b416a6ff2ba9cc5c3fa2a93278d90212d7a0e67337"
     },
     {
-      "path": "youtube_documentary/config/geo_scene01.json",
+      "path": "youtube_documentary/DEMO1_ESCOBAR/README_demo1_v0.3.md",
       "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 2061,
-      "sha256": "484e8d36096e47d31a18f5b6e954655a65b99a928bc4d15ea1187220b080218d"
+      "bytes": 6518,
+      "sha256": "44bcc9b42fc6769c5785fd4107311050e583c39cc30bb26c8b20c9710be709b8"
     },
     {
       "path": "youtube_documentary/DEMO1_ESCOBAR/assets/candidate_portrait.jpg",
@@ -479,16 +431,16 @@
       "sha256": "0ed0bf8cb0aecc95aaa9d5b9456ee8c0dd938bd5e36ea9b6a2e8a8173c7c39f0"
     },
     {
-      "path": "youtube_documentary/DEMO1_ESCOBAR/assets/hero_silhouette_dark.png",
-      "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 61883,
-      "sha256": "8eda190da8e880578473808209944418edbbec29ee28bab0ffeb32d9023ca323"
-    },
-    {
       "path": "youtube_documentary/DEMO1_ESCOBAR/assets/hero_silhouette.png",
       "category": "historical_guide_or_supporting_project_file_not_current_policy",
       "bytes": 45227,
       "sha256": "5080115bc2246047db46ab59e0a59c34924325c46f7b4acef916d96588e76a1d"
+    },
+    {
+      "path": "youtube_documentary/DEMO1_ESCOBAR/assets/hero_silhouette_dark.png",
+      "category": "historical_guide_or_supporting_project_file_not_current_policy",
+      "bytes": 61883,
+      "sha256": "8eda190da8e880578473808209944418edbbec29ee28bab0ffeb32d9023ca323"
     },
     {
       "path": "youtube_documentary/DEMO1_ESCOBAR/assets/hero_solo_cc0.jpg",
@@ -521,22 +473,148 @@
       "sha256": "ba11d599c8d7c00cd05910b8d5a56ed5405af2784c0f8255c9285f4733c7cb5b"
     },
     {
-      "path": "youtube_documentary/DEMO1_ESCOBAR/README_demo1_v0.1.md",
-      "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 3774,
-      "sha256": "b863e121d8db65e48666c1cd2954aef4700f88f6e802fbcf840914d0a0151145"
+      "path": "youtube_documentary/HANDOFF.md",
+      "category": "entrypoint_or_current_pointer",
+      "bytes": 720,
+      "sha256": "ec08cdc82c069dd3159615d487d9dd3dc9468f891d4a6bb507b78434448e3828"
     },
     {
-      "path": "youtube_documentary/DEMO1_ESCOBAR/README_demo1_v0.2.md",
+      "path": "youtube_documentary/HANDOFF_WORKFLOW_AND_STYLE.md",
       "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 4818,
-      "sha256": "c48035787cc7616c5b2f06b416a6ff2ba9cc5c3fa2a93278d90212d7a0e67337"
+      "bytes": 12152,
+      "sha256": "a18dbd3ddcaaf05792c277efae427efbb615d666bb919782ba7eb39861231d25"
     },
     {
-      "path": "youtube_documentary/DEMO1_ESCOBAR/README_demo1_v0.3.md",
+      "path": "youtube_documentary/README.md",
+      "category": "entrypoint_or_current_pointer",
+      "bytes": 718,
+      "sha256": "4bd21ef182167d84fc8ec38e92cca0eba5ac8d8fceecdd035e532ed29e0b1785"
+    },
+    {
+      "path": "youtube_documentary/SHA256SUMS.txt",
       "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 6518,
-      "sha256": "44bcc9b42fc6769c5785fd4107311050e583c39cc30bb26c8b20c9710be709b8"
+      "bytes": 5968,
+      "sha256": "2a0fd38a17dcfd6d9be3893a326fd28a7596ad65d9e970dbc2088be93017280b"
+    },
+    {
+      "path": "youtube_documentary/START_HERE.md",
+      "category": "entrypoint_or_current_pointer",
+      "bytes": 726,
+      "sha256": "8eab8c4d16ce7b22e2f6695008282e01204f4fc5fa726b1a4e026879506f0472"
+    },
+    {
+      "path": "youtube_documentary/USER_VIDEO_PROFILE.yaml",
+      "category": "historical_guide_or_supporting_project_file_not_current_policy",
+      "bytes": 530,
+      "sha256": "9e90cfd9f30986f433f9b11ccdba691c119f150d3ab30d19e61339d489afdcfc"
+    },
+    {
+      "path": "youtube_documentary/assets_global/bank/bank_facade_day.jpg",
+      "category": "shared_asset",
+      "bytes": 312167,
+      "sha256": "da5dc76b9cf1af039c6542d0d267076678af0ae0590a2055dcadf29f54894d04"
+    },
+    {
+      "path": "youtube_documentary/assets_global/bank/bank_hall_dark.jpg",
+      "category": "shared_asset",
+      "bytes": 160622,
+      "sha256": "1cb2ef5f88dffe86d111608fe780cd67aed8ec14ebad9eb6e95a09bf9c5d65e2"
+    },
+    {
+      "path": "youtube_documentary/assets_global/bank/walk_front.png",
+      "category": "shared_asset",
+      "bytes": 22302,
+      "sha256": "b2a50096c02af0731753a854792a3c0f4d3e5bc7078603c418d135ab0ce91470"
+    },
+    {
+      "path": "youtube_documentary/assets_global/bank/walk_side.png",
+      "category": "shared_asset",
+      "bytes": 24630,
+      "sha256": "9754217d637aa95e17f611a06cc63956328db41136d06b6d2a00e5071c4f2686"
+    },
+    {
+      "path": "youtube_documentary/assets_global/bank/walker_back.png",
+      "category": "shared_asset",
+      "bytes": 561137,
+      "sha256": "0ea0408d6243c882c009b5e45a55be520a3a4a0436fc8e0a4c1d62bc5de56560"
+    },
+    {
+      "path": "youtube_documentary/assets_global/bank/walker_side.png",
+      "category": "shared_asset",
+      "bytes": 601387,
+      "sha256": "3788bf34fdb0b4132a60bfffa67025db36d9b6c572698abad04a5ed5ee130739"
+    },
+    {
+      "path": "youtube_documentary/assets_global/earth/earth_2048.jpg",
+      "category": "shared_asset",
+      "bytes": 238676,
+      "sha256": "5b54cc586c6cbf2b28762ef4d4011f6cf4227a8b93a637b818a0c54090ce6c2c"
+    },
+    {
+      "path": "youtube_documentary/assets_global/earth/earth_4096.jpg",
+      "category": "shared_asset",
+      "bytes": 1271128,
+      "sha256": "ad12dc2c0cd80a9f81872d62fd140f1937f3662a0ff405750bd30db81c88059e"
+    },
+    {
+      "path": "youtube_documentary/assets_global/fonts/DejaVuSans-Bold.ttf",
+      "category": "shared_asset",
+      "bytes": 708920,
+      "sha256": "0d977336a6d5fba34eab8e3199eb218327161b5143749f802982c2bc34df0c96"
+    },
+    {
+      "path": "youtube_documentary/assets_global/fonts/DejaVuSans.ttf",
+      "category": "shared_asset",
+      "bytes": 759720,
+      "sha256": "abdc775b21b1bc470d50c97e790d276f2054b7504e56e5bd3e64f48d68582322"
+    },
+    {
+      "path": "youtube_documentary/assets_global/fonts/DejaVu_LICENSE.txt",
+      "category": "shared_asset",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "youtube_documentary/assets_global/fonts/NotoNaskhArabic-Bold.ttf",
+      "category": "shared_asset",
+      "bytes": 184164,
+      "sha256": "7432f2350487d9f784b47a24526d9fc48f2712bb6c2ff602898b104b0c26ee80"
+    },
+    {
+      "path": "youtube_documentary/assets_global/fonts/NotoNaskhArabic-Regular.ttf",
+      "category": "shared_asset",
+      "bytes": 178388,
+      "sha256": "2f4b88e6ee50fa82c617e2d1d4ba18281cb1c6cd71c3af3ec64970c23995db4b"
+    },
+    {
+      "path": "youtube_documentary/assets_global/geo/latam_10m.json",
+      "category": "shared_asset",
+      "bytes": 2983427,
+      "sha256": "c13a386fc5e4b6f644460f7890c2a1f19a457c105c11fbb9df57abdfd7be2ffd"
+    },
+    {
+      "path": "youtube_documentary/assets_global/geo/supply_route_supplement_110m.json",
+      "category": "shared_asset",
+      "bytes": 2224,
+      "sha256": "c1d6c77210f996f9ca1b7d0178b80109a88f377244d62cb42a4d3f1b086daff7"
+    },
+    {
+      "path": "youtube_documentary/config/bank_scene01.json",
+      "category": "historical_guide_or_supporting_project_file_not_current_policy",
+      "bytes": 3913,
+      "sha256": "b0b3fb37bc19f8ddb6e6d95dda2415a6dc820676e682ec33520282699ba8abe9"
+    },
+    {
+      "path": "youtube_documentary/config/escobar_scene01.json",
+      "category": "historical_guide_or_supporting_project_file_not_current_policy",
+      "bytes": 3329,
+      "sha256": "f3ab88d29e57b9a9e708dd7d009aae513abb9b6eac43f80298f0ba21ba646a6e"
+    },
+    {
+      "path": "youtube_documentary/config/geo_scene01.json",
+      "category": "historical_guide_or_supporting_project_file_not_current_policy",
+      "bytes": 2061,
+      "sha256": "484e8d36096e47d31a18f5b6e954655a65b99a928bc4d15ea1187220b080218d"
     },
     {
       "path": "youtube_documentary/engine/AGENT_BRIEF.md",
@@ -545,16 +623,100 @@
       "sha256": "b4d87d2213eb9dd835e810a17a3615df86598432c86f8758ea65ba5913d1bb52"
     },
     {
-      "path": "youtube_documentary/engine/cli/storyboard.mjs",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 3589,
-      "sha256": "d7eceafa94f303f71ef45d516db306743725971fc6164220ab0c56b3993b59e1"
-    },
-    {
       "path": "youtube_documentary/engine/CONTINUITY_MODEL.md",
       "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
       "bytes": 7799,
       "sha256": "1c98816a5228146124cddad060c224ff7c19703c5f0abfe9dd070f0db1ea2f1f"
+    },
+    {
+      "path": "youtube_documentary/engine/DEFAULT_VOICE.json",
+      "category": "approved_voice_reference_not_executable_model",
+      "bytes": 1104,
+      "sha256": "74ec1ed74001e1dd056c2cffd7c7a40b22e9f9d46a6e58ca371ce1ca35348dec"
+    },
+    {
+      "path": "youtube_documentary/engine/DOCUMENTARY_MATERIALS_AND_IDEAS.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 6662,
+      "sha256": "dc01bfc8ac138da97e716def34846912ee08b71021e93ca0298b3c2f57f5203d"
+    },
+    {
+      "path": "youtube_documentary/engine/EDITORIAL_REVIEW_PROTOCOL.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 8724,
+      "sha256": "f3a589f137d1e2eafab11eb0bdc2ffaae9e377b07a67be192a00df92ced17a5d"
+    },
+    {
+      "path": "youtube_documentary/engine/ENGINES.json",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 13482,
+      "sha256": "493bfa2215c23922c291f4f0d9853b0199355129ef7d16103ecd05098416693a"
+    },
+    {
+      "path": "youtube_documentary/engine/EXPLAINER_SCENE_BLUEPRINT.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 5475,
+      "sha256": "ca00407399509fc524c04b3fda6fda9c97022599979bb1f1f6d3b1c7a3fed0e7"
+    },
+    {
+      "path": "youtube_documentary/engine/HANDOFF_STATE.json",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 12577,
+      "sha256": "2558ccad0587ab9dabb44b5e81810f502a0339a0018133eaf9ea1dab9a0cf2c5"
+    },
+    {
+      "path": "youtube_documentary/engine/MONTAGE_THEORY.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 15044,
+      "sha256": "89e29b9fb593a2fac8eb996125b8f7b2518ff726631940cfd6731210b026ff1f"
+    },
+    {
+      "path": "youtube_documentary/engine/PRODUCTION_POLICY.json",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 8959,
+      "sha256": "03362354b9d8e62f2c34f9330a484effbd16635244fda45f3985f660d96f9350"
+    },
+    {
+      "path": "youtube_documentary/engine/README.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 2576,
+      "sha256": "e6fc794afccec889269c91e50c6ce7bdfd3b2991c364773c202fc30f371c3d07"
+    },
+    {
+      "path": "youtube_documentary/engine/RHYTHM_AND_REAL_MEDIA.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 4639,
+      "sha256": "9cc48369c38b79b62e58914a92a15fbd43f2fb031a941144cbb1062e7adda554"
+    },
+    {
+      "path": "youtube_documentary/engine/STYLE_DELIVERY.json",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 840,
+      "sha256": "5e69cd8378e3919c407c261f5e64762ac398f173feb4654b8ee64028a5e3f27c"
+    },
+    {
+      "path": "youtube_documentary/engine/STYLE_GUIDE.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 14996,
+      "sha256": "ba887b121305514b0a9143ecf2c10a67f0016a1b56e72c2762cd162e80709e17"
+    },
+    {
+      "path": "youtube_documentary/engine/STYLE_REGISTRY.json",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 7216,
+      "sha256": "7be5a828795655eb533edcda6b675aea8c0464763f5c13768eaed92fd8933f19"
+    },
+    {
+      "path": "youtube_documentary/engine/STYLE_USER_DIRECTION_2026-10-16.md",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 3412,
+      "sha256": "717dac42770fb2781b6543db56c033237a9ac3e150e96cf206c584d4f87128bf"
+    },
+    {
+      "path": "youtube_documentary/engine/cli/storyboard.mjs",
+      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
+      "bytes": 3589,
+      "sha256": "d7eceafa94f303f71ef45d516db306743725971fc6164220ab0c56b3993b59e1"
     },
     {
       "path": "youtube_documentary/engine/database/recipes/escobar_intro.json",
@@ -599,52 +761,10 @@
       "sha256": "3ba0386260cb5d22c03610df108168137fb993445b607b05a5cde131cd341f9f"
     },
     {
-      "path": "youtube_documentary/engine/DEFAULT_VOICE.json",
-      "category": "approved_voice_reference_not_executable_model",
-      "bytes": 1104,
-      "sha256": "74ec1ed74001e1dd056c2cffd7c7a40b22e9f9d46a6e58ca371ce1ca35348dec"
-    },
-    {
-      "path": "youtube_documentary/engine/DOCUMENTARY_MATERIALS_AND_IDEAS.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 6662,
-      "sha256": "dc01bfc8ac138da97e716def34846912ee08b71021e93ca0298b3c2f57f5203d"
-    },
-    {
-      "path": "youtube_documentary/engine/EDITORIAL_REVIEW_PROTOCOL.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 8724,
-      "sha256": "f3a589f137d1e2eafab11eb0bdc2ffaae9e377b07a67be192a00df92ced17a5d"
-    },
-    {
-      "path": "youtube_documentary/engine/ENGINES.json",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 13482,
-      "sha256": "493bfa2215c23922c291f4f0d9853b0199355129ef7d16103ecd05098416693a"
-    },
-    {
-      "path": "youtube_documentary/engine/EXPLAINER_SCENE_BLUEPRINT.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 5475,
-      "sha256": "ca00407399509fc524c04b3fda6fda9c97022599979bb1f1f6d3b1c7a3fed0e7"
-    },
-    {
       "path": "youtube_documentary/engine/export_geo.mjs",
       "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
       "bytes": 1228,
       "sha256": "ab76c159a3d0b4b105d7e9aec34e157f45bb1b30a75fe387417de77fdb85cb91"
-    },
-    {
-      "path": "youtube_documentary/engine/HANDOFF_STATE.json",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 12577,
-      "sha256": "2558ccad0587ab9dabb44b5e81810f502a0339a0018133eaf9ea1dab9a0cf2c5"
-    },
-    {
-      "path": "youtube_documentary/engine/MONTAGE_THEORY.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 15044,
-      "sha256": "89e29b9fb593a2fac8eb996125b8f7b2518ff726631940cfd6731210b026ff1f"
     },
     {
       "path": "youtube_documentary/engine/package-lock.json",
@@ -659,22 +779,46 @@
       "sha256": "9c3e500a54bc985ddf64bcbbf7aeffa1e64ae5e30c07491f724d998fa24130fe"
     },
     {
-      "path": "youtube_documentary/engine/PRODUCTION_POLICY.json",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 8959,
-      "sha256": "03362354b9d8e62f2c34f9330a484effbd16635244fda45f3985f660d96f9350"
+      "path": "youtube_documentary/engine/projects/black_hole/CREATIVE_BRIEF.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2300,
+      "sha256": "3a4e05a0c68ab68e18dcf168ae94938eb4da0602578e22d3c8bf381219b65822"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/black_hole/FACT_CHECK.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 6329,
+      "sha256": "e67fc60d748fe86ed476f3f4e338331a06015cd05253381b1d62d52cbb8934ad"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/black_hole/MATERIALS.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 11946,
+      "sha256": "41cb38fd1ad41a608cf2f2905becfecfa92df5b740f08641855eb16550162417"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/black_hole/QC.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2964,
+      "sha256": "a84b66ebbf09b5aeda04e43434a9500a6d293d2ee87d8305e2ac355d33d5647e"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/black_hole/RECOVERY.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 5233,
+      "sha256": "ddf72ccb1c567552afc796b1008144f2422e9c3b7d0b3c83683a1a18ddceef7a"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/black_hole/SCRIPT.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2227,
+      "sha256": "eca48a67e5f68e4fabe83e84f818f629aff5f9f30191a272ec11c04784e7ed88"
     },
     {
       "path": "youtube_documentary/engine/projects/black_hole/base_capture_source_manifest.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1972,
       "sha256": "6a978da6a43527c18ba6f23ff7807cf9665503dedfe34cf58318ee41ec70f343"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/black_hole/CREATIVE_BRIEF.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2300,
-      "sha256": "3a4e05a0c68ab68e18dcf168ae94938eb4da0602578e22d3c8bf381219b65822"
     },
     {
       "path": "youtube_documentary/engine/projects/black_hole/delivery.json",
@@ -699,12 +843,6 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 6819,
       "sha256": "08e7273fc9d56c7f03a754ec2f2be1356e8f5d96d0da6a952fd325b94381d0cc"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/black_hole/FACT_CHECK.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 6329,
-      "sha256": "e67fc60d748fe86ed476f3f4e338331a06015cd05253381b1d62d52cbb8934ad"
     },
     {
       "path": "youtube_documentary/engine/projects/black_hole/final.asr.json",
@@ -743,12 +881,6 @@
       "sha256": "ef6fcadfd96af724b00590ba531b903ff7ba4a1cd852d60c4bbce4662c490278"
     },
     {
-      "path": "youtube_documentary/engine/projects/black_hole/MATERIALS.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 11946,
-      "sha256": "41cb38fd1ad41a608cf2f2905becfecfa92df5b740f08641855eb16550162417"
-    },
-    {
       "path": "youtube_documentary/engine/projects/black_hole/mix_audit.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 4200,
@@ -759,18 +891,6 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1771,
       "sha256": "d6af79a84a3bc5964c1d61d675c2f1a5d79bff8e9371b8860f72f74a548bea8d"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/black_hole/narration_pacing.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 19513,
-      "sha256": "1663299681b26b644cad0c576a6c56f8345648a7c352e7c744545080780c7a7b"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/black_hole/narration_recipe.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 425,
-      "sha256": "5c9aa7f2a648fc23f3dc3725552d40a8c2ec98655b4b13d68ea79c004e0e875e"
     },
     {
       "path": "youtube_documentary/engine/projects/black_hole/narration/01_raw.asr.json",
@@ -797,16 +917,22 @@
       "sha256": "f96b09da1929ae128982f7c2eccdfc540c337a6625dffa0c5d090c1560e74e0d"
     },
     {
+      "path": "youtube_documentary/engine/projects/black_hole/narration_pacing.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 19513,
+      "sha256": "1663299681b26b644cad0c576a6c56f8345648a7c352e7c744545080780c7a7b"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/black_hole/narration_recipe.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 425,
+      "sha256": "5c9aa7f2a648fc23f3dc3725552d40a8c2ec98655b4b13d68ea79c004e0e875e"
+    },
+    {
       "path": "youtube_documentary/engine/projects/black_hole/prepare_narration.py",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 8115,
       "sha256": "6f89bc3e4c02e31a9e4d34733f7cbdce27011535a57733f04fc195a61d69473c"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/black_hole/QC.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2964,
-      "sha256": "a84b66ebbf09b5aeda04e43434a9500a6d293d2ee87d8305e2ac355d33d5647e"
     },
     {
       "path": "youtube_documentary/engine/projects/black_hole/recovery_cold_check.log",
@@ -819,12 +945,6 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 471,
       "sha256": "30e721960ae903c04e5b6ddcaa202d42f474a4bd513068e1832c704dbd7e2c73"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/black_hole/RECOVERY.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 5233,
-      "sha256": "ddf72ccb1c567552afc796b1008144f2422e9c3b7d0b3c83683a1a18ddceef7a"
     },
     {
       "path": "youtube_documentary/engine/projects/black_hole/render.json",
@@ -845,12 +965,6 @@
       "sha256": "6b13eb4bbf0ed4c8d977203d76584fe3a8b2ec0f1045f738fbb6e6421910735a"
     },
     {
-      "path": "youtube_documentary/engine/projects/black_hole/SCRIPT.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2227,
-      "sha256": "eca48a67e5f68e4fabe83e84f818f629aff5f9f30191a272ec11c04784e7ed88"
-    },
-    {
       "path": "youtube_documentary/engine/projects/black_hole/source_manifest.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 12126,
@@ -867,6 +981,90 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 674,
       "sha256": "81d06f7314d56b26cfa7b89f108fd171272fb7f10d6cf0e7e8c2b0c688a7723e"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/assets.manifest.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2204,
+      "sha256": "4b9d35e13966baf9ca2be26019b1d7280732776e4ec69753342221ce8d662090"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/project.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 489,
+      "sha256": "76049587a9e96a64120feb4c93065651fe0d63dfd0529935ca5f98d7846182e5"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/scenes/scene001.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4153,
+      "sha256": "c97d4f6aec69c413bfae824ccba95351183e3607e90de7782ab4993d9a0c5d02"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/SLATE_REPORT.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1178,
+      "sha256": "151bcaefc489177cd3ab6dcdee57e9d8535ba61d19711e522ac2ef91c219cada"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/qc_report.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 7455,
+      "sha256": "3938c5adc5fd69048657855d5db1d763d4e2e13a8a774083a662a02226250f24"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/sb_t0_27.png",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1512417,
+      "sha256": "47b1eeee75d8265fbb0ec78a8ec6241d7cac9a20cf86bde996f751d09b6167df"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/sb_t2_37.png",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1799089,
+      "sha256": "edc1b3d9af17326340d44e7bb72c81de29245bf7364961ecbdf01de4761978b9"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/sb_t6_70.png",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1673609,
+      "sha256": "406cc77bdca948cab2c022bfaa3706675b0cafcfac1af560236223c679b7a4c8"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_full/FACT_CHECK.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 3586,
+      "sha256": "14fc7dc84b29df6bd904d6eb6e8a7edcfabe1d2fdbb1632eefcdd12dc656d275"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_full/FINAL_QC.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 5020,
+      "sha256": "9476b5c8f52b18cd2722ff78fe1a94742d8b90c603b856ea9729b220c71f1c43"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_full/MATERIALS.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 48205,
+      "sha256": "ff4c922c6600d1d06e06ded7509a70679e00e969e2fcf38ea64a97a522866857"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_full/README.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 6785,
+      "sha256": "3188bdf87e6835035ed6a4002320c82b3e05390f07cc5f2366284dfc73870c0d"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_full/SCRIPT_EN.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 7560,
+      "sha256": "1390180c850fccd98071012da4e1b5251260fbf8862fb7ad81e48a4ff4e3028a"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_full/USER_FEEDBACK.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2506,
+      "sha256": "3bd520ae134cef10fe4e11e4c441033dc67562b82ed24edf54c23d06024e8ea3"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/archive_1200_asr.json",
@@ -965,28 +1163,10 @@
       "sha256": "48bc5dd5c8b6c08df9835cf19fa26d92d96d3cd9ec8496fe7a60646775f76a7c"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/FACT_CHECK.md",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration/01_business.flac",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 3586,
-      "sha256": "14fc7dc84b29df6bd904d6eb6e8a7edcfabe1d2fdbb1632eefcdd12dc656d275"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_full/FINAL_QC.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 5020,
-      "sha256": "9476b5c8f52b18cd2722ff78fe1a94742d8b90c603b856ea9729b220c71f1c43"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_full/MATERIALS.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 48205,
-      "sha256": "ff4c922c6600d1d06e06ded7509a70679e00e969e2fcf38ea64a97a522866857"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration_pacing.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 52263,
-      "sha256": "73785782f7bcef0910fd2337020470e6467725eafda97732efa2a62ca211fdb3"
+      "bytes": 2102262,
+      "sha256": "bc934184cf3ab01afab86389ff67c8c5a484e35152a4f3551bf03a150e2cab5c"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/narration/01_business_raw.asr.json",
@@ -995,10 +1175,10 @@
       "sha256": "e4c99d3ef46be6c32a24e4939e63720efc7a13a7561ae2bbd86576833e1c61be"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration/01_business.flac",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration/02_support.flac",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2102262,
-      "sha256": "bc934184cf3ab01afab86389ff67c8c5a484e35152a4f3551bf03a150e2cab5c"
+      "bytes": 2095132,
+      "sha256": "be4801c84cbde71c7f1b9a939835ded3d2d09abee4e4a59feaa45246ec360911"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/narration/02_support_raw.asr.json",
@@ -1007,10 +1187,10 @@
       "sha256": "1cf1a275bc48e33c19eabd5035c03f106a53c19595a7ac830159e3fcfe55e1c7"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration/02_support.flac",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration/03_politics.flac",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2095132,
-      "sha256": "be4801c84cbde71c7f1b9a939835ded3d2d09abee4e4a59feaa45246ec360911"
+      "bytes": 2321718,
+      "sha256": "092400a1c6865bac6711cc08a58147c7d9763216732f2c1e95c732d38cd25ee6"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/narration/03_politics_raw.asr.json",
@@ -1019,10 +1199,10 @@
       "sha256": "03a1c8b9d5681fdb09aebc4de0415afd4ecfbeefe4644fe085420bef68df32df"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration/03_politics.flac",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration/04_extradition.flac",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2321718,
-      "sha256": "092400a1c6865bac6711cc08a58147c7d9763216732f2c1e95c732d38cd25ee6"
+      "bytes": 2416705,
+      "sha256": "e0fba89be3484ecd6f0871193f52bee140f6331d4d5fb3a7f84ed5789645725d"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/narration/04_extradition_raw.asr.json",
@@ -1031,10 +1211,10 @@
       "sha256": "dc7eb2379e4384013faebca956f4d6f831d8bb50bea7bf4df2b726a1595e1df8"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration/04_extradition.flac",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration/05_prison.flac",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2416705,
-      "sha256": "e0fba89be3484ecd6f0871193f52bee140f6331d4d5fb3a7f84ed5789645725d"
+      "bytes": 2284756,
+      "sha256": "17d3dcdc134416737e4d18ddaccb5f219248ff204651cae16f6230535f77f01a"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/narration/05_prison_raw.asr.json",
@@ -1043,10 +1223,10 @@
       "sha256": "e9a7b309353d813779b31780ac9cf254dfa5cc088ce875c8fae57429b7359a81"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration/05_prison.flac",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration/06_collapse.flac",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2284756,
-      "sha256": "17d3dcdc134416737e4d18ddaccb5f219248ff204651cae16f6230535f77f01a"
+      "bytes": 2269995,
+      "sha256": "7c5472148a366bb854fe2bce8a0c12e1b3a2ced06f9d233d4fb10a6efc776d47"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/narration/06_collapse_raw.asr.json",
@@ -1055,10 +1235,10 @@
       "sha256": "ba4464b7160695ff81de485c9f5c1dcb8c361f2f152f67b92fde328439ba3806"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration/06_collapse.flac",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration/07_legacy.flac",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2269995,
-      "sha256": "7c5472148a366bb854fe2bce8a0c12e1b3a2ced06f9d233d4fb10a6efc776d47"
+      "bytes": 2198773,
+      "sha256": "5b109edda046267fb1f4d4e48329f52648f0a52282e9ceb8016150c49e671480"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/narration/07_legacy_raw.asr.json",
@@ -1067,10 +1247,10 @@
       "sha256": "ffd97051d747ac5a989027aaa1447c9ef67a4f1f4b2cd48035620c934ed612d5"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/narration/07_legacy.flac",
+      "path": "youtube_documentary/engine/projects/escobar_full/narration_pacing.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2198773,
-      "sha256": "5b109edda046267fb1f4d4e48329f52648f0a52282e9ceb8016150c49e671480"
+      "bytes": 52263,
+      "sha256": "73785782f7bcef0910fd2337020470e6467725eafda97732efa2a62ca211fdb3"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_full/pace_test/Escobar_Pace_Eased_Reference.mp3",
@@ -1133,18 +1313,6 @@
       "sha256": "301d46c508c858437ab1131319a6fd2d587b17a279dbdf286e038b5d051a0f91"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/README.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 6785,
-      "sha256": "3188bdf87e6835035ed6a4002320c82b3e05390f07cc5f2366284dfc73870c0d"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_full/SCRIPT_EN.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 7560,
-      "sha256": "1390180c850fccd98071012da4e1b5251260fbf8862fb7ad81e48a4ff4e3028a"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_full/source_retrieval.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1816,
@@ -1157,16 +1325,46 @@
       "sha256": "117fb7186e482cabe22721daec1ddfa9c46bf0ff37fa3c942d88a1446b637754"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_full/USER_FEEDBACK.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2506,
-      "sha256": "3bd520ae134cef10fe4e11e4c441033dc67562b82ed24edf54c23d06024e8ea3"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_hook30/ARCHIVE_PREFLIGHT.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 2947,
       "sha256": "04e2aa5a75ff1941ed9cad15711f21b39c86743e5de6d2a339b57d19655a0807"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/PLAN.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4638,
+      "sha256": "082528cdabdec3c0b004bf0f76549df5b554a118ea4a07c653ad40e77da37e77"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/QC.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4501,
+      "sha256": "d8a2fe8d53f2b3ec36550938c83745cb27bb6aa77eb962b4d957c9a82c4fe201"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/README.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4495,
+      "sha256": "1ebad1922f5bd84208861ac69805f1be5cc356f0a18efff48b4d7be3d72d8f24"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/SCRIPT_EN.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1958,
+      "sha256": "96c08c9a49dc14bb5697dd77ab03d50cce4c2fc77c2f3adaa8d91a00b821d808"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/SOURCES_AND_RIGHTS.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 5050,
+      "sha256": "ebacf5bed41e04128d29dee0dd145b0ebb21d457bece38156e92a522a4394e0d"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/archive_research/SOURCE_REVIEW_2026-10-15.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 7438,
+      "sha256": "0de30011da3ecf464ab7f0204e28d6ffe62c4b5b0b91ecc963fd36e097550fbb"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_hook30/archive_research/official_source_evidence.json",
@@ -1181,22 +1379,10 @@
       "sha256": "139f1d5b1ced04abae28245bdd62fc5a5c67c8b962385b8f223785b59d78a28c"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/archive_research/SOURCE_REVIEW_2026-10-15.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 7438,
-      "sha256": "0de30011da3ecf464ab7f0204e28d6ffe62c4b5b0b91ecc963fd36e097550fbb"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_hook30/archive_research/vosk_model_download_provenance.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 2253,
       "sha256": "69d809f770ae6985c752d5406674c22c8bef90c0044a647eda32d4d3c6bd5967"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/assets.manifest.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1351,
-      "sha256": "ff3e128f23a2d1ee880a9503ec4ad6806e23734289c1537aa39d8bd0e4753f54"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_hook30/assets/la_catedral_site_2019.jpg",
@@ -1209,6 +1395,12 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 174933,
       "sha256": "523220dab1465d8958a24345978de76982953396e05b9bcf7ed012da44c7485d"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/assets.manifest.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1351,
+      "sha256": "ff3e128f23a2d1ee880a9503ec4ad6806e23734289c1537aa39d8bd0e4753f54"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_hook30/delivery.json",
@@ -1235,22 +1427,28 @@
       "sha256": "5c4296cf81d506b1959ad6e2f1b39337489c585b1b64be87bdf65f256d01c474"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/PLAN.md",
+      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/QC.md",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4638,
-      "sha256": "082528cdabdec3c0b004bf0f76549df5b554a118ea4a07c653ad40e77da37e77"
+      "bytes": 3265,
+      "sha256": "58b58c95b2dc05211362c2922d16670bd4717525ae84b561c1594eab661f705f"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/QC.md",
+      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/README.md",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4501,
-      "sha256": "d8a2fe8d53f2b3ec36550938c83745cb27bb6aa77eb962b4d957c9a82c4fe201"
+      "bytes": 6799,
+      "sha256": "3cf41a51b2690ffe364b978c7073af8bef71e8bc123b00526caedc90748c4976"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/README.md",
+      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/SOURCES_AND_RIGHTS.md",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4495,
-      "sha256": "1ebad1922f5bd84208861ac69805f1be5cc356f0a18efff48b4d7be3d72d8f24"
+      "bytes": 3298,
+      "sha256": "2d3a8dacf266903fa09a6c5fd9ed959f3bcc570917dba7d9559a05d092aebc63"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/USER_FEEDBACK_2026-10-15.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1091,
+      "sha256": "3e75bdbfff8803b4d123d763de948acd26226124f13d806119167064e0c922fb"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/delivery.json",
@@ -1295,52 +1493,34 @@
       "sha256": "3805942d0b2e480d28f94d2be6fd0c7632245a6fcac89ccb33fe00d35cb23334"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/QC.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 3265,
-      "sha256": "58b58c95b2dc05211362c2922d16670bd4717525ae84b561c1594eab661f705f"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/README.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 6799,
-      "sha256": "3cf41a51b2690ffe364b978c7073af8bef71e8bc123b00526caedc90748c4976"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/scene.py",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 11810,
       "sha256": "09e3b9db58a9cece2da17806df41b644be92e90cffd05abbf8808baf76ed4b76"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/SOURCES_AND_RIGHTS.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 3298,
-      "sha256": "2d3a8dacf266903fa09a6c5fd9ed959f3bcc570917dba7d9559a05d092aebc63"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/revision2/USER_FEEDBACK_2026-10-15.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1091,
-      "sha256": "3e75bdbfff8803b4d123d763de948acd26226124f13d806119167064e0c922fb"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/SCRIPT_EN.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1958,
-      "sha256": "96c08c9a49dc14bb5697dd77ab03d50cce4c2fc77c2f3adaa8d91a00b821d808"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_hook30/SOURCES_AND_RIGHTS.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 5050,
-      "sha256": "ebacf5bed41e04128d29dee0dd145b0ebb21d457bece38156e92a522a4394e0d"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_hook30/voice_preview.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1268,
       "sha256": "6d1e3eba19781adf7e87e103fc28b5333b49f4cd7f80749202159dd1b9a5a5ca"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro3/BRIEF.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4382,
+      "sha256": "919541d22c9304ff82ced3399c3ebe31accc8f81c5419e80e0a59f8aab3e545c"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro3/MATERIALS.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 12513,
+      "sha256": "95c48d04b314e404b0519b5a1245f4ba70e7706a09b4cd6e92a64297fefed8ea"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro3/QC.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 6080,
+      "sha256": "24d3334001040e3bbdabe7fe58bba6ef98b0ffdab9f9fc0e0e2e5421dc1c891e"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_intro3/assets/city.jpg",
@@ -1391,12 +1571,6 @@
       "sha256": "f3cbd870b1067ffaebe85a45eb0ee040f4b0d4a1c7ccf139abb1bd6f02eef652"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro3/BRIEF.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4382,
-      "sha256": "919541d22c9304ff82ced3399c3ebe31accc8f81c5419e80e0a59f8aab3e545c"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_intro3/delivery.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1244,
@@ -1415,22 +1589,16 @@
       "sha256": "da41eb0f46c4bc91145b8e039d7a9a3cc4714462916e5f389c0ace3e41322d7a"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro3/MATERIALS.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 12513,
-      "sha256": "95c48d04b314e404b0519b5a1245f4ba70e7706a09b4cd6e92a64297fefed8ea"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_intro3/profile.py",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1756,
       "sha256": "627a230e5e7ff3d638c70c1e42ec212e337b17c2dcfa1fa1422e9242e064bd64"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro3/QC.md",
+      "path": "youtube_documentary/engine/projects/escobar_intro3/research/SOURCES.md",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 6080,
-      "sha256": "24d3334001040e3bbdabe7fe58bba6ef98b0ffdab9f9fc0e0e2e5421dc1c891e"
+      "bytes": 4807,
+      "sha256": "2b230aca33d57ae25b26ea72b14b471578e29cc046303e38d0483d40e7b48ad6"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_intro3/research/audio_audit.json",
@@ -1493,12 +1661,6 @@
       "sha256": "0d385c3ac8bf1c318d2a0058f3b9daec467869b7e53454aaa9ebecdff6c14127"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro3/research/SOURCES.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4807,
-      "sha256": "2b230aca33d57ae25b26ea72b14b471578e29cc046303e38d0483d40e7b48ad6"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_intro3/voice/broad_close.mp3",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 34708,
@@ -1521,6 +1683,24 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 124360,
       "sha256": "4720279ee7b0646c530720b53cc616d5d4d3c5d973ee358f1639aa7cd1f5ea23"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro4/BRIEF.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2885,
+      "sha256": "ffb318479e480b3c744e58d5db4f793a0c03e6d3418c6330a3b385f6f0068dee"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro4/MATERIALS.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 20913,
+      "sha256": "9c154d08cd289e11f0e93d7328576ffd1ad4b211c27a23f6c50541920d0e4088"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro4/QC.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 6894,
+      "sha256": "7d1f98c96fdc6f621307fbffd3b6b78a76680da4599405f08893a521e30ee11d"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_intro4/assets/elpais_page.jpg",
@@ -1547,12 +1727,6 @@
       "sha256": "02cd1e752ed6ba6f509214f758184ed12df033dd7aecfa28fd865322884490a3"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro4/BRIEF.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2885,
-      "sha256": "ffb318479e480b3c744e58d5db4f793a0c03e6d3418c6330a3b385f6f0068dee"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_intro4/delivery.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1404,
@@ -1565,22 +1739,10 @@
       "sha256": "011baae71e4bfc9c5ed92653eb40ed5cdcd37601f2326b8de47a8df0df94b5bb"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro4/MATERIALS.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 20913,
-      "sha256": "9c154d08cd289e11f0e93d7328576ffd1ad4b211c27a23f6c50541920d0e4088"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_intro4/profile.py",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1460,
       "sha256": "3e4ade24ae07a0c640b9c006235f31e0e77710914b7e9e56a9a3e6e01c850868"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro4/QC.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 6894,
-      "sha256": "7d1f98c96fdc6f621307fbffd3b6b78a76680da4599405f08893a521e30ee11d"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_intro4/research/abc_metadata.json",
@@ -1619,16 +1781,16 @@
       "sha256": "3a16c53d15a38ea3f654bf21c51fd82fcaf755a30189defc9973357e395c1d5a"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro4/research/press_metadata_accepted.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 540,
-      "sha256": "5409b25ff7fbbb6d9a7eb11d9a8aa6a145cf06b7e9d2deead7917058c212885a"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_intro4/research/press_metadata.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 902,
       "sha256": "d764efe426943f12ed66f401f5f0f0bdd33d1996a9dc2735fd17ab12f6ad5489"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro4/research/press_metadata_accepted.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 540,
+      "sha256": "5409b25ff7fbbb6d9a7eb11d9a8aa6a145cf06b7e9d2deead7917058c212885a"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_intro4/research/provenance.json",
@@ -1685,6 +1847,30 @@
       "sha256": "8898e81fc1c485f5efec3bccb41a333bf35a7d188fe5258523fe81328da06a95"
     },
     {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/MATERIALS.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 24305,
+      "sha256": "758690f74cd02b3bf1f18cf8f17ebbbc2fc4489e46d1eca036bd1ee2d75ba3d0"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/QC.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 3184,
+      "sha256": "0f1eff9e496fdcccfcf4a0feffd40fc3416a3742cc0ed6dae5c4b2e283ca357f"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/SCRIPT_EN.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 443,
+      "sha256": "cb83c562b635eb2a5799f3c5c82b796db17183f3a58444478294b03400ac95d9"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/USER_FEEDBACK.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1521,
+      "sha256": "5e5af4a12b04c3b9b59b362ed09814a0508a6b972ba3ead5376a1ef9221422f1"
+    },
+    {
       "path": "youtube_documentary/engine/projects/escobar_intro5/delivery.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1777,
@@ -1715,12 +1901,6 @@
       "sha256": "ae3ac1d2e5adebac2e4189221ff559b44cb3149994c2629898b54d5bab763f03"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/MATERIALS.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 24305,
-      "sha256": "758690f74cd02b3bf1f18cf8f17ebbbc2fc4489e46d1eca036bd1ee2d75ba3d0"
-    },
-    {
       "path": "youtube_documentary/engine/projects/escobar_intro5/mix_audit.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 2377,
@@ -1731,18 +1911,6 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 8018,
       "sha256": "04eb59173b855e53344b0332367d6cc581c95cc490c8c77a16492b318f9deddc"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/QC.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 3184,
-      "sha256": "0f1eff9e496fdcccfcf4a0feffd40fc3416a3742cc0ed6dae5c4b2e283ca357f"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/SCRIPT_EN.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 443,
-      "sha256": "cb83c562b635eb2a5799f3c5c82b796db17183f3a58444478294b03400ac95d9"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_intro5/source_retrieval.json",
@@ -1757,10 +1925,40 @@
       "sha256": "ecefabf4772bfe55f4ef33fdd7576e58f43b0d8be18549171c93be33c7cc1d85"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/USER_FEEDBACK.json",
+      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/close_take1.wav",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1521,
-      "sha256": "5e5af4a12b04c3b9b59b362ed09814a0508a6b972ba3ead5376a1ef9221422f1"
+      "bytes": 631886,
+      "sha256": "52509d0be7c6ac7915206f9cd4acc26383c0038d76fd534653c6b1521b5e68b3"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/close_take1_asr.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2630,
+      "sha256": "a550530e712f21d1671503b4c5b88e61f373c2f7d47f163b09d0598809d55281"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/hook_take1.wav",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1215566,
+      "sha256": "53427f661055014a5b3fed4da0dab2c695339a091f7aa564e890ae7bf739f8fc"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/hook_take1_asr.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4700,
+      "sha256": "c9ba9f6d3887f9940440f957d219137f0b822e808b53d91f9e0094ba845b3119"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/industry_take1.wav",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1357902,
+      "sha256": "a07913169da34b210354b665d985acf109bf87466267147b6386e6833ecd092d"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/industry_take1_asr.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4615,
+      "sha256": "85599107220ad714780f19f1082eb79857208bcd47183badf489810265ae2c5f"
     },
     {
       "path": "youtube_documentary/engine/projects/escobar_intro5/voice_edit_audit.json",
@@ -1775,100 +1973,16 @@
       "sha256": "13b9ce92ea9c9e25415ee07a3dbc67738ff8cb18d9756fcbf9559c407a207b88"
     },
     {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/close_take1_asr.json",
+      "path": "youtube_documentary/engine/projects/internet_message/MATERIALS.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2630,
-      "sha256": "a550530e712f21d1671503b4c5b88e61f373c2f7d47f163b09d0598809d55281"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/close_take1.wav",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 631886,
-      "sha256": "52509d0be7c6ac7915206f9cd4acc26383c0038d76fd534653c6b1521b5e68b3"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/hook_take1_asr.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4700,
-      "sha256": "c9ba9f6d3887f9940440f957d219137f0b822e808b53d91f9e0094ba845b3119"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/hook_take1.wav",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1215566,
-      "sha256": "53427f661055014a5b3fed4da0dab2c695339a091f7aa564e890ae7bf739f8fc"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/industry_take1_asr.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4615,
-      "sha256": "85599107220ad714780f19f1082eb79857208bcd47183badf489810265ae2c5f"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar_intro5/voice/industry_take1.wav",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1357902,
-      "sha256": "a07913169da34b210354b665d985acf109bf87466267147b6386e6833ecd092d"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/assets.manifest.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2204,
-      "sha256": "4b9d35e13966baf9ca2be26019b1d7280732776e4ec69753342221ce8d662090"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/project.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 489,
-      "sha256": "76049587a9e96a64120feb4c93065651fe0d63dfd0529935ca5f98d7846182e5"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/scenes/scene001.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4153,
-      "sha256": "c97d4f6aec69c413bfae824ccba95351183e3607e90de7782ab4993d9a0c5d02"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/qc_report.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 7455,
-      "sha256": "3938c5adc5fd69048657855d5db1d763d4e2e13a8a774083a662a02226250f24"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/sb_t0_27.png",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1512417,
-      "sha256": "47b1eeee75d8265fbb0ec78a8ec6241d7cac9a20cf86bde996f751d09b6167df"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/sb_t2_37.png",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1799089,
-      "sha256": "edc1b3d9af17326340d44e7bb72c81de29245bf7364961ecbdf01de4761978b9"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/sb_t6_70.png",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1673609,
-      "sha256": "406cc77bdca948cab2c022bfaa3706675b0cafcfac1af560236223c679b7a4c8"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/escobar/slates/scene001/SLATE_REPORT.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1178,
-      "sha256": "151bcaefc489177cd3ab6dcdee57e9d8535ba61d19711e522ac2ef91c219cada"
+      "bytes": 5037,
+      "sha256": "2b46f383c00ba2e9cdee6711984d114dcd0a98985ba468fd0bfc5ddf1ef8cc13"
     },
     {
       "path": "youtube_documentary/engine/projects/internet_message/display_manifest.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 595,
       "sha256": "59975757b75e3c6741364bce87db86657217c51636ca4eeff6d9dfbd4b700eed"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/internet_message/MATERIALS.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 5037,
-      "sha256": "2b46f383c00ba2e9cdee6711984d114dcd0a98985ba468fd0bfc5ddf1ef8cc13"
     },
     {
       "path": "youtube_documentary/engine/projects/internet_message/render.json",
@@ -1887,6 +2001,42 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 440,
       "sha256": "2f53b0925d2d0f870977fd3b1a58361c265a4ea97458a0076eb820bec4b09cda"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/FACT_CHECK.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2297,
+      "sha256": "8e9ffae11274309a1e48159a7bd3eab325a8086119cbb7184563995ddb0b273e"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/MATERIALS.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 7307,
+      "sha256": "2d9c1458ea5969dd9a06081db47f959f3820c204b10f4f19292adabbabe46958"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/QC.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 3735,
+      "sha256": "7271bbdd093b05127a045cde58517f1e8d80aaed57230c7a249e35af72a8b75d"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/RECOVERY.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4039,
+      "sha256": "39cb11215a838e8b54986a6a0e42448fecb2065c89b30053b84fd6d4316b4955"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/RESEARCH_flow_examples.rst",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 4800,
+      "sha256": "2271e97042bbf6b4b263318e2ae86b00dad8a3d99d3f44937c24362e0a4d214b"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/SCRIPT.md",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1510,
+      "sha256": "23a21dc8180ead29e7924c396e2b2ee84c1d416588b9cdce368801643db361a8"
     },
     {
       "path": "youtube_documentary/engine/projects/phantom_traffic/base_capture_source_manifest.json",
@@ -1919,22 +2069,10 @@
       "sha256": "55bb13d485d388368cb4b8e671afea62ef9f2cb7db9d5e3e30b9e91e0dddeeb1"
     },
     {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/FACT_CHECK.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2297,
-      "sha256": "8e9ffae11274309a1e48159a7bd3eab325a8086119cbb7184563995ddb0b273e"
-    },
-    {
       "path": "youtube_documentary/engine/projects/phantom_traffic/final.asr.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 24468,
       "sha256": "417ab87b35f2e9880699e6aca136d15351601fe8d19aeebd2adb6a5f098962ea"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/MATERIALS.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 7307,
-      "sha256": "2d9c1458ea5969dd9a06081db47f959f3820c204b10f4f19292adabbabe46958"
     },
     {
       "path": "youtube_documentary/engine/projects/phantom_traffic/mix_audit.json",
@@ -1947,24 +2085,6 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 431,
       "sha256": "bad9d3d9147cfe8b1cc652309ce58191503d7440e0b36f54a4ea9daf388caa00"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/narration_pacing.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 17571,
-      "sha256": "f84b4bebfac8663087b8295c5f3c0bc253a12b10ec864320f79f294830f1bbbf"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/narration_prepare_record.txt",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 2765,
-      "sha256": "a03d47c43bf1c84c12dfc13bbbb90f0812afabc69907c2a7330d7c85b4f776ce"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/narration_recipe.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1147,
-      "sha256": "208eb3830ff923eddf3f34962f28c07c7ec88b5eb773c01a62c5142a404c6a91"
     },
     {
       "path": "youtube_documentary/engine/projects/phantom_traffic/narration/01_raw.asr.json",
@@ -1985,16 +2105,28 @@
       "sha256": "cdc2c2dea020ebc6b7f42139818528272c390877dc884461d711f76a74576ce6"
     },
     {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/narration_pacing.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 17571,
+      "sha256": "f84b4bebfac8663087b8295c5f3c0bc253a12b10ec864320f79f294830f1bbbf"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/narration_prepare_record.txt",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 2765,
+      "sha256": "a03d47c43bf1c84c12dfc13bbbb90f0812afabc69907c2a7330d7c85b4f776ce"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/phantom_traffic/narration_recipe.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1147,
+      "sha256": "208eb3830ff923eddf3f34962f28c07c7ec88b5eb773c01a62c5142a404c6a91"
+    },
+    {
       "path": "youtube_documentary/engine/projects/phantom_traffic/picture_revisions.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1495,
       "sha256": "b5273f2b89d409f6cdf074fcfe6c070374805c0ee24d59411246246c3d1d25ec"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/QC.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 3735,
-      "sha256": "7271bbdd093b05127a045cde58517f1e8d80aaed57230c7a249e35af72a8b75d"
     },
     {
       "path": "youtube_documentary/engine/projects/phantom_traffic/recovery_cold_check.log",
@@ -2009,22 +2141,10 @@
       "sha256": "2de336684019ee9dd262d8712fe6262bec27b02f5be5d4df4361647376697129"
     },
     {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/RECOVERY.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4039,
-      "sha256": "39cb11215a838e8b54986a6a0e42448fecb2065c89b30053b84fd6d4316b4955"
-    },
-    {
       "path": "youtube_documentary/engine/projects/phantom_traffic/render.json",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 3668,
       "sha256": "fd17a3b2677f700b6910cbbffb9a76ba4e1b512204f2b6ada2c82c87a0bdaf9b"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/RESEARCH_flow_examples.rst",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 4800,
-      "sha256": "2271e97042bbf6b4b263318e2ae86b00dad8a3d99d3f44937c24362e0a4d214b"
     },
     {
       "path": "youtube_documentary/engine/projects/phantom_traffic/review_inspection.json",
@@ -2037,12 +2157,6 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 12424,
       "sha256": "77265d4cd28bb97d5f3e35532efdeb2c8619c7bddfba1bbc4c589086df89a1e4"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/phantom_traffic/SCRIPT.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1510,
-      "sha256": "23a21dc8180ead29e7924c396e2b2ee84c1d416588b9cdce368801643db361a8"
     },
     {
       "path": "youtube_documentary/engine/projects/phantom_traffic/source_manifest.json",
@@ -2087,16 +2201,22 @@
       "sha256": "084cffe95ca25a0205147dfbe453906783bdb0e9caa076364de90673dc543712"
     },
     {
-      "path": "youtube_documentary/engine/projects/ww2_demo/cocktail/plan.json",
+      "path": "youtube_documentary/engine/projects/ww2_demo/PLAN.md",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 8626,
-      "sha256": "57d09e6f41f696481bd25c0a0f7e6702a3816dab047013a9a16f7b518070be59"
+      "bytes": 19667,
+      "sha256": "266153719d3bace30eb0f5983d1a2370411453e80cba670ef868dabb3f700d5c"
     },
     {
       "path": "youtube_documentary/engine/projects/ww2_demo/cocktail/PLAN.md",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 9874,
       "sha256": "f7cc9723b19eaee009bc9be2481f45acddc7c15c91e7e17e845ab33d2d9e9d24"
+    },
+    {
+      "path": "youtube_documentary/engine/projects/ww2_demo/cocktail/plan.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 8626,
+      "sha256": "57d09e6f41f696481bd25c0a0f7e6702a3816dab047013a9a16f7b518070be59"
     },
     {
       "path": "youtube_documentary/engine/projects/ww2_demo/engine_tasks.json",
@@ -2111,12 +2231,6 @@
       "sha256": "0cff96d7c8eb58ea3da5adb77038e9e1cedcaa5463c3c8ef288b39329f0d96ec"
     },
     {
-      "path": "youtube_documentary/engine/projects/ww2_demo/PLAN.md",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 19667,
-      "sha256": "266153719d3bace30eb0f5983d1a2370411453e80cba670ef868dabb3f700d5c"
-    },
-    {
       "path": "youtube_documentary/engine/projects/ww2_demo/v3_design/PLAN.md",
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 5493,
@@ -2127,12 +2241,6 @@
       "category": "film_specific_profile_or_historical_evidence_see_reference_index",
       "bytes": 1716,
       "sha256": "8cf248bbcb9f154723a3e3aa66adc2987ff85640a3b3831c4243200503b2ef09"
-    },
-    {
-      "path": "youtube_documentary/engine/projects/ww2_demo/v4_depth/display.json",
-      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
-      "bytes": 1034,
-      "sha256": "2e0e8a8b4fe896ae030646762af0101abf62b21fec8f5b68a4d44a874749a6d5"
     },
     {
       "path": "youtube_documentary/engine/projects/ww2_demo/v4_depth/PLAN.md",
@@ -2147,10 +2255,10 @@
       "sha256": "c741bac27da3acc6f2d3d4c1e9c1864be743d0bd0444f25f33cf2f4573b3e630"
     },
     {
-      "path": "youtube_documentary/engine/README.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 2576,
-      "sha256": "e6fc794afccec889269c91e50c6ce7bdfd3b2991c364773c202fc30f371c3d07"
+      "path": "youtube_documentary/engine/projects/ww2_demo/v4_depth/display.json",
+      "category": "film_specific_profile_or_historical_evidence_see_reference_index",
+      "bytes": 1034,
+      "sha256": "2e0e8a8b4fe896ae030646762af0101abf62b21fec8f5b68a4d44a874749a6d5"
     },
     {
       "path": "youtube_documentary/engine/reference_lab/00_HOW_IT_WORKS_AR.md",
@@ -2207,6 +2315,60 @@
       "sha256": "e0f1cb582da1a7c402b7d0ecb65f0776498a11409d929f692cacbb3141f8c4aa"
     },
     {
+      "path": "youtube_documentary/engine/reference_lab/PAYPAL_STUDY_PLAN.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 8441,
+      "sha256": "fd4e717bce11cf59b11ce6ce6d76474dc5cb1ad5502be46ca363b67a38e41288"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/REFERENCE_ACCESS_REPORT.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 5238,
+      "sha256": "acf1739ff68ba5668236cea6c1c9f0f4136588032c285676af5a03d77a62b643"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/REFERENCE_CLIP_MANIFEST.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 3295,
+      "sha256": "d52fb9209e7b5a7bf9bf236c19f60e6c4b1a00bf964eedee91e352093839c462"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/TECHNIQUES.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 12097,
+      "sha256": "0fe41b8828e3c81530510cb69504e374e2b65d052707355e665b3df4243220a7"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/TRANSITION_ATLAS.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 7645,
+      "sha256": "06cea92d7b09d933e5211f05923511e66ec58cbce5e3c5a1863fcc6b6756bc5e"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/VERDICT_escobar_intro_v2.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 6566,
+      "sha256": "f49caee535fff21fcfe4bf1a50ae898bfdc099d3d5574480bd1ea7ae2ded0b90"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/Vaping_BREAKDOWN_2fps_full_v2.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 66295,
+      "sha256": "c5ab1b5b55642284314b1145a2a5bf6cd5b6ebb5cd4aba24ed52bf8d582ae179"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/Vaping_COVERAGE.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 5166,
+      "sha256": "69919675e3d994cdbf496d45eb86e294099f9b768ec0ebc072af2f45f9ef90f7"
+    },
+    {
+      "path": "youtube_documentary/engine/reference_lab/Vaping_GAPFILL_2026-10-14.md",
+      "category": "historical_reference_observation_not_new_agent_viewing",
+      "bytes": 13281,
+      "sha256": "5548619f704f0005de341d7d3ef7e1489eb4d118582872848f9f8fde4869dfa6"
+    },
+    {
       "path": "youtube_documentary/engine/reference_lab/oversimplified_ww2/evidence_strip.png",
       "category": "historical_reference_observation_not_new_agent_viewing",
       "bytes": 126852,
@@ -2255,24 +2417,6 @@
       "sha256": "41dd1d24f33331d4d4e538337838037eb73d424717d4d272112f1889abc501f4"
     },
     {
-      "path": "youtube_documentary/engine/reference_lab/PAYPAL_STUDY_PLAN.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 8441,
-      "sha256": "fd4e717bce11cf59b11ce6ce6d76474dc5cb1ad5502be46ca363b67a38e41288"
-    },
-    {
-      "path": "youtube_documentary/engine/reference_lab/REFERENCE_ACCESS_REPORT.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 5238,
-      "sha256": "acf1739ff68ba5668236cea6c1c9f0f4136588032c285676af5a03d77a62b643"
-    },
-    {
-      "path": "youtube_documentary/engine/reference_lab/REFERENCE_CLIP_MANIFEST.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 3295,
-      "sha256": "d52fb9209e7b5a7bf9bf236c19f60e6c4b1a00bf964eedee91e352093839c462"
-    },
-    {
       "path": "youtube_documentary/engine/reference_lab/selftest/escobar_full_v1_cuts.csv",
       "category": "historical_reference_observation_not_new_agent_viewing",
       "bytes": 98,
@@ -2297,52 +2441,10 @@
       "sha256": "84870c217e3c57488458f4937dd88f48911c99eae55276f87f09ba4efa311eb1"
     },
     {
-      "path": "youtube_documentary/engine/reference_lab/TECHNIQUES.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 12097,
-      "sha256": "0fe41b8828e3c81530510cb69504e374e2b65d052707355e665b3df4243220a7"
-    },
-    {
       "path": "youtube_documentary/engine/reference_lab/transition_atlas.json",
       "category": "historical_reference_observation_not_new_agent_viewing",
       "bytes": 44191,
       "sha256": "ee23f42d0c7d34098c95100a5d9217707d57ac3b3b30e3baf93b13ae7f724f04"
-    },
-    {
-      "path": "youtube_documentary/engine/reference_lab/TRANSITION_ATLAS.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 7645,
-      "sha256": "06cea92d7b09d933e5211f05923511e66ec58cbce5e3c5a1863fcc6b6756bc5e"
-    },
-    {
-      "path": "youtube_documentary/engine/reference_lab/Vaping_BREAKDOWN_2fps_full_v2.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 66295,
-      "sha256": "c5ab1b5b55642284314b1145a2a5bf6cd5b6ebb5cd4aba24ed52bf8d582ae179"
-    },
-    {
-      "path": "youtube_documentary/engine/reference_lab/Vaping_COVERAGE.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 5166,
-      "sha256": "69919675e3d994cdbf496d45eb86e294099f9b768ec0ebc072af2f45f9ef90f7"
-    },
-    {
-      "path": "youtube_documentary/engine/reference_lab/Vaping_GAPFILL_2026-10-14.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 13281,
-      "sha256": "5548619f704f0005de341d7d3ef7e1489eb4d118582872848f9f8fde4869dfa6"
-    },
-    {
-      "path": "youtube_documentary/engine/reference_lab/VERDICT_escobar_intro_v2.md",
-      "category": "historical_reference_observation_not_new_agent_viewing",
-      "bytes": 6566,
-      "sha256": "f49caee535fff21fcfe4bf1a50ae898bfdc099d3d5574480bd1ea7ae2ded0b90"
-    },
-    {
-      "path": "youtube_documentary/engine/RHYTHM_AND_REAL_MEDIA.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 4639,
-      "sha256": "9cc48369c38b79b62e58914a92a15fbd43f2fb031a941144cbb1062e7adda554"
     },
     {
       "path": "youtube_documentary/engine/runtime/blender_headless_libs.json",
@@ -2477,24 +2579,6 @@
       "sha256": "c1fbed79d1315bdfb3797e478f001f5785b02623a3c935db268379282d6cede1"
     },
     {
-      "path": "youtube_documentary/engine/STYLE_DELIVERY.json",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 840,
-      "sha256": "5e69cd8378e3919c407c261f5e64762ac398f173feb4654b8ee64028a5e3f27c"
-    },
-    {
-      "path": "youtube_documentary/engine/STYLE_GUIDE.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 14996,
-      "sha256": "ba887b121305514b0a9143ecf2c10a67f0016a1b56e72c2762cd162e80709e17"
-    },
-    {
-      "path": "youtube_documentary/engine/STYLE_REGISTRY.json",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 7216,
-      "sha256": "7be5a828795655eb533edcda6b675aea8c0464763f5c13768eaed92fd8933f19"
-    },
-    {
       "path": "youtube_documentary/engine/style_system_cold_start_tests.log",
       "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
       "bytes": 412,
@@ -2507,10 +2591,16 @@
       "sha256": "624510dc18a7541cc67eeff6f0f65986439b998ffc8d911426450fe698b9a23d"
     },
     {
-      "path": "youtube_documentary/engine/STYLE_USER_DIRECTION_2026-10-16.md",
-      "category": "supporting_engine_contract_or_reference_current_rules_take_precedence",
-      "bytes": 3412,
-      "sha256": "717dac42770fb2781b6543db56c033237a9ac3e150e96cf206c584d4f87128bf"
+      "path": "youtube_documentary/engine/voices/approved_voice03/README_AR.md",
+      "category": "approved_voice_reference_not_executable_model",
+      "bytes": 2038,
+      "sha256": "fecfa76a6f945b49b4f39b52a2b62e1993398d54861f9d7a249923c3baa99a90"
+    },
+    {
+      "path": "youtube_documentary/engine/voices/approved_voice03/VOICE_PROFILE.json",
+      "category": "approved_voice_reference_not_executable_model",
+      "bytes": 2253,
+      "sha256": "f61612ca9b5314c62a1da66f68f53434e8968990dc4bce0134f5d007937d1eb4"
     },
     {
       "path": "youtube_documentary/engine/voices/approved_voice03/approved_reference.mp3",
@@ -2529,48 +2619,6 @@
       "category": "approved_voice_reference_not_executable_model",
       "bytes": 485,
       "sha256": "1a8217994e3aa22cb6a21b11be6c6044937d542a7ff10e261a233d689cf7b7ec"
-    },
-    {
-      "path": "youtube_documentary/engine/voices/approved_voice03/README_AR.md",
-      "category": "approved_voice_reference_not_executable_model",
-      "bytes": 2038,
-      "sha256": "fecfa76a6f945b49b4f39b52a2b62e1993398d54861f9d7a249923c3baa99a90"
-    },
-    {
-      "path": "youtube_documentary/engine/voices/approved_voice03/VOICE_PROFILE.json",
-      "category": "approved_voice_reference_not_executable_model",
-      "bytes": 2253,
-      "sha256": "f61612ca9b5314c62a1da66f68f53434e8968990dc4bce0134f5d007937d1eb4"
-    },
-    {
-      "path": "youtube_documentary/HANDOFF_WORKFLOW_AND_STYLE.md",
-      "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 12152,
-      "sha256": "a18dbd3ddcaaf05792c277efae427efbb615d666bb919782ba7eb39861231d25"
-    },
-    {
-      "path": "youtube_documentary/HANDOFF.md",
-      "category": "entrypoint_or_current_pointer",
-      "bytes": 720,
-      "sha256": "ec08cdc82c069dd3159615d487d9dd3dc9468f891d4a6bb507b78434448e3828"
-    },
-    {
-      "path": "youtube_documentary/README.md",
-      "category": "entrypoint_or_current_pointer",
-      "bytes": 718,
-      "sha256": "4bd21ef182167d84fc8ec38e92cca0eba5ac8d8fceecdd035e532ed29e0b1785"
-    },
-    {
-      "path": "youtube_documentary/SHA256SUMS.txt",
-      "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 5968,
-      "sha256": "2a0fd38a17dcfd6d9be3893a326fd28a7596ad65d9e970dbc2088be93017280b"
-    },
-    {
-      "path": "youtube_documentary/START_HERE.md",
-      "category": "entrypoint_or_current_pointer",
-      "bytes": 726,
-      "sha256": "8eab8c4d16ce7b22e2f6695008282e01204f4fc5fa726b1a4e026879506f0472"
     },
     {
       "path": "youtube_documentary/storyboard_board_camera_v1.svg",
@@ -2633,6 +2681,12 @@
       "sha256": "a2fe8ea2ede9ec4dbbcc06eb613be9ede42ce896301ccbc32b91bbd499e3cec6"
     },
     {
+      "path": "youtube_documentary/tools/escobar_hook30.py",
+      "category": "shared_engine_or_tool",
+      "bytes": 19045,
+      "sha256": "19645525a2dc4b9b2d0cc437f67568965fe0287634f9b8409ad0973d7e394dfc"
+    },
+    {
       "path": "youtube_documentary/tools/escobar_hook30_finish.py",
       "category": "shared_engine_or_tool",
       "bytes": 3304,
@@ -2651,6 +2705,12 @@
       "sha256": "f1183c7eb104fa482d4849ded43e8419eb2f39d8adf0a77926365af94cb1be18"
     },
     {
+      "path": "youtube_documentary/tools/escobar_hook30_revision2.py",
+      "category": "shared_engine_or_tool",
+      "bytes": 4381,
+      "sha256": "d74badec68ed27680cd55088ce9b5c3a4f0dbe2af11cd087f1e95136fd3d9149"
+    },
+    {
       "path": "youtube_documentary/tools/escobar_hook30_revision2_finish.py",
       "category": "shared_engine_or_tool",
       "bytes": 11104,
@@ -2661,18 +2721,6 @@
       "category": "shared_engine_or_tool",
       "bytes": 3758,
       "sha256": "8301e4407464259170b478254587579da690b577fa9c932290fd1435ef6bf7f0"
-    },
-    {
-      "path": "youtube_documentary/tools/escobar_hook30_revision2.py",
-      "category": "shared_engine_or_tool",
-      "bytes": 4381,
-      "sha256": "d74badec68ed27680cd55088ce9b5c3a4f0dbe2af11cd087f1e95136fd3d9149"
-    },
-    {
-      "path": "youtube_documentary/tools/escobar_hook30.py",
-      "category": "shared_engine_or_tool",
-      "bytes": 19045,
-      "sha256": "19645525a2dc4b9b2d0cc437f67568965fe0287634f9b8409ad0973d7e394dfc"
     },
     {
       "path": "youtube_documentary/tools/escobar_intro3.py",
@@ -2861,6 +2909,12 @@
       "sha256": "23a227b26bff5bf844179183fa9d3d33b1658073335c362ceae5ac4ef05950ea"
     },
     {
+      "path": "youtube_documentary/tools/synth_sfx.py",
+      "category": "shared_engine_or_tool",
+      "bytes": 4653,
+      "sha256": "f7ea556cfca24e4f78edbefd0eb3cbc02138971936a8404e222b4464f750d6e9"
+    },
+    {
       "path": "youtube_documentary/tools/synth_sfx_cine.py",
       "category": "shared_engine_or_tool",
       "bytes": 10511,
@@ -2877,12 +2931,6 @@
       "category": "shared_engine_or_tool",
       "bytes": 7557,
       "sha256": "9625749b494772e227ab8a1e061a997cab15500b25c7ba0d3017d5ef40447151"
-    },
-    {
-      "path": "youtube_documentary/tools/synth_sfx.py",
-      "category": "shared_engine_or_tool",
-      "bytes": 4653,
-      "sha256": "f7ea556cfca24e4f78edbefd0eb3cbc02138971936a8404e222b4464f750d6e9"
     },
     {
       "path": "youtube_documentary/tools/tests/test_documentary_materials.py",
@@ -2975,6 +3023,12 @@
       "sha256": "98ec180c8729b91b3a0f33f084437784817227dffe8c2b0a4f9a38a3b7a2aa61"
     },
     {
+      "path": "youtube_documentary/tools/ww2demo.py",
+      "category": "shared_engine_or_tool",
+      "bytes": 36211,
+      "sha256": "1aef68057a22becebf404f600c3fc9548687d516e591836670630c4e25bd3163"
+    },
+    {
       "path": "youtube_documentary/tools/ww2demo_v3.py",
       "category": "shared_engine_or_tool",
       "bytes": 14498,
@@ -2985,18 +3039,6 @@
       "category": "shared_engine_or_tool",
       "bytes": 11455,
       "sha256": "097a81b77d976f4f98aa88a8bbd169c86970307f0cfe0cc28af66b64190b90bc"
-    },
-    {
-      "path": "youtube_documentary/tools/ww2demo.py",
-      "category": "shared_engine_or_tool",
-      "bytes": 36211,
-      "sha256": "1aef68057a22becebf404f600c3fc9548687d516e591836670630c4e25bd3163"
-    },
-    {
-      "path": "youtube_documentary/USER_VIDEO_PROFILE.yaml",
-      "category": "historical_guide_or_supporting_project_file_not_current_policy",
-      "bytes": 530,
-      "sha256": "9e90cfd9f30986f433f9b11ccdba691c119f150d3ab30d19e61339d489afdcfc"
     }
   ]
 }
