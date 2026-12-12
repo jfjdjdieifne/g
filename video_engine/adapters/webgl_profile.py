@@ -115,7 +115,13 @@ class WebGLProfileAdapter:
         artifact = work / config["movie_output"]
         if not artifact.is_file():
             raise RuntimeError(f"WebGL renderer completed but final mux is missing: {artifact}")
-        return {"artifact": str(artifact), "profile": task["profile"]}
+        relative = artifact.relative_to(Path(workspace).resolve()).as_posix()
+        return {
+            "artifact": str(artifact),
+            "profile": task["profile"],
+            "artifacts": [{"path": relative}],
+            "bytes": artifact.stat().st_size,
+        }
 
     def inspect(self, artifact):
         path = Path(artifact)
