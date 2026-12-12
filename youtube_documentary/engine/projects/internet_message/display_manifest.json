@@ -4,7 +4,7 @@
     "opening": "A MESSAGE LEAVES YOUR DEVICE",
     "routing": "A ROUTER CHOOSES THE NEXT HOP",
     "split": "PACKETS CAN TAKE DIFFERENT PATHS",
-    "arrival": "THE DESTINATION REASSEMBLES THE DATA",
+    "arrival": "THE DESTINATION RECEIVES THE DATA",
     "disclosure": "ILLUSTRATIVE NETWORK MODEL · NOT A LIVE INTERNET TRACE"
   },
   "captions": "OFF; selective explanatory headings only",
