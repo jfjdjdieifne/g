@@ -33,8 +33,8 @@ class FFmpegAdapter:
         # FFmpeg concat demuxer uses its own single-quote/backslash syntax,
         # not shell quoting. Keep this independent of shell=True.
         absolute = os.path.abspath(os.fspath(path))
-        escaped = absolute.replace("\\\\", "\\\\\\\\").replace("'", "'\\\\''")
-        return "file '" + escaped + "'\\n"
+        escaped = absolute.replace("\\", "\\\\").replace("'", "'\\''")
+        return "file '" + escaped + "'\n"
 
     def assemble(self, inputs, output, fps=24, audio_input=None):
         if not inputs:
