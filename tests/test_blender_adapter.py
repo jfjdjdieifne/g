@@ -40,7 +40,7 @@ class BlenderAdapterTests(unittest.TestCase):
             blend.write_bytes(b"blend")
 
             def fake_run(argv, **kwargs):
-                (root / "frames").mkdir()
+                (root / "frames").mkdir(exist_ok=True)
                 (root / "frames" / "frame_0001.png").write_bytes(b"frame1")
                 (root / "frames" / "frame_0002.png").write_bytes(b"frame2")
                 return {"returncode": 0}
