@@ -2,6 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+import subprocess
 
 from video_engine.adapters.chromium_scene import ChromiumSceneAdapter
 
@@ -37,6 +38,18 @@ class ChromiumSceneAdapterTests(unittest.TestCase):
     def test_requires_scene_config(self):
         with tempfile.TemporaryDirectory() as directory:
             self.assertEqual(ChromiumSceneAdapter(directory).validate({}), ["scene_config is required"])
+
+    def test_probe_does_not_claim_available_when_browser_launch_fails(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "tools").mkdir()
+            (root / "tools" / "build_scene.py").write_text("# renderer")
+            with patch("video_engine.adapters.chromium_scene.shutil.which", return_value="/usr/bin/python3"), \
+                 patch("video_engine.adapters.chromium_scene.subprocess.run",
+                       return_value=subprocess.CompletedProcess([], 1, "", "browser missing")):
+                result = ChromiumSceneAdapter(root).probe()
+            self.assertFalse(result["available"])
+            self.assertIn("browser missing", result["reason"])
 
 
 if __name__ == "__main__":
