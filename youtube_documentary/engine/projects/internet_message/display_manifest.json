@@ -1,0 +1,17 @@
+{
+  "language": "en",
+  "texts": {
+    "opening": "A MESSAGE LEAVES YOUR DEVICE",
+    "routing": "A ROUTER CHOOSES THE NEXT HOP",
+    "split": "PACKETS CAN TAKE DIFFERENT PATHS",
+    "arrival": "THE DESTINATION REASSEMBLES THE DATA",
+    "disclosure": "ILLUSTRATIVE NETWORK MODEL · NOT A LIVE INTERNET TRACE"
+  },
+  "captions": "OFF; selective explanatory headings only",
+  "design": {
+    "unit_of_design": "scene",
+    "generic_popups": [],
+    "claims_3d": true,
+    "depth_features": ["perspective_camera", "world_space_xyz", "height_dependent_projection", "occlusion_or_depth_ordering"]
+  }
+}
