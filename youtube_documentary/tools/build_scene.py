@@ -11,7 +11,7 @@ Reads a scene JSON (engine: "board" | "geo" | "story"), renders every frame
 with headless Chromium, synthesises the SFX bed from the config's "audio"
 event list, and muxes the final MP4. All local, all free, no watermarks.
 """
-import asyncio, json, pathlib, subprocess, sys, tempfile, shutil
+import asyncio, json, os, pathlib, subprocess, sys, tempfile, shutil
 import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]  # tools/ -> youtube_documentary/
@@ -132,15 +132,29 @@ def main(scene_json, out_name=None, poster_t=None):
     CFG_REVERB = cfg.get("reverb", {}) or {}
     dur = float(cfg.get("timing", {}).get("dur", 10.0))
     rid = cfg.get("id", scene_path.stem)
+    # A job-scoped workspace prevents concurrent renders from overwriting the
+    # shared .cache/scene_frames and <scene-id>.wav files.
+    job_workspace = os.environ.get("VIDEO_ENGINE_WORKSPACE")
+    if job_workspace:
+        workspace = pathlib.Path(job_workspace).resolve()
+        global FRAME_DIR
+        FRAME_DIR = workspace / "frames"
+        FRAME_DIR.mkdir(parents=True, exist_ok=True)
+    else:
+        workspace = ROOT
     print(f"[1/3] frames  ({cfg.get('engine','board')} engine, {dur}s)")
     n, fps = asyncio.run(render_frames(cfg, FRAME_DIR))
-    tmp = ROOT / ".cache"
+    tmp = (workspace / "audio") if job_workspace else (ROOT / ".cache")
+    tmp.mkdir(parents=True, exist_ok=True)
     wav = tmp / f"{rid}.wav"
     print("[2/3] audio")
     synth_audio(cfg.get("audio", []), dur, wav)
     if poster_t is not None:
         shutil.copy(FRAME_DIR / f"f{int(float(poster_t)*fps):04d}.png", FRAME_DIR / "poster.png")
-    out = ROOT / "renders" / (out_name or f"{rid}.mp4")
+    output_root = pathlib.Path(os.environ.get("VIDEO_ENGINE_OUTPUT_DIR", ROOT / "renders")).resolve()
+    out = output_root / (out_name or f"{rid}.mp4")
+    if output_root not in out.resolve().parents:
+        raise ValueError("output name must stay inside the configured output directory")
     out.parent.mkdir(parents=True, exist_ok=True)
     print("[3/3] mux")
     subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate",str(fps),"-i",str(FRAME_DIR/"f%04d.png"),
