@@ -27,6 +27,27 @@ class WebGLProfileAdapterTests(unittest.TestCase):
             errors = adapter.validate({"profile": "../../outside", "workspace": str(root / "job")})
             self.assertTrue(any("inside" in error for error in errors))
 
+    def test_probe_requires_real_packaged_chromium_launch(self):
+        import os
+        import subprocess
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            tools = root / "youtube_documentary" / "tools"
+            tools.mkdir(parents=True)
+            (tools / "render_webgl_profile.mjs").write_text("")
+            results = [
+                subprocess.CompletedProcess([], 1, "", "chromium shared library missing"),
+                subprocess.CompletedProcess([], 0, "ffmpeg-path", ""),
+            ]
+            with patch("video_engine.adapters.webgl_profile.shutil.which", return_value="/usr/bin/node"), \
+                 patch("video_engine.adapters.webgl_profile.subprocess.run", side_effect=results), \
+                 patch.dict(os.environ, {"DOCENGINE_NODE_MODULES": "/tmp/node_modules", "DOCENGINE_PYTHON": "python"}):
+                result = WebGLProfileAdapter(root).probe()
+            self.assertFalse(result["available"])
+            self.assertIn("chromium shared library missing", result["reason"])
+
     def test_execute_returns_workspace_relative_final_mp4_receipt(self):
         import json
         import os
