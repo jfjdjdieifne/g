@@ -1,0 +1,95 @@
+{
+  "schema": "documentary-materials/1",
+  "assets": [
+    {
+      "id": "network_world",
+      "kind": "original_model",
+      "description": "Original authored 3D laptop, router, network links and server racks. No archive or screenshot imagery.",
+      "source": "scene.mjs and shared runtime/webgl_stage.mjs",
+      "rights_status": "Original geometry and animation."
+    },
+    {
+      "id": "packet_paths",
+      "kind": "graphic",
+      "description": "Luminous packet objects travel through continuous 3D links, split into separate paths and a response returns. Paths are illustrative, not a live route or deterministic universal topology."
+    },
+    {
+      "id": "mechanism_words",
+      "kind": "typography",
+      "description": "Selective English explanatory headings; no captions or decorative labels."
+    }
+  ],
+  "research": [
+    {
+      "claim": "IP treats each datagram as an independent entity and routing selects a path toward a destination.",
+      "source": "https://www.rfc-editor.org/info/rfc791/",
+      "publisher": "RFC Editor",
+      "document": "RFC 791"
+    },
+    {
+      "claim": "Routers forward datagrams between packet networks and select a next-hop interface or destination.",
+      "source": "https://www.rfc-editor.org/info/rfc1812/",
+      "publisher": "RFC Editor",
+      "document": "RFC 1812"
+    }
+  ],
+  "beats": [
+    {
+      "id": "01_message_leaves",
+      "in": 0,
+      "out": 3.25,
+      "function": "A message starts at an endpoint and enters a network.",
+      "material_ids": ["network_world", "packet_paths", "mechanism_words"],
+      "visual_driver": "explanation",
+      "choice_reason": "A connected physical-scale world makes the endpoint and first network handoff understandable.",
+      "why_not_real": "Original illustrative model, not a live trace or a specific device teardown.",
+      "scene_design": {
+        "viewer_learns": "A message leaves an endpoint and is carried into an interconnected network.",
+        "spatial_relationship": "Laptop at left, first router ahead, cable path physically connects them.",
+        "camera_motivation": "Begin close to the device, then travel with the packet toward the router.",
+        "state_change": "One luminous packet exits the device and reaches the router.",
+        "handoff": "The camera reaches the router as the next-hop decision becomes the focus.",
+        "text_policy": "One short English heading; captions off.",
+        "rendering_method": "xyz_3d"
+      }
+    },
+    {
+      "id": "02_route_and_split",
+      "in": 3.25,
+      "out": 7.25,
+      "function": "Routers forward packets across networks; illustrative packets may take separate paths.",
+      "material_ids": ["network_world", "packet_paths", "mechanism_words"],
+      "visual_driver": "explanation",
+      "choice_reason": "The router and branching physical paths must be seen in one navigable 3D space.",
+      "why_not_real": "The three branches are a visual simplification, not a measured route or a claim that every message always splits this way.",
+      "scene_design": {
+        "viewer_learns": "A router forwards packets toward a next hop; different packets need not share one identical route.",
+        "spatial_relationship": "Router in the foreground with multiple connected network links leading to distinct server racks.",
+        "camera_motivation": "Orbit the router and pull through the branching links to reveal separate paths.",
+        "state_change": "One packet becomes several visual packet instances that move along different links.",
+        "handoff": "Follow the arriving packets into the destination endpoint.",
+        "text_policy": "One concise English mechanism heading; captions off.",
+        "rendering_method": "xyz_3d"
+      }
+    },
+    {
+      "id": "03_destination",
+      "in": 7.25,
+      "out": 10,
+      "function": "The destination receives data and the communication returns a response.",
+      "material_ids": ["network_world", "packet_paths", "mechanism_words"],
+      "visual_driver": "explanation",
+      "choice_reason": "A camera handoff from the server side back toward the originating device closes the visual journey.",
+      "why_not_real": "Simplified teaching sequence; it does not simulate TCP/IP state, congestion or real network timings.",
+      "scene_design": {
+        "viewer_learns": "The receiving endpoint processes the arriving data and a response can travel back.",
+        "spatial_relationship": "Server racks and laptop remain in one continuous connected world.",
+        "camera_motivation": "Move from the destination back along the network to close the loop.",
+        "state_change": "Packets arrive, the destination lights up, and a response pulse returns.",
+        "handoff": "Resolve on the originating device and hold the complete connected world.",
+        "text_policy": "Final explanatory heading and a small illustration disclosure; captions off.",
+        "rendering_method": "xyz_3d"
+      }
+    }
+  ]
+}
