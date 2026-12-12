@@ -5,12 +5,28 @@ on:
       - 'video_engine/**'
       - 'tests/**'
       - 'pyproject.toml'
+      - 'youtube_documentary/engine/projects/internet_message/**'
+      - 'youtube_documentary/engine/package.json'
+      - 'youtube_documentary/engine/runtime/webgl_stage.mjs'
+      - 'youtube_documentary/engine/runtime/webgl_dependencies.json'
+      - 'youtube_documentary/tools/render_webgl_profile.mjs'
+      - 'youtube_documentary/tools/mix_webgl_profile.py'
+      - 'youtube_documentary/tools/style_contract.py'
+      - 'youtube_documentary/tools/production_policy.py'
       - '.github/workflows/video-engine-tests.yml'
   pull_request:
     paths:
       - 'video_engine/**'
       - 'tests/**'
       - 'pyproject.toml'
+      - 'youtube_documentary/engine/projects/internet_message/**'
+      - 'youtube_documentary/engine/package.json'
+      - 'youtube_documentary/engine/runtime/webgl_stage.mjs'
+      - 'youtube_documentary/engine/runtime/webgl_dependencies.json'
+      - 'youtube_documentary/tools/render_webgl_profile.mjs'
+      - 'youtube_documentary/tools/mix_webgl_profile.py'
+      - 'youtube_documentary/tools/style_contract.py'
+      - 'youtube_documentary/tools/production_policy.py'
   workflow_dispatch:
 jobs:
   unit-tests:
@@ -24,3 +40,52 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Validate example production job
         run: python -m video_engine.cli validate examples/jobs/continuity_demo.json
+
+  native-webgl-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DOCENGINE_NODE_MODULES: \${{ runner.temp }}/docengine-node/node_modules
+      DOCENGINE_PYTHON: python
+      DOCENGINE_BUILD: \${{ runner.temp }}/internet-message-build
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Install pinned WebGL runtime
+        run: |
+          python -m pip install numpy==2.4.6 Pillow==12.3.0 imageio-ffmpeg==0.6.0
+          npm install --prefix "$RUNNER_TEMP/docengine-node" --no-audit --no-fund \
+            three@0.180.0 puppeteer-core@24.20.0 @sparticuz/chromium@141.0.0 \
+            topojson-client@3.1.0 world-atlas@2.0.2
+      - name: Validate the explanatory profile
+        run: |
+          python youtube_documentary/tools/style_contract.py check --project youtube_documentary/engine/projects/internet_message
+          python youtube_documentary/tools/production_policy.py youtube_documentary/engine/projects/internet_message/display_manifest.json
+      - name: Render using the original Three.js WebGL engine
+        run: |
+          node youtube_documentary/tools/render_webgl_profile.mjs youtube_documentary/engine/projects/internet_message
+          python youtube_documentary/tools/mix_webgl_profile.py youtube_documentary/engine/projects/internet_message
+      - name: Decode and extract actual encoded review frames
+        run: |
+          VIDEO="$DOCENGINE_BUILD/How_The_Internet_Moves_A_Message_3D_Smoke.mp4"
+          test -s "$VIDEO"
+          ffprobe -v error -show_entries format=duration -show_entries stream=codec_name,width,height,r_frame_rate -of json "$VIDEO" | tee "$DOCENGINE_BUILD/ffprobe.json"
+          ffmpeg -hide_banner -v error -xerror -i "$VIDEO" -f null -
+          mkdir -p "$DOCENGINE_BUILD/review"
+          ffmpeg -hide_banner -v error -i "$VIDEO" -vf "fps=2,scale=480:-1,tile=4x5" -frames:v 1 -y "$DOCENGINE_BUILD/review/contact-sheet.jpg"
+      - name: Upload the encoded MP4 and QC evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: internet-message-native-webgl-smoke
+          path: \${{ runner.temp }}/internet-message-build/
+          if-no-files-found: error
+          retention-days: 14
