@@ -1,0 +1,45 @@
+{
+  "recipe_id": "stamp.ink_mark.v1",
+  "family": "stamp_impression",
+  "semantic_purpose": "bureaucratic verdict mark conveying authority/refusal/approval on a document surface",
+  "version": "1.0.0",
+  "semantic_content": {
+    "text": "the verdict word (REQUIRED semantic input, e.g. REFUSED / APPROVED / DECLASSIFIED)"
+  },
+  "parameters": {
+    "text": {"type": "string", "default": "SAMPLE", "description": "fallback placeholder; content.text wins"},
+    "size": {"type": "integer", "minimum": 40, "maximum": 320, "default": 120},
+    "color": {"type": "string", "default": "214,30,36", "description": "ink color as 'r,g,b'"},
+    "rot": {"type": "number", "minimum": -30, "maximum": 30, "default": -12},
+    "w_pad": {"type": "integer", "minimum": 10, "maximum": 200, "default": 40}
+  },
+  "layers": ["type_layer", "rounded_border", "ink_grit"],
+  "typography_rules": {
+    "face": "BebasNeue-Regular.ttf (display caps)",
+    "tracking": 6,
+    "case": "upper",
+    "note": "type fills the stamp; border width scales with size//14"
+  },
+  "material_rules": {
+    "ink": "seeded grit noise multiplied into alpha (fxkit.stamp, internally deterministic)",
+    "edge": "rounded double-line frame, 12px radius",
+    "wear": "grit gives pressed-ink breaks"
+  },
+  "design_languages": ["archival_documentary", "financial_reporting", "default", "scientific_publication"],
+  "behaviors": ["stamp_impact (shake_at+flash at hit point)", "rotate_settle"],
+  "renderer": "fxkit",
+  "provenance": {
+    "origin": "recipe wraps fxkit.stamp from the protected WWI snapshot (read-only reuse, no rewrite)",
+    "wwi_fx_reuse": ["fxkit.stamp", "fxkit.text_layer"],
+    "new_code": "registry binding + parameter validation only"
+  },
+  "limitations": [
+    "fxkit.stamp grit is fixed internally: same seed AND same parameters -> identical pixels; seeds are accepted for interface uniformity only",
+    "no pressure variance or edge bleed yet",
+    "rectangular stamps only (no circular/oval variants in this version)"
+  ],
+  "examples": [
+    {"title": "DECLASSIFIED + APPROVED stamps", "seed": 11, "output": "reference_intelligence/reconstruction/A1_NEW_STAMPS.png", "status": "rendered"},
+    {"title": "REVIEW stamp on research card", "seed": 7, "output": "reference_intelligence/reconstruction/A2_NEW_DOCUMENT_CARD.png", "status": "rendered"}
+  ]
+}

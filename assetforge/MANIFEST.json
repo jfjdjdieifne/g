@@ -1,0 +1,1490 @@
+{
+  "execution_order": 11,
+  "generated": "2026-12-18 07:59:09",
+  "protected_areas_untouched": [
+    "video_studio/engine_src/explainer_engine (WWI source snapshot \u2014 read-only)",
+    "video_studio/engine_src/repo (production engine \u2014 never modified)",
+    "approved V5/V6 outputs (never touched)"
+  ],
+  "determinism": "all seeded builders reproducible via registry (seed in BuildHandle); fxkit.stamp documented as internally fixed-grit",
+  "entry_count": 211,
+  "entries": [
+    {
+      "path": "assetforge/__init__.py",
+      "kind": "source",
+      "bytes": 379,
+      "sha256": "18ff7ba61996cf24865f9c658f559133ccfd26fe0ffb720334da17c857ef7c37",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/anim.py",
+      "kind": "source",
+      "bytes": 9319,
+      "sha256": "b0724b1cb1a115734745773bdba760f42e187a17735a314404a16c4988ad92bd",
+      "role": "Phase 4 \u2014 homography/unfold/reveal animation"
+    },
+    {
+      "path": "assetforge/builders.py",
+      "kind": "source",
+      "bytes": 5669,
+      "sha256": "d85ea7938b4e8fc14f32036daefada6705a45ae84575a9258cafc390eaeb5b29",
+      "role": "Phase 2 \u2014 registry builder bindings (stamp, paper_card)"
+    },
+    {
+      "path": "assetforge/design_language.py",
+      "kind": "source",
+      "bytes": 5972,
+      "sha256": "5a9c4b28fe90013e5eee85ac81197724d8710ab72cd2406baba3499811b7e186",
+      "role": "Phase 5 \u2014 design-language parameter objects"
+    },
+    {
+      "path": "assetforge/fxadapter.py",
+      "kind": "source",
+      "bytes": 905,
+      "sha256": "6d25049a9a830fd70e0162ef5f040738d1e4856f991fd8fef94a47b54fecf3c1",
+      "role": "Phase 2 \u2014 read-only WWI fxkit/mapkit reuse guard"
+    },
+    {
+      "path": "assetforge/manifest.py",
+      "kind": "source",
+      "bytes": 3610,
+      "sha256": "e72a7250e5466422098cc69c78764e75e8113884450dc2f9527c04cc54b0bcc2",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/materials.py",
+      "kind": "source",
+      "bytes": 7466,
+      "sha256": "be407c59754797afaa6af872ab85471bf21e3aed5c7b9e6a8402c33fa8bffeab",
+      "role": "Phase 2/4 \u2014 seeded procedural print materials"
+    },
+    {
+      "path": "assetforge/newspaper.py",
+      "kind": "source",
+      "bytes": 24860,
+      "sha256": "7878aa5954202af16456df33c4489843d4a18de61ae8e5a512a4a630a3af0feb",
+      "role": "Phase 4 \u2014 newspaper family builder"
+    },
+    {
+      "path": "assetforge/registry.py",
+      "kind": "source",
+      "bytes": 6030,
+      "sha256": "5c14ef2e74fb8cb44587dcdd5fddbcbb6f585f96841ec9226e89f8ea2e68550c",
+      "role": "Phase 2 \u2014 parameterized recipe registry"
+    },
+    {
+      "path": "assetforge/render_p1_proof.py",
+      "kind": "source",
+      "bytes": 5455,
+      "sha256": "e61e6db8ac9a64cb7de881d2c9e6b14db0a83796ccc6d741dc643c4a1e21eb2f",
+      "role": "Phase 1 evidence renderer"
+    },
+    {
+      "path": "assetforge/render_p2_proof.py",
+      "kind": "source",
+      "bytes": 3361,
+      "sha256": "a8934cdcc8393d9a33c3d6faf2ad388b13d97d28e0ebf28b2e4e25865045d723",
+      "role": "Phase 2 evidence renderer"
+    },
+    {
+      "path": "assetforge/render_p4_animation.py",
+      "kind": "source",
+      "bytes": 2922,
+      "sha256": "a40c8622afa554450d23c3e384962dd37f19df1c426bfc92c3b480c2f53e6c6d",
+      "role": "Phase 4 animation renderer"
+    },
+    {
+      "path": "assetforge/render_p4_newspapers.py",
+      "kind": "source",
+      "bytes": 9026,
+      "sha256": "41d4314028a7b1f7f4f93c5d9cb35ed10b41bb43758fa2f8fd85799d754a692b",
+      "role": "Phase 4/5 evidence renderer"
+    },
+    {
+      "path": "assetforge/schema.py",
+      "kind": "source",
+      "bytes": 4776,
+      "sha256": "bb8527822e1970d08031e00bf8fc97b460a4b6467cd299999ac326d2afdf1ff3",
+      "role": "Phase 2 \u2014 recipe schema validation"
+    },
+    {
+      "path": "assetforge/taxonomy.json",
+      "kind": "source",
+      "bytes": 19123,
+      "sha256": "70b0efc0266398a36d173a8d69471d9d3c4f4486e4f3bcfb0c76d23a57779fe3",
+      "role": "Phase 3 \u2014 provisional taxonomy (64 families)"
+    },
+    {
+      "path": "assetforge/taxonomy_to_md.py",
+      "kind": "source",
+      "bytes": 1667,
+      "sha256": "e29070485a985858a7c3691a0f6f28d30b1a29411d88c12c51b371305124c025",
+      "role": "Phase 3 \u2014 taxonomy doc renderer"
+    },
+    {
+      "path": "assetforge/textfit.py",
+      "kind": "source",
+      "bytes": 11869,
+      "sha256": "33363e219441009fe7f778b7567a52df6e618aef18639488d723993986666a45",
+      "role": "Phase 1 \u2014 mandatory text-fit engine"
+    },
+    {
+      "path": "assetforge/docs/TAXONOMY_PROVISIONAL.md",
+      "kind": "evidence",
+      "bytes": 10981,
+      "sha256": "f992dc9f35f0a6834054d62c2e61f7096681bc94db977656eb1ea160b4fe492a",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/pytest_FINAL_all_log.txt",
+      "kind": "evidence",
+      "bytes": 720,
+      "sha256": "238228cf4ce47e1e5e65bbc140109a23e55972ee083c8c17c205eeb56908840f",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p1_textfit/A2_AFTER_textfit.png",
+      "kind": "evidence",
+      "bytes": 1448430,
+      "sha256": "1fa42aa450ffd48c1f4c56566fbaf124d5530d2893c5eb041cd1889638d980b3",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p1_textfit/A2_BEFORE_AFTER.png",
+      "kind": "evidence",
+      "bytes": 1035357,
+      "sha256": "d286f1ade5778e5ad55134ce4fdc7e1e1be909637fa96fce80e53724ed942dcc",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p1_textfit/p1_overflow_report.json",
+      "kind": "evidence",
+      "bytes": 1526,
+      "sha256": "826f89a678b594493157825d30f6617ffc3c955086e890a157c1727d558e6327",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p1_textfit/pytest_textfit_log.txt",
+      "kind": "evidence",
+      "bytes": 1610,
+      "sha256": "63111269dc1f743d47e8acb703292114172b42e4bb7838c7f93d97c60affd648",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p2_registry/P2_parameter_seed_language_variations.png",
+      "kind": "evidence",
+      "bytes": 903667,
+      "sha256": "083310ef2d293797192e2c41922d7a9078dc431281ab5ae36ede274e9ea7dca4",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p2_registry/p2_registry_report.json",
+      "kind": "evidence",
+      "bytes": 727,
+      "sha256": "14fa8fc1579342d91b633db3a80bfeb262779910c04a46cc9fe1e7d296716534",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p2_registry/pytest_all_log.txt",
+      "kind": "evidence",
+      "bytes": 3129,
+      "sha256": "759729aa96a133bbef5b21b931261e38139b8d053b4d600249c76af4366712e0",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/NEWSPAPER_1_war_1914_ARCHIVAL.png",
+      "kind": "evidence",
+      "bytes": 3477406,
+      "sha256": "acb72ec3a2c4eaa50fbc624eae4aa6bca9b9ae6a81466071626a0c70e237bd6e",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/NEWSPAPER_2_crash_1929_FINANCIAL.png",
+      "kind": "evidence",
+      "bytes": 3314588,
+      "sha256": "82c048fe8669e17bd57f3fcd2c7cf094e172318f72231eb0fb6a7e19ad771223",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/NEWSPAPER_3_science_2026_SCIENTIFIC.png",
+      "kind": "evidence",
+      "bytes": 2644052,
+      "sha256": "8aecaf91f3b4630fb08d2b36b4554fa31c49d51809516f8da3aded2f1adeb9d2",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/p4_render_reports.json",
+      "kind": "evidence",
+      "bytes": 1589,
+      "sha256": "cbc3ba915d0b3746d1088184812d725d7677bb553039ee261ceb8895b920ca03",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p5_design_languages/DLSAME_content_x_archival_documentary.png",
+      "kind": "evidence",
+      "bytes": 3436713,
+      "sha256": "e76805dc8627a901f7d1572d72a289a46ab368339e54aa81d2a59c3551301fbc",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p5_design_languages/DLSAME_content_x_financial_reporting.png",
+      "kind": "evidence",
+      "bytes": 3164425,
+      "sha256": "5b0e0918a79e6fe806cc14b632093a69b905034e4959648afcfd9865d2d1a410",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p5_design_languages/DLSAME_content_x_scientific_publication.png",
+      "kind": "evidence",
+      "bytes": 2743634,
+      "sha256": "aab89e0481bdfa86e33bb65c102852b03aba23f8c09704698f0d489f45f67fc0",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p5_design_languages/P5_same_content_three_languages.png",
+      "kind": "evidence",
+      "bytes": 1252653,
+      "sha256": "a81a4fd4f64488ff3d05267920ee9a2b48137c658b3e2fe788178a3376592671",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/recipes/newspaper.front_page.v1.json",
+      "kind": "recipe",
+      "bytes": 5659,
+      "sha256": "28b8e8276e3f08b642967c95e3cbb5f4f0bd627f8121781f9a39ec7e9198b12e",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/recipes/paper_card.document.v1.json",
+      "kind": "recipe",
+      "bytes": 3456,
+      "sha256": "cbf933eb7bd03d2e479a2614bb343495649ae9df90e0a168b18ef3a90766687e",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/recipes/stamp.ink_mark.v1.json",
+      "kind": "recipe",
+      "bytes": 2340,
+      "sha256": "92eb7d74d59ee9c4ea87427330838fd15f883b610dc5a37219dfcd85630f1aad",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/tests/test_anim.py",
+      "kind": "test",
+      "bytes": 2258,
+      "sha256": "55efa1f1da9eb32b0e6970ace4775a6bfd103a45359d8c1fa9d2e0da3b05ee77",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/tests/test_design_language.py",
+      "kind": "test",
+      "bytes": 2625,
+      "sha256": "e0a115a35c5b54356e16fa1d9bd8e28d3e75c5ae5f9e9265e069936e3b1ee90e",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/tests/test_newspaper.py",
+      "kind": "test",
+      "bytes": 3904,
+      "sha256": "437c586d86bb530fb88bd040fc5f4c841f6ef10ae273144579d0fbea30918504",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/tests/test_registry.py",
+      "kind": "test",
+      "bytes": 3965,
+      "sha256": "99a26a6e38bf5ab03e98bb97b00f346b879681b767b7300d694136f71d1019be",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/tests/test_textfit.py",
+      "kind": "test",
+      "bytes": 5337,
+      "sha256": "a99a20f1cce3dbb159dd87cd3b64ae6da735f28702cccca5d74dbe757e48f38e",
+      "role": "supporting artifact"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0000.png",
+      "kind": "evidence",
+      "bytes": 194204,
+      "sha256": "f7b0d78db0e9c91ebf5c859cd5718584ab15f4f811da2e3a19306a2bb5d4de8f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0001.png",
+      "kind": "evidence",
+      "bytes": 213135,
+      "sha256": "36f95c952942ef0f74854465d57b82c0770d8379b914d7aa52be3ce6b37f7410",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0002.png",
+      "kind": "evidence",
+      "bytes": 232312,
+      "sha256": "a002246e31b9c37e333402701b31b7554b60461d3380942e3e99b5d35c367b57",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0003.png",
+      "kind": "evidence",
+      "bytes": 251334,
+      "sha256": "866ef62e1a75664b14d95d653723ba19526e513f88b3593af3853c864c7d648c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0004.png",
+      "kind": "evidence",
+      "bytes": 269809,
+      "sha256": "842aefe7c224c5c053395111aefddff59eda63e834e79003adec12f9ba13e317",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0005.png",
+      "kind": "evidence",
+      "bytes": 289858,
+      "sha256": "d1c7fb9377f536b7f53d342fe1ba19775d66c13ff71e1c1921b17a8f72323193",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0006.png",
+      "kind": "evidence",
+      "bytes": 308252,
+      "sha256": "86553a3f8cfba43d3f315c54bac734fbe5f139d873c32510b707762df0d8eb8d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0007.png",
+      "kind": "evidence",
+      "bytes": 328403,
+      "sha256": "7368a78e4579bb54cdd1c70127f1491e6a42da1f8941ec9f902b6026e05d7b4a",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0008.png",
+      "kind": "evidence",
+      "bytes": 346309,
+      "sha256": "f7d3bc9749ba7acf45e70767fdce7691460c47f890b5f3d2d21ae1e2928d6b16",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0009.png",
+      "kind": "evidence",
+      "bytes": 365315,
+      "sha256": "12dff526b3998e157a03f26f86b1dcdcd6157e0c6f772ce6b793ebdd1a7b9540",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0010.png",
+      "kind": "evidence",
+      "bytes": 382919,
+      "sha256": "2a7022d0c38132752edc2f67a1112c6bb586b13e4d3c1effc326bb78a2193d69",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0011.png",
+      "kind": "evidence",
+      "bytes": 401469,
+      "sha256": "bbcdc4bf695d533693bdd558671a52a0329bc6013f57e4492f7542030d5849b3",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0012.png",
+      "kind": "evidence",
+      "bytes": 420190,
+      "sha256": "0cc1d46f4c7f5a5b2549072eaf8a93fc164e71415b61d3200fd0884116e48d64",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0013.png",
+      "kind": "evidence",
+      "bytes": 437717,
+      "sha256": "5a0ee089139fbe47c4f36a824b115904d07b390d572d964df6bc39166bc36e6d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0014.png",
+      "kind": "evidence",
+      "bytes": 455245,
+      "sha256": "356b4163b6de7c7112ec864d9902e13febd2164988b77778318bf230f8e1fc93",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0015.png",
+      "kind": "evidence",
+      "bytes": 472028,
+      "sha256": "076a87bef1e040b78217c131827f0c45fc3b83d9963553c4dfaa349e84a0df72",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0016.png",
+      "kind": "evidence",
+      "bytes": 489135,
+      "sha256": "0b5d05dd3bee36bf161295b88d1bb8ab827705f867ce578a736fbf4e628bde4f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0017.png",
+      "kind": "evidence",
+      "bytes": 505756,
+      "sha256": "64b6876d22e77ba1057e47503a207a27ea43916daf744fec9d8d87ea3d213a67",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0018.png",
+      "kind": "evidence",
+      "bytes": 522401,
+      "sha256": "6887f240be348106dcc809bbeca23c94242a48066cecdef58d263f2ee336f9e6",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0019.png",
+      "kind": "evidence",
+      "bytes": 538319,
+      "sha256": "0c76a5ea01b20b6e7853f42f7fd2800b6f26578629b96f86096ac584e36f1aa8",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0020.png",
+      "kind": "evidence",
+      "bytes": 554265,
+      "sha256": "1fece8e45f93e7ef083b98d2e3edc2c27cacec0a6511f71d3aab8edce5a90ab5",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0021.png",
+      "kind": "evidence",
+      "bytes": 568728,
+      "sha256": "781b3cc1e8f2b653e906ec2f9acc517dd35db0378e673c04502f5aff3c8513ae",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0022.png",
+      "kind": "evidence",
+      "bytes": 583784,
+      "sha256": "b0172d4d03e02e89b26818cfec793c0ff8361d9207488001b5d44376cf21795f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0023.png",
+      "kind": "evidence",
+      "bytes": 598570,
+      "sha256": "65942ab2d007f723d7f7e0845f3385fd366f42f4bc0f269421f01d5a112f8212",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0024.png",
+      "kind": "evidence",
+      "bytes": 612012,
+      "sha256": "dd5a927c6576a5c05bca976c456aba4ed54adbfbdcc963405c062a622aa627d2",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0025.png",
+      "kind": "evidence",
+      "bytes": 624793,
+      "sha256": "5f19d7a4c57e6bc5ef82134951ca700406477493e01b63b2666924b33e44b7df",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0026.png",
+      "kind": "evidence",
+      "bytes": 638172,
+      "sha256": "fd8425c81ff37990a637e0cb99ff1752914a61313ff5f3afba4ffd013a5c3dc1",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0027.png",
+      "kind": "evidence",
+      "bytes": 650035,
+      "sha256": "501d609efbc55063d48afd8cde014bc4bc78b96213ed1db7729c1c7029064b1c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0028.png",
+      "kind": "evidence",
+      "bytes": 661080,
+      "sha256": "ff69b3454c4311390dad8b3312a8c30a9df5f99388bd333f2a00b375970fedb0",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0029.png",
+      "kind": "evidence",
+      "bytes": 671646,
+      "sha256": "5455b4211bdc28985858de3879e55df4029b8601f1b1ef31011ce3f331b7c9f9",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0030.png",
+      "kind": "evidence",
+      "bytes": 683006,
+      "sha256": "94135331eb2f94fafe9f1852458e0871fc4d27b5a656740d1bc8d9059c1254ed",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0031.png",
+      "kind": "evidence",
+      "bytes": 692947,
+      "sha256": "4f0805ea5f1ba99b62e63ecd6e8daea7718ed3499cc3316df6e7893f86031a53",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0032.png",
+      "kind": "evidence",
+      "bytes": 703006,
+      "sha256": "0f772363954d35d1dcf918f11c3ff80b4563c134632632e18c2ec2c52086d3a6",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0033.png",
+      "kind": "evidence",
+      "bytes": 710750,
+      "sha256": "abe8158ebadf4d1ffae282f4c280d102d2f343dc973dbce504af04af0251b6de",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0034.png",
+      "kind": "evidence",
+      "bytes": 717806,
+      "sha256": "cb2e67c27a61ddbe967764b80ea8b2f6bd6e3d81dd527f6f8cc7e80925766b40",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0035.png",
+      "kind": "evidence",
+      "bytes": 726449,
+      "sha256": "e8bc72375c4f9285a96b6f433f3281d7ccc1c401f69f883aa45b9d23e9e96677",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0036.png",
+      "kind": "evidence",
+      "bytes": 734288,
+      "sha256": "8771a69b179e8fe55e12c82a125cc033152f7d66c12156461cb91d12310eff84",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0037.png",
+      "kind": "evidence",
+      "bytes": 740507,
+      "sha256": "6bb1f0b8667ede1a37fa70dcf69643ba5423bca9b615b4a0d38020731ffe8d5c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0038.png",
+      "kind": "evidence",
+      "bytes": 747350,
+      "sha256": "3cceb693d4509f3e2760db928fb5c585cd2d08ba6a05029ba8d98c2cd47ccc17",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0039.png",
+      "kind": "evidence",
+      "bytes": 752354,
+      "sha256": "d82355f848d400173dc673969a05ffb20deb2c7719942a2be1fa4083dcd6be61",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0040.png",
+      "kind": "evidence",
+      "bytes": 759786,
+      "sha256": "9249c6ce9dfeed52fcc277e822874993c73f99bcfd36ec80eb6df6fe45b2abef",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0041.png",
+      "kind": "evidence",
+      "bytes": 762697,
+      "sha256": "5c61674c589a94a7c1c020061da30836612327adebe0fe175607709587901e1c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0042.png",
+      "kind": "evidence",
+      "bytes": 769170,
+      "sha256": "031d10519a39bf1b3f248b57f3c6b69bdc22244b659a84bd35c1d9fdfd62bf39",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0043.png",
+      "kind": "evidence",
+      "bytes": 772541,
+      "sha256": "9b8853ec8110332d25448cd1ae5eba791ecd70eeca6905b2469f06d159e235e0",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0044.png",
+      "kind": "evidence",
+      "bytes": 776434,
+      "sha256": "5cb756fd0862c9a5f19c1eec45eeb0feb775cb2d31b42de5ae4dd12e85c4d4ce",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0045.png",
+      "kind": "evidence",
+      "bytes": 779644,
+      "sha256": "8a664e47afd0050e275ccc0d1cb9a07e9d76020b267f6573b4750414ad51c9ae",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0046.png",
+      "kind": "evidence",
+      "bytes": 783550,
+      "sha256": "683cef3f17dd21f1012b2c2a3afb9d55fc45773ff7466a1fb3f072a863197d2b",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0047.png",
+      "kind": "evidence",
+      "bytes": 787465,
+      "sha256": "57c2068d083a7bdc1f636cd70a2828d4567fde67598efb41fb5bef0018311762",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0048.png",
+      "kind": "evidence",
+      "bytes": 789382,
+      "sha256": "c85f9b9d8afff0389214900d4d36b59ba9891507f3a8ae27b4ec702316cf4860",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0049.png",
+      "kind": "evidence",
+      "bytes": 791909,
+      "sha256": "6746f72bcfc9d78f0ed30dbe6a20071f57045a1c66b57cdef59ad0f9430e2eaa",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0050.png",
+      "kind": "evidence",
+      "bytes": 794620,
+      "sha256": "c26a29d81704fd5f50c438d886ba0179c882a04fb1b90cb29d7ed0920000cf63",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0051.png",
+      "kind": "evidence",
+      "bytes": 792382,
+      "sha256": "5fdbade53e3d8976da3607a49f90dba4ac23e7d1649f6d7909e9d8ec3286e4b7",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0052.png",
+      "kind": "evidence",
+      "bytes": 793673,
+      "sha256": "4df8493bd7a16e77ad849dcb50a28af6e2a50c81e0e0dd36559d7825853eb53b",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0053.png",
+      "kind": "evidence",
+      "bytes": 795201,
+      "sha256": "9fb504576f0bdd603039aa70422dc65a82a22b7463c9c6c8bc593b8ff28adc25",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0054.png",
+      "kind": "evidence",
+      "bytes": 796276,
+      "sha256": "c6f4bef623137b3e3b5163d3f638fdbbb8df0a1d817a713190a89422e7d9d034",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0055.png",
+      "kind": "evidence",
+      "bytes": 797510,
+      "sha256": "e1ad2308b4cf05952b928d93aedd1ac5fdeb3733d6408500326d175f2b425c5e",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0056.png",
+      "kind": "evidence",
+      "bytes": 798894,
+      "sha256": "bb5f98f48306601814c4c8ed0ccc6b7432dd9fe021260585d822e35b00403d0c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0057.png",
+      "kind": "evidence",
+      "bytes": 799746,
+      "sha256": "360c4ad7584396b0f62fed5c7bdd5f274acb6676f7b4f9ab155e45c8fc869763",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0058.png",
+      "kind": "evidence",
+      "bytes": 801183,
+      "sha256": "e314d5981c864f9af46850c1d806c6b719b8e5ea371fd21cd0a0361988fc1d32",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0059.png",
+      "kind": "evidence",
+      "bytes": 801714,
+      "sha256": "81384baf646a61e83c3ccf83b0b690a6c2dd8286ba38903de58e40c4daad8169",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0060.png",
+      "kind": "evidence",
+      "bytes": 801409,
+      "sha256": "cbf1d4c7f3bcd4d13e82b63236b652f6eb95e36f91e4db8e5c1dfc8e8dd33d3f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0061.png",
+      "kind": "evidence",
+      "bytes": 802303,
+      "sha256": "cb68c32883d45f123f57e523cf71c91afa81a809149a46432c4a60cfd5e71950",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0062.png",
+      "kind": "evidence",
+      "bytes": 801896,
+      "sha256": "47586685b00fc21271b0abbfaca46b80a71d21d81936b55e5c8afbd6310f6daf",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0063.png",
+      "kind": "evidence",
+      "bytes": 802231,
+      "sha256": "abc68f168d7a4b8f7dc3e88c48c1766d03648de912b2adc254d62b13c01ee873",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0064.png",
+      "kind": "evidence",
+      "bytes": 801753,
+      "sha256": "ac148bb9c7d348d63c805bf0d2fef6769c5c58367a883296ac5609487a5e6f57",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0065.png",
+      "kind": "evidence",
+      "bytes": 802255,
+      "sha256": "f309b739f53a9c248e4a5cd585c12bdea831ea7192734fce5ff80ad1ca007ec2",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0066.png",
+      "kind": "evidence",
+      "bytes": 802472,
+      "sha256": "204a3a68335ed1498552b11e80e9f5d7827fe626077fad24327aa0debe8467d6",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0067.png",
+      "kind": "evidence",
+      "bytes": 802825,
+      "sha256": "919d2d788c7cb5a164948f0ba38dd3067d3ed4431038a67134504199ba08d555",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0068.png",
+      "kind": "evidence",
+      "bytes": 802797,
+      "sha256": "29b23cb403fe9007eeea356c97cce178af7c4c5b32cb9b4a8c11e59c6a9f83a7",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0069.png",
+      "kind": "evidence",
+      "bytes": 802796,
+      "sha256": "82da8a4800044a168168803d6832d0e19480c812304b98420165ff17efb3247c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0070.png",
+      "kind": "evidence",
+      "bytes": 803158,
+      "sha256": "6d19b88b1082a73a0da4622a95bc0bac28b997d447565b3e9353a9811dd038f2",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0071.png",
+      "kind": "evidence",
+      "bytes": 803254,
+      "sha256": "45e3cfdbafa43e939050d393260110954fa2464f372134439ec18a04c11dbbcd",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0072.png",
+      "kind": "evidence",
+      "bytes": 804251,
+      "sha256": "4a5bca3ebbec11327daae20c342cb26c34c09002cfa3f0d1352d4a66e45009d7",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0073.png",
+      "kind": "evidence",
+      "bytes": 805013,
+      "sha256": "59a7a91f7104cbeed67c1a90c8b42da90c2e23bcbf6b5af34aff1735003d019c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0074.png",
+      "kind": "evidence",
+      "bytes": 804860,
+      "sha256": "c911da4dfb2f9f8004b9592f7e0181ef50ad14d465f3d8a09e3ce8a2f3942a8d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0075.png",
+      "kind": "evidence",
+      "bytes": 806435,
+      "sha256": "532957577e8f66a4f001f32029e6b51c4c573e1d731fbf284983de3e8168d7e7",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0076.png",
+      "kind": "evidence",
+      "bytes": 806117,
+      "sha256": "977bc9db0f390518fb5cc86ef68a9fd1ee87f924c5a2877ad6439b55af341474",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0077.png",
+      "kind": "evidence",
+      "bytes": 807925,
+      "sha256": "27be5d446a9d2e1a1c5f601fb2210ff93d1948cb07130e71ace4dac4bab3c92d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0078.png",
+      "kind": "evidence",
+      "bytes": 808875,
+      "sha256": "c35f1dbe0fddf1ded16a02ff9cd1d5c3c019c377dfff1104a599fe9a5d76dee8",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0079.png",
+      "kind": "evidence",
+      "bytes": 808437,
+      "sha256": "6e12f167a1340fbf9b2b475c66e41ec34e902821f2230752f9222c70ab037b8b",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0080.png",
+      "kind": "evidence",
+      "bytes": 809566,
+      "sha256": "cd5e62e280aad106ad70d40ccf6f0e152139797601a86393458807ba1f3c8c8c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0081.png",
+      "kind": "evidence",
+      "bytes": 808993,
+      "sha256": "563bee64f02015dfc0819b4879274451ab28a7937d48e10f64bcede4b0690c6c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0082.png",
+      "kind": "evidence",
+      "bytes": 809829,
+      "sha256": "149f1bce481454c3c48b44736482655bf552a1b074c0f69977d0abb11f9dafbc",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0083.png",
+      "kind": "evidence",
+      "bytes": 809655,
+      "sha256": "3f9737d3d25b62cadf4a73e425ea23695c6134af2da07c25cc9ecebe6f0dd424",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0084.png",
+      "kind": "evidence",
+      "bytes": 807287,
+      "sha256": "b650bc965fdd071000d295c0c6d68b34643fd468b50d849ffffd785c864bcf1f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0085.png",
+      "kind": "evidence",
+      "bytes": 808592,
+      "sha256": "074020e4b501fee1f53f07ebaccd976fa5483273ce7a08ebcf266149afd773d9",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0086.png",
+      "kind": "evidence",
+      "bytes": 808942,
+      "sha256": "139aabe3a711393b2e13f07147e61885cf872cc4926514015280c3d69c328f38",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0087.png",
+      "kind": "evidence",
+      "bytes": 808513,
+      "sha256": "68266dbe8118e830368ecd6b23bd85e7e324ab09bffc15d148e8979d7bff9cee",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0088.png",
+      "kind": "evidence",
+      "bytes": 809004,
+      "sha256": "fee905d32c0cf7ac7628a29d5e43b3e3f52e0d7597b1e440fdc102fd651ebf57",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0089.png",
+      "kind": "evidence",
+      "bytes": 808559,
+      "sha256": "605ced79e157425905633e92b25151633560f9237bd5ca3ea50dac17511fdd50",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0090.png",
+      "kind": "evidence",
+      "bytes": 808088,
+      "sha256": "c88543abceb0043ffe203a415cd8aa11c5d340180fc9a08eab2e76fc82ee6d5b",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0091.png",
+      "kind": "evidence",
+      "bytes": 807776,
+      "sha256": "6eb4527e9f1c9924c3f4fa09063dba135ab45eeb627047d81c57aec88d90357e",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0092.png",
+      "kind": "evidence",
+      "bytes": 807700,
+      "sha256": "5bf6a0a14277e6a1f8fc79d25a8d17a1ed731463eab5bde37bd7eb6b3d4c6acf",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0093.png",
+      "kind": "evidence",
+      "bytes": 806438,
+      "sha256": "1743fad4537666e65cb05f802ddb1bc6050fb7f9bef3b3266fcd255abf4208d5",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0094.png",
+      "kind": "evidence",
+      "bytes": 806572,
+      "sha256": "d19e47f735ad39f279e5f9544871977521bb340d973cdcd50c99534565b4aaa5",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0095.png",
+      "kind": "evidence",
+      "bytes": 806361,
+      "sha256": "4174bf9a9cc80342f49818006778080e253c35f4895d2e6ec0976197610182c7",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0096.png",
+      "kind": "evidence",
+      "bytes": 805625,
+      "sha256": "e4e638d3842c51f1fed7c1b4b39ff186af1b14afcc572d3fc9df4aa756af5b04",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0097.png",
+      "kind": "evidence",
+      "bytes": 805780,
+      "sha256": "7931a3d2fca54c3cdb42a524052a97abda236f6e9dae7ea5158f7c8b7a9cf692",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0098.png",
+      "kind": "evidence",
+      "bytes": 804538,
+      "sha256": "475e228514aa03f54b436ebfe0be4071ed98ac61c3132c108404a8cfa3c669e1",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0099.png",
+      "kind": "evidence",
+      "bytes": 803929,
+      "sha256": "5dbd3a66b27ba92ecddcd532540282abda378bbd0d276c8e089aa075b349bb8f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0100.png",
+      "kind": "evidence",
+      "bytes": 804777,
+      "sha256": "0f696ea5aa6d45df8d41d8a26d13514564643a3707805b0ccb0e33f16174fa79",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0101.png",
+      "kind": "evidence",
+      "bytes": 803443,
+      "sha256": "7b9d38f5d0e72829d4044f9230b1d9d5fff612ab1eacde4413c012356bacdf76",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0102.png",
+      "kind": "evidence",
+      "bytes": 802737,
+      "sha256": "8ce989b040ed894d7d947213d641b1bd7159c6089f34e61e00b66a56a04a1b01",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0103.png",
+      "kind": "evidence",
+      "bytes": 801335,
+      "sha256": "0d7ea8a2467519da7b9819b5674b2a6f210bfcc32b1303d9e896d15eb699110d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0104.png",
+      "kind": "evidence",
+      "bytes": 801681,
+      "sha256": "03fe7417bfb7f0bbbc5cf72c6d252ac3c9d3fc66616b95ed02a009ee43f804e6",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0105.png",
+      "kind": "evidence",
+      "bytes": 801802,
+      "sha256": "3e556e151c59f06199453604cbfbcea97354f92c443837d68c6b237c8dbbbcc0",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0106.png",
+      "kind": "evidence",
+      "bytes": 801887,
+      "sha256": "cc2e3d866e2e5929bdbc775bf0b2a866ca8b76ecb32fbe7b412f4799e64eab1a",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0107.png",
+      "kind": "evidence",
+      "bytes": 802021,
+      "sha256": "8a6497075f609bf5c2e9ed9ab902bc29c41785f96e41c0ca0dbdc03c038875e2",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0108.png",
+      "kind": "evidence",
+      "bytes": 802024,
+      "sha256": "7821cd968f2e1833c5811fb97da3385c8a9700cbc566323fb4e2bed0e0e8ef3a",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0109.png",
+      "kind": "evidence",
+      "bytes": 801967,
+      "sha256": "ab56312ccdba076fa7ee24933acbff1ead7cad8e5f224fb50988816ca9355f77",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0110.png",
+      "kind": "evidence",
+      "bytes": 801720,
+      "sha256": "3d24a6cef5dab68e8a3810b639ce6b440a57b604dfcc2af32d15a48dc9262c02",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0111.png",
+      "kind": "evidence",
+      "bytes": 801736,
+      "sha256": "29c75a00ff573d1edbf977e6d564f08d28f76aa68d60d992b78335444ed05005",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0112.png",
+      "kind": "evidence",
+      "bytes": 801760,
+      "sha256": "3d4057ba697140f13c51c8943802b9a0281fab2b0b4c31499eef326aeaf91510",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0113.png",
+      "kind": "evidence",
+      "bytes": 801289,
+      "sha256": "1effcd94e26040eee43d91e3ed92a9aa68ad509b05893bd230401588d6ef6ffb",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0114.png",
+      "kind": "evidence",
+      "bytes": 801234,
+      "sha256": "ab66ed8038dc27503e51d0020da4a37d597fc51e93c5bf3a449231822134cb78",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0115.png",
+      "kind": "evidence",
+      "bytes": 801601,
+      "sha256": "c48908f4818bce05e420f239c77a8bec63ed347c7fee66d273fb10fe3923773d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0116.png",
+      "kind": "evidence",
+      "bytes": 801458,
+      "sha256": "cfd919e00e62b8bf19318743945db666e83987fb6404c4063d4acd3585329165",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0117.png",
+      "kind": "evidence",
+      "bytes": 801553,
+      "sha256": "2abe1a7999b2ff46e79dfd8fbfdd185a8a7273c1c7a0d68e927a9f2f642ae846",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0118.png",
+      "kind": "evidence",
+      "bytes": 801722,
+      "sha256": "1b04e062a6947d9687dacd65067ed08110426039936984f078a28e35a0be109c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0119.png",
+      "kind": "evidence",
+      "bytes": 801916,
+      "sha256": "9d92655264144e176963e1decd6700b3704fe9f7696547e514d23ba6e8ea51d8",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0120.png",
+      "kind": "evidence",
+      "bytes": 801997,
+      "sha256": "7a7cfa5705e4d985c3ace2c18a0676f584a24423985cbf1fc21de2143654c5db",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0121.png",
+      "kind": "evidence",
+      "bytes": 801905,
+      "sha256": "559a82e541212cf18289db405dd94fd13fabd28f797d2b270783688953e478f4",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0122.png",
+      "kind": "evidence",
+      "bytes": 801895,
+      "sha256": "14904c7583baebb65bb6cb9b9a553af5331ed104b0d1c087881e69cdb660ce88",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0123.png",
+      "kind": "evidence",
+      "bytes": 802273,
+      "sha256": "a5c38f50ab6aa91c92cd6258299d2eb9760cc5e76ada4df01a2fe3806ec582ca",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0124.png",
+      "kind": "evidence",
+      "bytes": 802501,
+      "sha256": "df43878e5a30d313100cb27267ed44675f32681cca63b26ded98891c756d3b74",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0125.png",
+      "kind": "evidence",
+      "bytes": 802104,
+      "sha256": "67279c2d65e115eabc5bfcbf706ef73717ae677f39890e8430b84c0c08450da9",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0126.png",
+      "kind": "evidence",
+      "bytes": 801373,
+      "sha256": "627a20d53c8be47b0d2bfdcd7e9897b8b92f1c90a1cc3d21dafd58dde71130e2",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0127.png",
+      "kind": "evidence",
+      "bytes": 801930,
+      "sha256": "906e8b503c65aa800de9bd9b5a7558ef2a389337d37238d74963f64ccf7ef79d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0128.png",
+      "kind": "evidence",
+      "bytes": 801979,
+      "sha256": "652e4d213d736b305dcdabe6241aba411000a5887f7cfb8626a2d969c4e3dc7b",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0129.png",
+      "kind": "evidence",
+      "bytes": 802788,
+      "sha256": "cf121997518bda820c0e5e6c336aeee986f6f0cc51297d1ca9fa6f4a7a81f79d",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0130.png",
+      "kind": "evidence",
+      "bytes": 802387,
+      "sha256": "b9ebbb75532eeafe3bbc1dcf5ab5064627048df07d13a57fb4f0d0609ee5eb26",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0131.png",
+      "kind": "evidence",
+      "bytes": 801691,
+      "sha256": "281f40c6ffd32ea3ac31c977dbf129b096c49e6e06e8be53ba6b7e8b28af55bf",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0132.png",
+      "kind": "evidence",
+      "bytes": 801947,
+      "sha256": "b323cd8c3c442a4fcbaefd2b9169267cf7ed0c613f937bb3af4cc10791d513b7",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0133.png",
+      "kind": "evidence",
+      "bytes": 802072,
+      "sha256": "0bcd3d5070d0e9939bbc109558cf300ca653ada13f307bae211db76360263f5e",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0134.png",
+      "kind": "evidence",
+      "bytes": 801686,
+      "sha256": "e2186a995f19273d5f84423d9dbdf876acfa7283159e3b00523d4edce9e00f8b",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0135.png",
+      "kind": "evidence",
+      "bytes": 801637,
+      "sha256": "5f4b10b2f7155953537b0b9f1059464369a66312bd09571f22c8a8eb24735d3f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0136.png",
+      "kind": "evidence",
+      "bytes": 802527,
+      "sha256": "2cb2a85e3cb9b76e599ec95b981589a7a95c8e1a6df49050826f5a29a9c5ae83",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0137.png",
+      "kind": "evidence",
+      "bytes": 801377,
+      "sha256": "b1bc6cc778089fc686e291d54e3e598acebbde83d7dce8d4e0c49d7690d9c2ee",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0138.png",
+      "kind": "evidence",
+      "bytes": 801067,
+      "sha256": "6c41a6d95478c4dfd06188f226681a8962d1ede91f4ce3b4f247b3c3659def65",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0139.png",
+      "kind": "evidence",
+      "bytes": 801243,
+      "sha256": "5c460fa51304a0d1f7e5df2a98de8337d8aae00380c2248e171517c68926db4a",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0140.png",
+      "kind": "evidence",
+      "bytes": 800643,
+      "sha256": "385f809ed0ff9e256c42dbffacb9630e07c29cbe08b308ef81e6f168ce3098ec",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0141.png",
+      "kind": "evidence",
+      "bytes": 801209,
+      "sha256": "93ab272d054a98f0fdf6dc4518913fa2be5c3b5b73a6286b8c1ee52c69ca652a",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0142.png",
+      "kind": "evidence",
+      "bytes": 802217,
+      "sha256": "24c33ea81e67ec3a713d75bc131330f6ddf63126af4a2323b2dac19ae8e9d667",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0143.png",
+      "kind": "evidence",
+      "bytes": 801092,
+      "sha256": "24c3a3d3025b0f9ad84929ad45cb0b2996c426f9db8861f22b7a6b3c9e2f0593",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0144.png",
+      "kind": "evidence",
+      "bytes": 802665,
+      "sha256": "d913a848f5a008c437d5e9f969bf01d27197f296ea8929d04708a0dfd8bba4f7",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0145.png",
+      "kind": "evidence",
+      "bytes": 802303,
+      "sha256": "7070e756333d55e8fa3141db8780fb869d44f388f43adb60f326bc463deb08cf",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0146.png",
+      "kind": "evidence",
+      "bytes": 803138,
+      "sha256": "f0d082d98fa8e1cd0ecbe447bda2ea9a3287b59400c4b026f5bd53949abd72a9",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0147.png",
+      "kind": "evidence",
+      "bytes": 802136,
+      "sha256": "f3df34126a98148c4719d37aaa1ce270ab06bffad9ecc374d9401a7229621cf8",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0148.png",
+      "kind": "evidence",
+      "bytes": 802380,
+      "sha256": "389b8c47e2f4f7006397e9787ac40c30fc7771413b4dc1cb7f20b3d914fc9eae",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0149.png",
+      "kind": "evidence",
+      "bytes": 802079,
+      "sha256": "3309c15eb8f9394e16770cd2b628b73bcbedd6246665c388476ad5d207c0ecb5",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0150.png",
+      "kind": "evidence",
+      "bytes": 802157,
+      "sha256": "65b4ab4bfc10112ee9318fa67863fe76b83db328aeac7d468b8811b4e2e3e26a",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0151.png",
+      "kind": "evidence",
+      "bytes": 802357,
+      "sha256": "fac3efad4a350d6083979c808cf4ef3510241f89d8e6e2aaa842b2244e424409",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0152.png",
+      "kind": "evidence",
+      "bytes": 802858,
+      "sha256": "58cb8569bbeab06cc84ff3655b5b421b0023a619cde7f90c7a77b75fe8677823",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0153.png",
+      "kind": "evidence",
+      "bytes": 802196,
+      "sha256": "37a1caf980dc8490e7dd4d82277b03198ae26e6f38c3a94f6f6eac502492e51f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0154.png",
+      "kind": "evidence",
+      "bytes": 802180,
+      "sha256": "ff9daa8cfd7f6b36c4f12f766a86d1c1b876cbd4571b13e18b94fa839dba8128",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0155.png",
+      "kind": "evidence",
+      "bytes": 802198,
+      "sha256": "4bae23da8fb4fcfa97a94afbfbcbc2ee6fc1a44108ef16a9ed1c7ead31f169f6",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0156.png",
+      "kind": "evidence",
+      "bytes": 802729,
+      "sha256": "be22c7bab9cdf073f29df18a654389b88fcdf85fc48b78f2441baccf6a92640a",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0157.png",
+      "kind": "evidence",
+      "bytes": 802386,
+      "sha256": "1257b3348a9fe8b2dd2357100d1eab40916c184696ddcf1dd544b1f215a76f54",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0158.png",
+      "kind": "evidence",
+      "bytes": 802753,
+      "sha256": "20e593110cf38683899403db664f3d503a515d30b935b0e90cecd243d4eca7d3",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0159.png",
+      "kind": "evidence",
+      "bytes": 801752,
+      "sha256": "5236a4ba0755eb4ac06695b49082e46286be197b9b06db4630f6ea4709d92ab5",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0160.png",
+      "kind": "evidence",
+      "bytes": 802428,
+      "sha256": "2d34685b69f3ab104e805a829d57d34f35265dbc91c9d2c17f7d4658414c2d14",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0161.png",
+      "kind": "evidence",
+      "bytes": 802853,
+      "sha256": "fe8c296ae787467d409aea6664d34e67a036a53a2bdb577e23566a2914fe544b",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0162.png",
+      "kind": "evidence",
+      "bytes": 802592,
+      "sha256": "39b3aebe268d6bcedf98f28850aed66459848f67e73f255ddfc56b52b0f649ff",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0163.png",
+      "kind": "evidence",
+      "bytes": 802306,
+      "sha256": "34bf0835e1d693e5781a7c2e9886a4678a923ba3bd17cc38408ffab83d04c948",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0164.png",
+      "kind": "evidence",
+      "bytes": 802673,
+      "sha256": "186ab54e8fedfc7f103d0276b6baef545404c985b89673aa58d363ef6238d633",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0165.png",
+      "kind": "evidence",
+      "bytes": 802448,
+      "sha256": "a4ec585627f2c55a51f031d4c5bbb57892fc0430561c99221ccc1c851bca4611",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0166.png",
+      "kind": "evidence",
+      "bytes": 803459,
+      "sha256": "b99244e33e6f907cb2ceafac44592b620f2ee66f66b7fbc035e45f06ca41a3c0",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/f0167.png",
+      "kind": "evidence",
+      "bytes": 802813,
+      "sha256": "259318851279246fcb442d7f4936f221883c7b4e2ed2a1f40a6be5a5be37a91c",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/anim/newspaper_unfold_reveal.mp4",
+      "kind": "evidence",
+      "bytes": 4383639,
+      "sha256": "6a6586298969b942971aa99ed7d3dc013f72a436dbaf33943ffd41f72e1ad65f",
+      "role": "Phase 4 animation evidence (unfold + perspective + reveal + mark) \u2014 generated by render_p4_animation.py, seed 1914, 168 frames @24fps"
+    }
+  ]
+}

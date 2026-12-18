@@ -1,0 +1,57 @@
+{
+  "recipe_id": "paper_card.document.v1",
+  "family": "document_card",
+  "semantic_purpose": "single-document artifact (memo, report, letter, dossier page) that stages typed/printed information as an object with physical presence",
+  "version": "1.0.0",
+  "semantic_content": {
+    "title": "document heading (optional)",
+    "body": "document body text — auto-wrapped and auto-fitted (optional)",
+    "footer": "dateline / signature / reference code (optional)",
+    "stamp_text": "verdict stamp word (optional)"
+  },
+  "parameters": {
+    "w": {"type": "integer", "minimum": 240, "maximum": 1600, "default": 760},
+    "h": {"type": "integer", "minimum": 240, "maximum": 2000, "default": 940},
+    "tint": {"type": "string", "default": "232,236,240", "description": "paper tint 'r,g,b'"},
+    "edge": {"type": "string", "default": "70,80,95", "description": "edge stroke 'r,g,b'"},
+    "radius": {"type": "integer", "minimum": 4, "maximum": 64, "default": 14},
+    "edge_width": {"type": "integer", "minimum": 1, "maximum": 8, "default": 3},
+    "margin": {"type": "integer", "minimum": 16, "maximum": 160, "default": 60},
+    "max_title": {"type": "integer", "minimum": 24, "maximum": 140, "default": 84},
+    "max_body": {"type": "integer", "minimum": 12, "maximum": 48, "default": 30},
+    "body_spacing": {"type": "number", "minimum": 1.0, "maximum": 2.2, "default": 1.5},
+    "stamp_size": {"type": "integer", "minimum": 40, "maximum": 200, "default": 95},
+    "stamp_color": {"type": "string", "default": "200,60,55"},
+    "stamp_rot": {"type": "number", "minimum": -30, "maximum": 30, "default": -9},
+    "ink_speckle": {"type": "number", "minimum": 0, "maximum": 1, "default": 0.6},
+    "seeded_paper": {"type": "boolean", "default": true},
+    "design_language": {"type": "enum", "options": ["default", "archival_documentary", "scientific_publication", "financial_reporting"], "default": "scientific_publication"}
+  },
+  "layers": ["paper", "edge", "text_title", "text_body", "text_footer", "stamp", "ink_speckle"],
+  "typography_rules": {
+    "roles": "headline/body/caption roles resolved from the design language",
+    "containment": "MANDATORY textfit: measure -> wrap -> auto-fit [min..max] -> post-composite overflow check; explicit failure, never silent clipping",
+    "hierarchy": "title >= body >= footer size; largest fitting size wins"
+  },
+  "material_rules": {
+    "paper": "seeded 4-octave value noise (materials.paper_seeded) when seeded_paper=true, else fxkit.paper_card",
+    "edge": "rounded mask + edge stroke",
+    "ink": "optional sparse speckle voids (materials.ink_speckle)"
+  },
+  "design_languages": ["default", "archival_documentary", "scientific_publication", "financial_reporting"],
+  "behaviors": ["fly_in", "stamp_impact", "page_settle"],
+  "renderer": "pil+fxkit",
+  "provenance": {
+    "origin": "extends fxkit.paper_card with mandatory textfit layout + seeded materials",
+    "wwi_fx_reuse": ["fxkit.paper_card", "fxkit.rounded", "fxkit.stamp"],
+    "new_code": "textfit layout pipeline, seeded paper/speckle, design-language resolution"
+  },
+  "limitations": [
+    "single page only (no fold/tear in this version — paper family carries those)",
+    "no embedded photo blocks (newspaper family)",
+    "footer is a single line"
+  ],
+  "examples": [
+    {"title": "A2 research card corrected via textfit", "seed": 7, "output": "assetforge/evidence/p1_textfit/A2_AFTER_textfit.png", "status": "rendered"}
+  ]
+}

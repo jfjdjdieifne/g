@@ -1,0 +1,81 @@
+{
+  "recipe_id": "newspaper.front_page.v1",
+  "family": "newspaper",
+  "semantic_purpose": "public press record of an event: signals 'this happened, was witnessed, and was made common knowledge' with editorial authority",
+  "version": "1.0.0",
+  "semantic_content": {
+    "publication": "masthead name",
+    "tagline": "publication identity line",
+    "dateline": "issue date line",
+    "price": "cover price",
+    "volume": "volume/issue code",
+    "kicker": "edition kicker",
+    "headline": "main headline",
+    "deck": "sub-headline elaborating the claim",
+    "byline": "correspondent credit",
+    "body": "multi-paragraph main story (\\n separates paragraphs)",
+    "photo": {"caption": "photo caption", "subject": "crowd|industrial|map|abstract_scene"},
+    "secondary": [{"kicker": "section kicker", "headline": "secondary headline", "body": "short secondary story"}],
+    "pullquote": "elevated quotation",
+    "editorial_marks": [{"type": "circle|highlight|underline|margin_note", "target": "headline|photo|body_line", "index": 0, "text": "hand note"}]
+  },
+  "parameters": {
+    "width": {"type": "integer", "minimum": 700, "maximum": 2400, "default": 1240},
+    "height": {"type": "integer", "minimum": 900, "maximum": 3200, "default": 1660},
+    "margin": {"type": "integer", "minimum": 24, "maximum": 140, "default": 52},
+    "columns": {"type": "integer", "minimum": 3, "maximum": 6, "default": 5},
+    "layout_style": {"type": "enum", "options": ["broadsheet", "tabloid", "compact"], "default": "broadsheet"},
+    "photo": {"type": "boolean", "default": true},
+    "photo_anchor": {"type": "enum", "options": ["top_right", "mid_left", "banner"], "default": "top_right"},
+    "photo_cols": {"type": "integer", "minimum": 1, "maximum": 3, "default": 2},
+    "photo_height": {"type": "integer", "minimum": 160, "maximum": 700, "default": 380},
+    "halftone_cell": {"type": "integer", "minimum": 3, "maximum": 12, "default": 5},
+    "pullquote": {"type": "boolean", "default": true},
+    "body_size": {"type": "number", "minimum": 12, "maximum": 30, "default": 21},
+    "body_spacing": {"type": "number", "minimum": 1.1, "maximum": 1.9, "default": 1.34},
+    "headline_tracking": {"type": "number", "minimum": -2, "maximum": 10, "default": 1},
+    "masthead_tracking": {"type": "number", "minimum": 0, "maximum": 16, "default": 4},
+    "aged": {"type": "number", "minimum": 0, "maximum": 1, "default": 0.55},
+    "folded": {"type": "enum", "options": ["none", "half", "quarter"], "default": "half"},
+    "misregistration": {"type": "number", "minimum": 0, "maximum": 3, "default": 1.2},
+    "ink_speckle": {"type": "number", "minimum": 0, "maximum": 1, "default": 0.7},
+    "design_language": {"type": "enum", "options": ["default", "archival_documentary", "scientific_publication", "financial_reporting"], "default": "archival_documentary"}
+  },
+  "layers": ["paper", "column_rules", "masthead", "headline_hierarchy", "column_flow",
+             "halftone_photo", "captions", "pullquote", "misregistration", "ink_speckle",
+             "aging", "folds", "editorial_marks", "grain"],
+  "typography_rules": {
+    "roles": "masthead/headline/deck/body/caption/kicker/annotation resolved from design language",
+    "containment": "MANDATORY textfit on masthead/headline/deck/byline/captions/secondaries",
+    "body_flow": "wrap at largest size in [12..body_size] that fits the column segments; if impossible at 12pt, a visible CONTINUED marker line is printed and report.overflow_ok=false — never silent clipping",
+    "hierarchy": "masthead > headline > deck > secondary headline > body > caption"
+  },
+  "material_rules": {
+    "paper": "seeded 4-octave noise paper",
+    "photo": "procedural scene -> grayscale -> rotated halftone dot screen in photo_tint ink",
+    "print": "ink speckle voids + CMY-style misregistration ghost (accent-tinted content offset under itself)",
+    "age": "foxing blotches + edge darkening + fold crease shading (h+v) scaled by aged x design-language material",
+    "marks": "wobbly multi-pass pencil strokes (circle/underline), translucent highlight band, Caveat margin note rotated -3.5deg"
+  },
+  "design_languages": ["archival_documentary", "scientific_publication", "financial_reporting", "default"],
+  "behaviors": ["perspective_entry (homography quad)", "unfold (half-fold geometry expansion)",
+                "camera_nudge (animated quad tilt/zoom)", "headline_highlight_sweep",
+                "editorial_circle_draw (arc-length growth)", "margin_note_write_on (clip reveal)",
+                "dust + grain finish"],
+  "renderer": "pil+fxkit",
+  "provenance": {
+    "origin": "NEW procedural family — no WWI asset reused; construction methods extend the fxkit philosophy (seeded noise paper, depth, meaning-coded color)",
+    "wwi_fx_reuse": ["fxkit.stage", "fxkit.dust", "fxkit.finish (animation stage only)"],
+    "new_code": "textfit layout, segment column flow, halftone photo generator, misregistration, folds, editorial marks, homography animation"
+  },
+  "limitations": [
+    "no true page-curl physics (fold is geometric half/quarter + crease shading)",
+    "photos are procedural halftone stand-ins, not archival photographs",
+    "single front page only (no inside pages, no multi-page turns)",
+    "justify currently reserved; columns are left-aligned ragged-right",
+    "secondary stories start at the first free column segment — complex editorial jumps (jump lines to page 6) are textual only"
+  ],
+  "examples": [
+    {"title": "3 distinct front pages + design-language strip + unfold/reveal MP4", "seed": 1914, "output": "assetforge/evidence/p4_newspaper/", "status": "rendered"}
+  ]
+}
