@@ -1,0 +1,147 @@
+{
+  "artifact": "ASSETFORGE_CAPABILITY_SHOWCASE_1080p.mp4",
+  "generated": "2026-12-18 09:21:34",
+  "specs": "1920x1080 \u00b7 24fps \u00b7 56.0s \u00b7 H.264 + AAC \u00b7 continuous edit (not a slideshow)",
+  "timeline": {
+    "0.0-2.75s": "S0 title \u2014 gold gradient display (fxkit.gradient_fill) on duotone relief stage",
+    "2.75-12.7s": "S1 procedural archival document (registry paper_card) + STAMP IMPACT: gravity fall, scale/rot, fxkit.flash + fxkit.shake_at decay",
+    "12.7-27.7s": "S2 newspaper: fold-factor UNFOLD (real geometry) + camera quad + narrative reveals (highlight sweep, pencil-circle arc-length draw, margin-note clip-wipe) \u2014 anim.py",
+    "27.7-37.7s": "S3 scientific editorial graphic (registry, scientific_publication DL) + halftone panel, perspective pair entry, data highlight, Caveat write-on",
+    "37.7-46.7s": "S4 financial editorial graphic: gold gradient stat display + medallion + registry card (financial_reporting DL), slow cam2d push",
+    "46.7-56.0s": "S5 design languages compared: 3 real generated newspapers slide in with perspective + sweep highlight + honest MISSING-CAPABILITIES end card",
+    "transitions": "whip / zoom_blur / flash (fxkit) at every boundary"
+  },
+  "implemented_systems_used": [
+    "registry builders",
+    "textfit",
+    "materials (halftone/folds/foxing/grain)",
+    "anim homography + fold geometry + mark draws",
+    "fxkit stage/dust/put/gradient_fill/cam2d/shake_at/flash/whip/zoom_blur"
+  ],
+  "explicitly_omitted_missing": [
+    "data charts (bar/line/pie \u2014 taxonomy NEW)",
+    "timeline/chronology (taxonomy NEW)",
+    "flow diagrams (taxonomy NEW)",
+    "photo page-curl physics"
+  ],
+  "source_code": [
+    {
+      "path": "assetforge/showcase.py",
+      "role": "complete render script (this showcase)",
+      "sha256": "9bf430524a08b800b98d04c602022af614c71d05dac8987e548ed3858f52d166",
+      "bytes": 21113
+    },
+    {
+      "path": "assetforge/anim.py",
+      "role": "homography/unfold/reveal animation system",
+      "sha256": "4049f8d85cd2a64527a9c2753e442c858037a5aa563708b5d2a08038a3176be6",
+      "bytes": 9625
+    },
+    {
+      "path": "assetforge/newspaper.py",
+      "role": "newspaper family builder",
+      "sha256": "7878aa5954202af16456df33c4489843d4a18de61ae8e5a512a4a630a3af0feb",
+      "bytes": 24860
+    },
+    {
+      "path": "assetforge/textfit.py",
+      "role": "text containment engine",
+      "sha256": "33363e219441009fe7f778b7567a52df6e618aef18639488d723993986666a45",
+      "bytes": 11869
+    },
+    {
+      "path": "assetforge/materials.py",
+      "role": "seeded print materials",
+      "sha256": "be407c59754797afaa6af872ab85471bf21e3aed5c7b9e6a8402c33fa8bffeab",
+      "bytes": 7466
+    },
+    {
+      "path": "assetforge/design_language.py",
+      "role": "design-language identities",
+      "sha256": "5a9c4b28fe90013e5eee85ac81197724d8710ab72cd2406baba3499811b7e186",
+      "bytes": 5972
+    },
+    {
+      "path": "assetforge/registry.py",
+      "role": "recipe registry",
+      "sha256": "5c14ef2e74fb8cb44587dcdd5fddbcbb6f585f96841ec9226e89f8ea2e68550c",
+      "bytes": 6030
+    },
+    {
+      "path": "assetforge/builders.py",
+      "role": "registry builders",
+      "sha256": "d85ea7938b4e8fc14f32036daefada6705a45ae84575a9258cafc390eaeb5b29",
+      "bytes": 5669
+    },
+    {
+      "path": "assetforge/fxadapter.py",
+      "role": "read-only WWI fxkit reuse",
+      "sha256": "6d25049a9a830fd70e0162ef5f040738d1e4856f991fd8fef94a47b54fecf3c1",
+      "bytes": 905
+    },
+    {
+      "path": "assetforge/recipes/newspaper.front_page.v1.json",
+      "role": "newspaper recipe spec",
+      "sha256": "28b8e8276e3f08b642967c95e3cbb5f4f0bd627f8121781f9a39ec7e9198b12e",
+      "bytes": 5659
+    },
+    {
+      "path": "assetforge/recipes/paper_card.document.v1.json",
+      "role": "document card recipe spec",
+      "sha256": "cbf933eb7bd03d2e479a2614bb343495649ae9df90e0a168b18ef3a90766687e",
+      "bytes": 3456
+    },
+    {
+      "path": "assetforge/recipes/stamp.ink_mark.v1.json",
+      "role": "stamp recipe spec",
+      "sha256": "92eb7d74d59ee9c4ea87427330838fd15f883b610dc5a37219dfcd85630f1aad",
+      "bytes": 2340
+    }
+  ],
+  "generated_assets_used": [
+    {
+      "path": "assetforge/evidence/p4_newspaper/NEWSPAPER_1_war_1914_ARCHIVAL.png",
+      "role": "S5 real asset (archival identity)",
+      "sha256": "acb72ec3a2c4eaa50fbc624eae4aa6bca9b9ae6a81466071626a0c70e237bd6e",
+      "bytes": 3477406
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/NEWSPAPER_2_crash_1929_FINANCIAL.png",
+      "role": "S5 real asset (financial identity)",
+      "sha256": "82c048fe8669e17bd57f3fcd2c7cf094e172318f72231eb0fb6a7e19ad771223",
+      "bytes": 3314588
+    },
+    {
+      "path": "assetforge/evidence/p4_newspaper/NEWSPAPER_3_science_2026_SCIENTIFIC.png",
+      "role": "S5 real asset (scientific identity)",
+      "sha256": "8aecaf91f3b4630fb08d2b36b4554fa31c49d51809516f8da3aded2f1adeb9d2",
+      "bytes": 2644052
+    }
+  ],
+  "outputs": [
+    {
+      "path": "assetforge/evidence/showcase/ASSETFORGE_CAPABILITY_SHOWCASE_1080p.mp4",
+      "role": "deliverable (Drive version, 80MB)",
+      "sha256": "d322b77b83a3b08e058610e28a8335c9c618ab439bad9ff5ed05807df4097397",
+      "bytes": 80340670
+    },
+    {
+      "path": "assetforge/evidence/showcase/ASSETFORGE_CAPABILITY_SHOWCASE_1080p_HQ.mp4",
+      "role": "local HQ archive (324MB, crf20)",
+      "sha256": "47ee855bbf6c5410a40ca0291066c70a3d9cde9e28dbf2f0d105516c28bf0408",
+      "bytes": 324265265
+    },
+    {
+      "path": "assetforge/evidence/showcase/SHOWCASE_KEYFRAME_SHEET.png",
+      "role": "keyframe contact sheet (8 frames decoded from final MP4)",
+      "sha256": "7478920cb221fcc31a64cafe29a7b1cae3d01961287e6a525b7e18fda5840d65",
+      "bytes": 2045194
+    },
+    {
+      "path": "assetforge/evidence/showcase/showcase_audio.wav",
+      "role": "synthesized score bed + transition whooshes + stamp thump",
+      "sha256": "3319fbf4443f0450d8aee0e80353166e4eed6eeb2fd1702985ff16d0b4e4ec05",
+      "bytes": 9878444
+    }
+  ]
+}
