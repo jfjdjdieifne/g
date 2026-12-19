@@ -1,0 +1,103 @@
+{
+  "intro_source": "/home/user/google_drive/WWI_Explainer_Intro_v2.mp4",
+  "intro_duration": 51.0,
+  "continuation_audio_duration": 503.4,
+  "continuation_video_fps": 30,
+  "continuation_video_frame_count": 15102,
+  "full_duration_including_end_hold": 554.4,
+  "full_video_frame_count": 16632,
+  "full_duration_min": 9.24,
+  "sample_rate": 44100,
+  "channels": 2,
+  "silence_seconds_total": 11,
+  "timeline": [
+    {
+      "file": "act01_before_sarajevo.mp3",
+      "start": 51.0,
+      "end": 114.4,
+      "duration": 63.4,
+      "silence_after": 0
+    },
+    {
+      "file": "act02_sarajevo_july.mp3",
+      "start": 114.4,
+      "end": 172.36,
+      "duration": 57.96,
+      "silence_after": 0
+    },
+    {
+      "file": "act03_short_war.mp3",
+      "start": 172.36,
+      "end": 219.56,
+      "duration": 47.2,
+      "silence_after": 0
+    },
+    {
+      "file": "act04_global_war.mp3",
+      "start": 219.56,
+      "end": 292.6,
+      "duration": 73.04,
+      "silence_after": 0
+    },
+    {
+      "file": "act05_armenian_genocide.mp3",
+      "start": 292.6,
+      "end": 316.24,
+      "duration": 23.64,
+      "silence_after": 2
+    },
+    {
+      "silence_after": "act05_armenian_genocide.mp3",
+      "start": 316.24,
+      "end": 318.24,
+      "duration": 2.0
+    },
+    {
+      "file": "act06_industrial_homefront.mp3",
+      "start": 318.24,
+      "end": 390.2,
+      "duration": 71.96,
+      "silence_after": 0
+    },
+    {
+      "file": "act07_1917.mp3",
+      "start": 390.2,
+      "end": 432.88,
+      "duration": 42.68,
+      "silence_after": 0
+    },
+    {
+      "file": "act08a_1918_armistice.mp3",
+      "start": 432.88,
+      "end": 466.44,
+      "duration": 33.56,
+      "silence_after": 6
+    },
+    {
+      "silence_after": "act08a_1918_armistice.mp3",
+      "start": 466.44,
+      "end": 472.44,
+      "duration": 6.0
+    },
+    {
+      "file": "act08b_armistice_africa_postscript.mp3",
+      "start": 472.44,
+      "end": 485.88,
+      "duration": 13.44,
+      "silence_after": 0
+    },
+    {
+      "file": "act09_versaille_close.mp3",
+      "start": 485.88,
+      "end": 551.4,
+      "duration": 65.52,
+      "silence_after": 3
+    },
+    {
+      "silence_after": "act09_versaille_close.mp3",
+      "start": 551.4,
+      "end": 554.4,
+      "duration": 3.0
+    }
+  ]
+}
